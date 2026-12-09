@@ -16,15 +16,24 @@ n'y mets jamais de stratégie interne, de budget, de contacts privés ni le titr
   du 17.11.2026, prioritaire sur toute consigne de session contraire.
 
 ## Structure
-- `site/index.html` : accueil sans doublon depuis le 13.11.2026 (demande de Julien) : le clip intégré est le visuel
-  d'en-tête (`#video`, la pochette n'est plus sur l'accueil), puis titre + Listen, Incoming (les 10 codes pas encore sortis, sans A02), Live, booking. Pas de section
+- `site/index.html` : accueil sans doublon depuis le 13.11.2026 (demande de Julien). Depuis le 09.12.2026 (phase pre-save de Z19) :
+  la pochette de Z19 (`assets/dont-panic.webp`, l'éclipse) est le visuel d'en-tête avec Pre-save, puis « Previous single » = clip A02
+  intégré (`#video`) + Listen. Les éléments `data-out` changent de texte le 18.12.2026 à 0 h (Pre-save devient Listen) par un petit
+  script daté, sans push. Le 20.12 : intégrer le clip Z19 (ID YouTube à recevoir). Puis titre + Listen, Incoming (les 10 codes pas encore sortis, sans A02), Live, booking. Pas de section
   Videos séparée ni de second bouton vers le clip ; menu réduit depuis le 20.11.2026 (demande de Julien) à Home · Press // EPK · Booking ; Booking descend au bloc `#booking` de l'accueil (le bouton vers Zwicky est dans ce bloc).
 - `site/press/index.html` : EPK public (bio, lecteur d'extrait, faits, téléchargements, discographie, contacts).
+- `site/press/z19-aec50db2/` : page presse **non répertoriée** de Z19 // DON'T PANIC (noindex, hors sitemap et navigation), même principe
+  que celle d'A02, en FR, DE et EN (choix de langue à la racine). Générée par `tools/press-z19/build.py` à partir de
+  `tools/press-z19/content.py` (textes FR/DE/EN, liens Drive ; les liens des Google Docs du communiqué vont dans `DOCS`) : texte du mail presse, bouton vers le MP3 sur Drive, Pre-save, annonce du clip
+  (20.12.2026, 18 h), **communiqué complet dans la page**, fiche du single (ISRC CHA012600243, 3:44, plage 1 de l'album),
+  téléchargements (dossier EPK, WAV, MP3, communiqué, pochette, photos 01-03, bio). Au 20.12 : remplacer l'annonce par le clip intégré.
 - `site/press/a02-0b6f62f4/` : choix de langue ; `fr/` et `de/` = page presse **non répertoriée** en français et en allemand (exception à la règle « site en anglais », demandée par Julien le 06.11.2026 ; pages générées par un script, garder les deux versions identiques en contenu) (noindex, hors sitemap et navigation) envoyée aux médias pour A02 : reprend tout le contenu du mail presse : texte, bouton vers le titre complet sur Google Drive (l aperçu Drive intégré restait vide), clip YouTube intégré (youtube-nocookie, ID final tvCrLse6IT0 depuis le 06.11.2026), liens Drive (dossier EPK, WAV, MP3), communiqué, bio, fact sheet, pochette. Choix de Julien (06.11.2026) : les liens Drive sont acceptés ici bien que le dépôt soit public ; le MP3/WAV ne va jamais dans le dépôt lui-même. L'EPK public `/press/` ne pointe plus vers ce dossier non plus.
 - `site/assets/style.css` : styles partagés (lien versionné `?v=N` dans les pages : incrémenter N à chaque changement du CSS, sinon les navigateurs gardent l'ancien), couleurs en variables CSS (`--void`, `--surface`, `--line`, `--ink`, `--muted`, `--accent` = rouge du clip A02 #990001 depuis le 06.11.2026, `--accent-hi` = rouge clair pour texte et contours sur fond noir).
 - `site/assets/fonts/` : Jost 400/500/600 auto-hébergée (aucun appel à Google Fonts).
 - `site/assets/lost-in-time-preview.mp3` : extrait de 60 s (3:00 à 4:00 du master, fondus). Le titre complet ne va jamais ici.
 - `site/assets/dont-panic-preview.mp3` : extrait de 60 s de Z19 // DON'T PANIC (2:03.96 à 3:03.96 du master 44,1 kHz, début sur le refrain 2, fondu de sortie de 3,5 s). Titre annoncé par Julien le 20.11.2026, sortie le 18.12.2026.
+- `site/press/index.html` depuis le 09.12.2026 : Z19 en premier (« New single · 18.12.2026 », pochette, extrait, Pre-save), A02 ensuite ;
+  téléchargements Z19 (pochette ; WAV et MP3 cachés jusqu'au 18.12.2026 par `data-from`). Avant :
 - `site/press/index.html` depuis le 20.11.2026 : une section par single (« Single · Out now » pour A02 avec Listen + clip, « Next single · 18.12.2026 » pour Z19 avec extrait seul et « More information soon »). Le script du lecteur gère plusieurs `.player` (un seul joue à la fois). Downloads en accès direct (choix de Julien du 20.11.2026 : « si c est sorti, on le met à dispo ») : titre complet WAV/MP3, pochette, communiqués EN/FR/DE, fact sheet, photos presse 01-03 (la 04 du Drive est un doublon exact de la pochette), bio, dossier EPK Drive. Plus de « request files ».
 - Site en anglais uniquement.
 - `site/privacy/index.html` : déclaration de confidentialité (lien dans le pied de page de chaque page).
@@ -91,6 +100,9 @@ n'y mets jamais de stratégie interne, de budget, de contacts privés ni le titr
 ## Faits validés (octobre 2026)
 - Single A02 // LOST IN TIME : vendredi 13.11.2026, 4:08, Zwicky Records, distribution Irascible.
 - Pre-save : https://lnk.site/the-clive-a02-lost-in-time
+- Single Z19 // DON'T PANIC : vendredi 18.12.2026, 3:44, ISRC CHA012600243, clip le dimanche 20.12.2026 à 18 h (fait maison,
+  fond vert). Pre-save : https://lnk.site/the-clive-z19-dont-panic. Pochette : l'éclipse (`Z19_pochette.png` du Drive), pas la boule de Noël.
+- Image de partage : `assets/og.jpg` = Z19 depuis le 09.12.2026 ; le smart link `/a02/` garde `assets/og-a02.jpg`.
 - Clip : Pierre Daendliker, col du Sanetsch, prêt une semaine avant la sortie.
 - Discographie (source Apple Music) : Stray Hares Run Out Of Mojo et Two Wrongs Don't Make A Clive 2016,
   Spinning Minds et Washed Out 2019, A Blessing In This Clive 10.01.2020, Turn It Up et Renegades 2023.
