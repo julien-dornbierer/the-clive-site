@@ -13,7 +13,9 @@
 <link rel="preload" href="/assets/fonts/jost-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css?v=7">
 <style>
-/* Unlisted press page: downloads, language switch, press release */
+/* Unlisted press page: video embed, downloads, language switch, press release */
+.video{position:relative;width:100%;aspect-ratio:16/9;background:var(--surface);border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 ul.dl{list-style:none;margin:0;padding:0}
 ul.dl li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 var(--s4);padding-block:var(--s2);font-size:14px;line-height:20px;border-bottom:1px solid var(--line)}
 ul.dl li a{text-decoration:none;color:var(--ink)}
@@ -49,7 +51,7 @@ ul.dl li .when{color:var(--muted);font-weight:400;letter-spacing:.04em;text-tran
     <h1 class="album" id="h-single" style="margin-bottom:var(--s5)">Z19 // DON'T PANIC</h1>
     <div class="prose">
       <p>Nous sommes The Clive, groupe rock de Bienne. « Z19 // DON'T PANIC » est le deuxième single de notre troisième album, prévu en 2027 chez Zwicky Records. Nous l'avons enregistré à Liverpool avec le producteur James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets). Il sort le vendredi 18 décembre 2026 sur toutes les plateformes. Le clip suit le dimanche 20 décembre à 18 h sur YouTube.</p>
-      <p>Embargo jusqu'au 18 décembre 2026. Merci de ne partager ni cette page, ni le titre avant la sortie.</p>
+      <p>Embargo jusqu'au 18 décembre 2026. Merci de ne partager ni cette page, ni le titre, ni le clip avant la sortie.</p>
     </div>
   </section>
 
@@ -61,8 +63,10 @@ ul.dl li .when{color:var(--muted);font-weight:400;letter-spacing:.04em;text-tran
 
   <section aria-labelledby="h-video">
     <h2 class="label" id="h-video">Clip</h2>
-    <p style="margin:0">Le clip sera en ligne le dimanche 20 décembre 2026 à 18 h sur la chaîne YouTube de The Clive. Nous ajouterons le lien sur cette page.</p>
-    <div class="actions"><a class="btn" href="https://www.youtube.com/@TheCliveMusic" target="_blank" rel="noopener">Chaîne YouTube</a></div>
+    <div class="video">
+      <iframe src="https://www.youtube-nocookie.com/embed/UGXsY8dU5ro" title="The Clive, Z19 // DON'T PANIC, clip" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <p class="caption muted">Version provisoire du clip, en exclusivité pour la presse. La version finale sera en ligne le dimanche 20 décembre 2026 à 18 h sur la chaîne YouTube de The Clive. Clip entièrement fait maison : tourné sur fond vert par le groupe et ses amis, décors et effets compris.</p>
   </section>
 
   <section aria-labelledby="h-release">
