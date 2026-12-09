@@ -13,6 +13,8 @@ PHOTOS = [
     "https://drive.google.com/file/d/1h4-gvwckjodGB8GHgskgcn4xHZ7tqLr0/view",
 ]
 YT = "https://www.youtube.com/@TheCliveMusic"
+# Provisional cut of the video (YouTube, unlisted), shown to the press before the release on 20.12.2026
+VIDEO_ID = "UGXsY8dU5ro"
 # Filled in once the Google Docs exist (one per language)
 DOCS = {
     "fr": "https://docs.google.com/document/d/1Q0rSehew3nK5APkLDM_ftXEEq3f3KgE3sMFl1Fna8dk/view",
@@ -27,14 +29,14 @@ LANGS = {
     "embargo_label": "Presse · embargo jusqu'au 18.12.2026",
     "intro": [
         "Nous sommes The Clive, groupe rock de Bienne. « Z19 // DON'T PANIC » est le deuxième single de notre troisième album, prévu en 2027 chez Zwicky Records. Nous l'avons enregistré à Liverpool avec le producteur James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets). Il sort le vendredi 18 décembre 2026 sur toutes les plateformes. Le clip suit le dimanche 20 décembre à 18 h sur YouTube.",
-        "Embargo jusqu'au 18 décembre 2026. Merci de ne partager ni cette page, ni le titre avant la sortie.",
+        "Embargo jusqu'au 18 décembre 2026. Merci de ne partager ni cette page, ni le titre, ni le clip avant la sortie.",
     ],
     "h_listen": "Écouter",
     "btn_listen": "Écouter le titre complet",
     "listen_caption": "Titre complet, 3:44, s'ouvre dans Google Drive. Téléchargements WAV et MP3 ci-dessous.",
     "btn_presave": "Pre-save",
     "h_video": "Clip",
-    "video_text": "Le clip sera en ligne le dimanche 20 décembre 2026 à 18 h sur la chaîne YouTube de The Clive. Nous ajouterons le lien sur cette page.",
+    "video_text": "Version provisoire du clip, en exclusivité pour la presse. La version finale sera en ligne le dimanche 20 décembre 2026 à 18 h sur la chaîne YouTube de The Clive. Clip entièrement fait maison : tourné sur fond vert par le groupe et ses amis, décors et effets compris.",
     "btn_channel": "Chaîne YouTube",
     "h_release": "Communiqué de presse",
     "headline": "The Clive ne panique pas avec « Z19 // DON'T PANIC », deuxième single de son troisième album",
@@ -94,14 +96,14 @@ LANGS = {
     "embargo_label": "Presse · Sperrfrist bis 18.12.2026",
     "intro": [
         "Wir sind The Clive, eine Rockband aus Biel. «Z19 // DON'T PANIC» ist die zweite Single aus unserem dritten Album, das 2027 bei Zwicky Records erscheint. Aufgenommen haben wir den Song in Liverpool mit Produzent James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets). Er erscheint am Freitag, 18. Dezember 2026 auf allen Plattformen. Das Musikvideo folgt am Sonntag, 20. Dezember um 18 Uhr auf YouTube.",
-        "Sperrfrist bis 18. Dezember 2026. Bitte diese Seite und den Song vor der Veröffentlichung nicht teilen.",
+        "Sperrfrist bis 18. Dezember 2026. Bitte diese Seite, den Song und das Video vor der Veröffentlichung nicht teilen.",
     ],
     "h_listen": "Anhören",
     "btn_listen": "Ganzen Song anhören",
     "listen_caption": "Ganzer Song, 3:44, öffnet sich in Google Drive. WAV und MP3 unten zum Download.",
     "btn_presave": "Pre-save",
     "h_video": "Musikvideo",
-    "video_text": "Das Musikvideo erscheint am Sonntag, 20. Dezember 2026 um 18 Uhr auf dem YouTube-Kanal von The Clive. Wir fügen den Link auf dieser Seite hinzu.",
+    "video_text": "Provisorische Version des Videos, exklusiv für die Presse. Die finale Version erscheint am Sonntag, 20. Dezember 2026 um 18 Uhr auf dem YouTube-Kanal von The Clive. Das Video ist komplett selbstgemacht: von der Band und ihren Freunden vor dem Greenscreen gedreht, Kulissen und Effekte inklusive.",
     "btn_channel": "YouTube-Kanal",
     "h_release": "Medienmitteilung",
     "headline": "The Clive bleiben ruhig: «Z19 // DON'T PANIC» ist die zweite Single aus ihrem dritten Album",
@@ -161,14 +163,14 @@ LANGS = {
     "embargo_label": "Press · embargo until 18.12.2026",
     "intro": [
         "We are The Clive, a rock band from Biel/Bienne, Switzerland. “Z19 // DON'T PANIC” is the second single from our third album, due in 2027 on Zwicky Records. We recorded it in Liverpool with producer James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets). It is out on Friday 18 December 2026 on all platforms. The music video follows on Sunday 20 December at 6 pm (CET) on YouTube.",
-        "Embargo until 18 December 2026. Please do not share this page or the track before the release.",
+        "Embargo until 18 December 2026. Please do not share this page, the track or the video before the release.",
     ],
     "h_listen": "Listen",
     "btn_listen": "Listen to the full track",
     "listen_caption": "Full track, 3:44, opens in Google Drive. WAV and MP3 downloads below.",
     "btn_presave": "Pre-save",
     "h_video": "Music video",
-    "video_text": "The music video goes live on Sunday 20 December 2026 at 6 pm (CET) on The Clive's YouTube channel. We will add the link to this page.",
+    "video_text": "Provisional cut of the video, exclusively for the press. The final version goes live on Sunday 20 December 2026 at 6 pm (CET) on The Clive's YouTube channel. The video is entirely homemade: shot against a green screen by the band and their friends, sets and effects included.",
     "btn_channel": "YouTube channel",
     "h_release": "Press release",
     "headline": "The Clive keep calm with “Z19 // DON'T PANIC”, the second single from their third album",

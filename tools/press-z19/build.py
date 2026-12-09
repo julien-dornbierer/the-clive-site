@@ -1,7 +1,7 @@
 # Builds site/press/z19-aec50db2/{index,fr,de,en} from content.py. Usage (from the repo root): python tools/press-z19/build.py site/press/z19-aec50db2
 import sys, os, html
 sys.path.insert(0, os.path.dirname(__file__))
-from content import LANGS, DOCS, PRESAVE, YT, MP3
+from content import LANGS, DOCS, PRESAVE, YT, MP3, VIDEO_ID
 
 OUT = sys.argv[1]
 ORDER = ["fr", "de", "en"]
@@ -22,7 +22,9 @@ HEAD = """<!doctype html>
 <link rel="preload" href="/assets/fonts/jost-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css?v=7">
 <style>
-/* Unlisted press page: downloads, language switch, press release */
+/* Unlisted press page: video embed, downloads, language switch, press release */
+.video{{position:relative;width:100%;aspect-ratio:16/9;background:var(--surface);border:1px solid var(--line)}}
+.video iframe{{position:absolute;inset:0;width:100%;height:100%;border:0}}
 ul.dl{{list-style:none;margin:0;padding:0}}
 ul.dl li{{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 var(--s4);padding-block:var(--s2);font-size:14px;line-height:20px;border-bottom:1px solid var(--line)}}
 ul.dl li a{{text-decoration:none;color:var(--ink)}}
@@ -91,8 +93,8 @@ def page(code):
     o.append(f'    <p class="caption muted">{c["listen_caption"]}</p>\n  </section>\n\n')
 
     o.append(f'  <section aria-labelledby="h-video">\n    <h2 class="label" id="h-video">{c["h_video"]}</h2>\n')
-    o.append(f'    <p style="margin:0">{c["video_text"]}</p>\n')
-    o.append(f'    <div class="actions"><a class="btn" href="{YT}" target="_blank" rel="noopener">{c["btn_channel"]}</a></div>\n  </section>\n\n')
+    o.append(f'    <div class="video">\n      <iframe src="https://www.youtube-nocookie.com/embed/{VIDEO_ID}" title="{c["video_title"]}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>\n    </div>\n')
+    o.append(f'    <p class="caption muted">{c["video_text"]}</p>\n  </section>\n\n')
 
     o.append(f'  <section aria-labelledby="h-release">\n    <h2 class="label" id="h-release">{c["h_release"]}</h2>\n')
     o.append(f'    <p class="caps pr-head">{esc(c["headline"])}</p>\n')
