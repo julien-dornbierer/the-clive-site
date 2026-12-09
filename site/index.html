@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>The Clive</title>
-<meta name="description" content="The Clive. A02 // LOST IN TIME, out now. New album incoming.">
+<meta name="description" content="The Clive. Z19 // DON'T PANIC, new single out 18.12.2026. New album incoming.">
 <meta name="theme-color" content="#0b0d10">
 <link rel="canonical" href="https://www.the-clive.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Clive">
 <meta property="og:title" content="The Clive">
-<meta property="og:description" content="The Clive. A02 // LOST IN TIME, out now. New album incoming.">
+<meta property="og:description" content="The Clive. Z19 // DON'T PANIC, new single out 18.12.2026. New album incoming.">
 <meta property="og:url" content="https://www.the-clive.com/">
-<meta property="og:image" content="https://www.the-clive.com/assets/og.jpg?v=2">
+<meta property="og:image" content="https://www.the-clive.com/assets/og.jpg?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -23,7 +23,7 @@
 <link rel="preload" href="/assets/fonts/jost-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css?v=7">
 <style>
-/* Home: the video is the hero */
+/* Home: the new single's cover is the hero, the previous video below */
 .video{position:relative;width:100%;aspect-ratio:16/9;background:var(--surface);border:1px solid var(--line);scroll-margin-top:96px}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 </style>
@@ -40,18 +40,26 @@
 </header>
 <main>
   <section class="hero" id="home" aria-label="New single">
-    <div class="video" id="video">
-      <iframe src="https://www.youtube-nocookie.com/embed/tvCrLse6IT0" title="The Clive, A02 // LOST IN TIME, official music video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    </div>
+    <img class="art" src="/assets/dont-panic.webp" alt="Z19 // DON'T PANIC single artwork: a total eclipse, a black disc ringed with orange light" width="1000" height="1000">
     <div class="release">
-      <p class="label muted">New single · Out now</p>
-      <h1 class="album">A02 // LOST IN TIME</h1>
-      <p class="muted">Video directed by Pierre Daendliker, filmed at the Sanetsch. New album incoming.</p>
+      <p class="label muted" data-out="New single · Out now">New single · 18.12.2026</p>
+      <h1 class="album">Z19 // DON'T PANIC</h1>
+      <p class="muted">Music video on YouTube on 20.12.2026. New album incoming.</p>
       <div class="actions">
-        <a class="btn solid" href="https://lnk.site/the-clive-a02-lost-in-time" target="_blank" rel="noopener">Listen</a>
+        <a class="btn solid" href="https://lnk.site/the-clive-z19-dont-panic" target="_blank" rel="noopener" data-out="Listen">Pre-save</a>
         <a class="btn" href="https://open.spotify.com/artist/47yrP8BFVfdiWrKkcgoHmh" target="_blank" rel="noopener">Follow on Spotify</a>
       </div>
     </div>
+  </section>
+
+  <section id="lost-in-time" aria-labelledby="h-a02">
+    <h2 class="label" id="h-a02">Previous single</h2>
+    <div class="video" id="video">
+      <iframe src="https://www.youtube-nocookie.com/embed/tvCrLse6IT0" title="The Clive, A02 // LOST IN TIME, official music video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <p class="caps" style="margin:var(--s4) 0 0;font-size:15px">A02 // LOST IN TIME</p>
+    <p class="caption muted">Out since 13.11.2026. Video directed by Pierre Daendliker, filmed at the Sanetsch.</p>
+    <div class="actions"><a class="btn" href="https://lnk.site/the-clive-a02-lost-in-time" target="_blank" rel="noopener">Listen</a></div>
   </section>
 
   <section id="music" aria-labelledby="h-music">
@@ -108,6 +116,8 @@
 </footer>
 </div>
 <script>
+/* On release day the pre-save labels switch to their out-now text */
+if(Date.now()>=Date.parse('2026-12-18T00:00:00+01:00'))document.querySelectorAll('[data-out]').forEach(function(e){e.textContent=e.getAttribute('data-out')});
 document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){var t=b.getAttribute('data-copy');function sel(){var c=b.previousElementSibling,r=document.createRange();r.selectNodeContents(c);var g=getSelection();g.removeAllRanges();g.addRange(r)}function done(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1600)}try{navigator.clipboard.writeText(t).then(done,sel)}catch(e){sel()}})});
 </script>
 <script src="/assets/newsletter.js?v=1" defer></script>
