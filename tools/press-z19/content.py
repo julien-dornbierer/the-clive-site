@@ -14,7 +14,7 @@ PHOTOS = [
 ]
 YT = "https://www.youtube.com/@TheCliveMusic"
 # Provisional cut of the video (YouTube, unlisted), shown to the press before the release on 20.12.2026
-VIDEO_ID = "UGXsY8dU5ro"
+VIDEO_ID = "pX2OHMzeDq8"
 # Filled in once the Google Docs exist (one per language)
 DOCS = {
     "fr": "https://docs.google.com/document/d/1Q0rSehew3nK5APkLDM_ftXEEq3f3KgE3sMFl1Fna8dk/view",
