@@ -11,12 +11,9 @@ SPOTIFY = "https://open.spotify.com/artist/47yrP8BFVfdiWrKkcgoHmh"
 INSTAGRAM = "https://www.instagram.com/theclivemusic/"
 YOUTUBE = "https://www.youtube.com/@TheCliveMusic"
 MAIL = "booking@zwickyrecords.com"
+FESTIVALS = "Festi'neuch, Rock Altitude, Paillote Festival, Avalanche Festival, Festi'Cheyres, Morgins Festival, MTZ Festival, Sounds'Boz, Glucose Festival, Bout d'Brousse, Festipôle, sOnnenScène, Poprock Festival, {brad}"
 MEDIA = "../media/"
-PRESS_PHOTOS = [   # Pierre Daendliker, credit required (Drive, public EPK)
-    "https://drive.google.com/uc?export=download&id=1TQ9XO0hn4w_qxeBQtKfeT2DhT4vW7suH",
-    "https://drive.google.com/uc?export=download&id=1fSpIN8HSU5-vCN5HBFyH0KRsAdygS3wR",
-    "https://drive.google.com/uc?export=download&id=1h4-gvwckjodGB8GHgskgcn4xHZ7tqLr0",
-]
+PRESS_PHOTOS = ["01", "02", "03"]   # Pierre Daendliker, A02 video shoot (media/TheClive_photo-NN_Pierre-Daendliker.jpg)
 LINEUP = "Malik Nashash · Bastien Jeandrevin · Julien Dornbierer · Jason Zihlmann"
 # Short bios, same on every language page (the booker copies the one they need)
 BIOS = [
@@ -60,9 +57,14 @@ LANGS = {
         ("Fiche technique", "Fiche technique et plan de scène sur demande à " + MAIL),
     ],
     "h_refs": "Déjà sur scène",
-    "refs": "Festi'neuch, Rock Altitude, Bikini Test, Case à Chocs, Ebullition, MTZ Festival, Sounds'Boz, Braderie de Bienne.",
+    "refs_intro": "Plus de 100 concerts en Suisse romande et alémanique, notamment :",
+    "refs": [
+        ("Festivals", FESTIVALS.format(brad="Braderie de Bienne")),
+        ("Salles", "Bikini Test (La Chaux-de-Fonds), Case à Chocs (Neuchâtel), Ebullition (Bulle), Le Singe (Bienne, vernissage à guichets fermés), La Coupole (Bienne), Hacienda (Sierre), Port Franc (Sion), Grabenhalle (Saint-Gall), Queen Kong Club (Neuchâtel), Le Royal (Tavannes)"),
+    ],
     "h_kit": "Pour votre communication",
-    "kit_intro": "Tout ce qu'il faut pour l'affiche, le programme et les réseaux, en téléchargement direct.",
+    "kit_intro": "Tout ce qu'il faut pour l'affiche, le programme et les réseaux, en téléchargement direct. Photos de Pierre Daendliker, tournage du clip A02 au col du Sanetsch.",
+    "z19_visuals": "Visuels du single Z19",
     "dl": "Télécharger",
     "photo_169": "Photo de groupe · 16:9",
     "photo_43": "Photo de groupe · 4:3",
@@ -114,9 +116,14 @@ LANGS = {
         ("Technical Rider", "Technical Rider und Stageplot auf Anfrage an " + MAIL),
     ],
     "h_refs": "Bereits auf der Bühne",
-    "refs": "Festi'neuch, Rock Altitude, Bikini Test, Case à Chocs, Ebullition, MTZ Festival, Sounds'Boz, Braderie Biel.",
+    "refs_intro": "Über 100 Konzerte in der West- und Deutschschweiz, unter anderem:",
+    "refs": [
+        ("Festivals", FESTIVALS.format(brad="Braderie Biel")),
+        ("Clubs", "Bikini Test (La Chaux-de-Fonds), Case à Chocs (Neuchâtel), Ebullition (Bulle), Le Singe (Biel, ausverkaufte Plattentaufe), Coupole (Biel), Hacienda (Siders), Port Franc (Sitten), Grabenhalle (St. Gallen), Queen Kong Club (Neuchâtel), Le Royal (Tavannes)"),
+    ],
     "h_kit": "Für Ihre Kommunikation",
-    "kit_intro": "Alles für Plakat, Programm und Social Media, zum direkten Download.",
+    "kit_intro": "Alles für Plakat, Programm und Social Media, zum direkten Download. Fotos von Pierre Daendliker, beim Dreh des Clips A02 auf dem Sanetschpass.",
+    "z19_visuals": "Visuals der Single Z19",
     "dl": "Download",
     "photo_169": "Bandfoto · 16:9",
     "photo_43": "Bandfoto · 4:3",
@@ -168,9 +175,14 @@ LANGS = {
         ("Technical rider", "Technical rider and stage plot on request at " + MAIL),
     ],
     "h_refs": "Played at",
-    "refs": "Festi'neuch, Rock Altitude, Bikini Test, Case à Chocs, Ebullition, MTZ Festival, Sounds'Boz, Braderie Biel/Bienne.",
+    "refs_intro": "Over 100 shows across French- and German-speaking Switzerland, including:",
+    "refs": [
+        ("Festivals", FESTIVALS.format(brad="Braderie Biel/Bienne")),
+        ("Venues", "Bikini Test (La Chaux-de-Fonds), Case à Chocs (Neuchâtel), Ebullition (Bulle), Le Singe (Biel/Bienne, sold-out album release), La Coupole (Biel/Bienne), Hacienda (Sierre), Port Franc (Sion), Grabenhalle (St. Gallen), Queen Kong Club (Neuchâtel), Le Royal (Tavannes)"),
+    ],
     "h_kit": "For your promotion",
-    "kit_intro": "Everything you need for the poster, the programme and social media, as direct downloads.",
+    "kit_intro": "Everything you need for the poster, the programme and social media, as direct downloads. Photos by Pierre Daendliker, taken on the A02 video shoot at the Sanetsch Pass.",
+    "z19_visuals": "Z19 single visuals",
     "dl": "Download",
     "photo_169": "Band photo · 16:9",
     "photo_43": "Band photo · 4:3",

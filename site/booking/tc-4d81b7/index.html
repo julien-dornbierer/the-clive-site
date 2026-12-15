@@ -24,7 +24,8 @@
 .clip .caps{margin:var(--s4) 0 0;font-size:15px}
 .clip .caps:first-child{margin-top:0}
 .thumbs{display:grid;grid-template-columns:1fr 1fr;gap:var(--s4);margin-top:var(--s4)}
-@media (max-width:560px){.thumbs{grid-template-columns:1fr}}
+.thumbs.three{grid-template-columns:repeat(3,1fr)}
+@media (max-width:560px){.thumbs,.thumbs.three{grid-template-columns:1fr}}
 .thumbs figure{margin:0}
 .thumbs img{display:block;width:100%;height:auto;border:1px solid var(--line)}
 .thumbs figcaption{margin-top:var(--s2);font-size:14px;line-height:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 var(--s3)}

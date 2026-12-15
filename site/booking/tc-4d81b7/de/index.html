@@ -24,7 +24,8 @@
 .clip .caps{margin:var(--s4) 0 0;font-size:15px}
 .clip .caps:first-child{margin-top:0}
 .thumbs{display:grid;grid-template-columns:1fr 1fr;gap:var(--s4);margin-top:var(--s4)}
-@media (max-width:560px){.thumbs{grid-template-columns:1fr}}
+.thumbs.three{grid-template-columns:repeat(3,1fr)}
+@media (max-width:560px){.thumbs,.thumbs.three{grid-template-columns:1fr}}
 .thumbs figure{margin:0}
 .thumbs img{display:block;width:100%;height:auto;border:1px solid var(--line)}
 .thumbs figcaption{margin-top:var(--s2);font-size:14px;line-height:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 var(--s3)}
@@ -81,17 +82,17 @@ ul.dl li .when{color:var(--muted)}
     <h2 class="label" id="h-videos">Videoclips</h2>
     <div class="clip">
     <div class="video">
-      <iframe src="https://www.youtube-nocookie.com/embed/pX2OHMzeDq8" title="The Clive, Z19 // DON'T PANIC, Videoclip" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    </div>
-    <p class="caps">Z19 // DON'T PANIC</p>
-    <p class="caption muted">Zweite Single, erschienen am 18.12.2026. Selbstgemachter Clip, von der Band und ihren Freunden vor dem Greenscreen gedreht. Provisorische Version: die finale Version ist ab 20.12.2026, 18 Uhr online.</p>
-    </div>
-    <div class="clip">
-    <div class="video">
       <iframe src="https://www.youtube-nocookie.com/embed/8G1Rrra3Thw" title="The Clive, A10, Videoclip" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div>
     <p class="caps">A10</p>
     <p class="caption muted">Dritte Single, Februar 2027. Provisorische Version des Clips, von der Band bei einem Wohnzimmerkonzert mit ihrer eigenen Light Show gedreht. Es ist nicht genau das Material vom Live-Set, aber dieselbe Idee: ein erster Eindruck. Die Light Show wird noch weiterentwickelt und für die Bühne angepasst. Unveröffentlicht: bitte für sich behalten.</p>
+    </div>
+    <div class="clip">
+    <div class="video">
+      <iframe src="https://www.youtube-nocookie.com/embed/pX2OHMzeDq8" title="The Clive, Z19 // DON'T PANIC, Videoclip" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <p class="caps">Z19 // DON'T PANIC</p>
+    <p class="caption muted">Zweite Single, erschienen am 18.12.2026. Selbstgemachter Clip, von der Band und ihren Freunden vor dem Greenscreen gedreht. Provisorische Version: die finale Version ist ab 20.12.2026, 18 Uhr online.</p>
     </div>
     <div class="clip">
     <div class="video">
@@ -121,22 +122,26 @@ ul.dl li .when{color:var(--muted)}
 
   <section aria-labelledby="h-refs">
     <h2 class="label" id="h-refs">Bereits auf der Bühne</h2>
-    <div class="prose"><p>Festi'neuch, Rock Altitude, Bikini Test, Case à Chocs, Ebullition, MTZ Festival, Sounds'Boz, Braderie Biel.</p></div>
+    <div class="prose"><p>Über 100 Konzerte in der West- und Deutschschweiz, unter anderem:</p></div>
+    <dl class="facts">
+      <dt>Festivals</dt><dd>Festi'neuch, Rock Altitude, Paillote Festival, Avalanche Festival, Festi'Cheyres, Morgins Festival, MTZ Festival, Sounds'Boz, Glucose Festival, Bout d'Brousse, Festipôle, sOnnenScène, Poprock Festival, Braderie Biel</dd>
+      <dt>Clubs</dt><dd>Bikini Test (La Chaux-de-Fonds), Case à Chocs (Neuchâtel), Ebullition (Bulle), Le Singe (Biel, ausverkaufte Plattentaufe), Coupole (Biel), Hacienda (Siders), Port Franc (Sitten), Grabenhalle (St. Gallen), Queen Kong Club (Neuchâtel), Le Royal (Tavannes)</dd>
+    </dl>
   </section>
 
   <section aria-labelledby="h-kit">
     <h2 class="label" id="h-kit">Für Ihre Kommunikation</h2>
-    <div class="prose"><p>Alles für Plakat, Programm und Social Media, zum direkten Download.</p></div>
-    <div class="thumbs">
-      <figure><a href="../media/TheClive_photo-groupe_16x9.jpg" download><img src="../media/thumb_16x9.jpg" alt="The Clive, die vier Musiker" width="720" loading="lazy"></a><figcaption><span>Bandfoto · 16:9</span><a href="../media/TheClive_photo-groupe_16x9.jpg" download>Download · 3840 × 2160</a></figcaption></figure>
-      <figure><a href="../media/TheClive_photo-groupe_4x3.jpg" download><img src="../media/thumb_4x3.jpg" alt="The Clive, die vier Musiker" width="720" loading="lazy"></a><figcaption><span>Bandfoto · 4:3</span><a href="../media/TheClive_photo-groupe_4x3.jpg" download>Download · 3600 × 2688</a></figcaption></figure>
+    <div class="prose"><p>Alles für Plakat, Programm und Social Media, zum direkten Download. Fotos von Pierre Daendliker, beim Dreh des Clips A02 auf dem Sanetschpass.</p></div>
+    <div class="thumbs three">
+      <figure><a href="../media/TheClive_photo-01_Pierre-Daendliker.jpg" download><img src="../media/thumb_p01.jpg" alt="The Clive, die vier Musiker" width="720" height="720" loading="lazy"></a><figcaption><span>Pressefoto 01</span><a href="../media/TheClive_photo-01_Pierre-Daendliker.jpg" download>Download</a></figcaption></figure>
+      <figure><a href="../media/TheClive_photo-02_Pierre-Daendliker.jpg" download><img src="../media/thumb_p02.jpg" alt="The Clive, die vier Musiker" width="720" height="720" loading="lazy"></a><figcaption><span>Pressefoto 02</span><a href="../media/TheClive_photo-02_Pierre-Daendliker.jpg" download>Download</a></figcaption></figure>
+      <figure><a href="../media/TheClive_photo-03_Pierre-Daendliker.jpg" download><img src="../media/thumb_p03.jpg" alt="The Clive, die vier Musiker" width="720" height="720" loading="lazy"></a><figcaption><span>Pressefoto 03</span><a href="../media/TheClive_photo-03_Pierre-Daendliker.jpg" download>Download</a></figcaption></figure>
     </div>
+    <p class="caption muted">Pierre Daendliker, Copyright-Angabe obligatorisch.</p>
     <ul class="dl caps">
-      <li><a href="https://drive.google.com/uc?export=download&id=1TQ9XO0hn4w_qxeBQtKfeT2DhT4vW7suH">Pressefoto 01</a> <span class="when">Pierre Daendliker, Copyright-Angabe obligatorisch</span></li>
-      <li><a href="https://drive.google.com/uc?export=download&id=1fSpIN8HSU5-vCN5HBFyH0KRsAdygS3wR">Pressefoto 02</a> <span class="when">Pierre Daendliker, Copyright-Angabe obligatorisch</span></li>
-      <li><a href="https://drive.google.com/uc?export=download&id=1h4-gvwckjodGB8GHgskgcn4xHZ7tqLr0">Pressefoto 03</a> <span class="when">Pierre Daendliker, Copyright-Angabe obligatorisch</span></li>
       <li><a href="../media/TheClive_logo_blanc.png" download>Logo weiss (dunkler Hintergrund)</a> <span class="when"><a href="../media/TheClive_logo_blanc.png" download>PNG</a> · <a href="../media/TheClive_logo_blanc.svg" download>SVG</a></span></li>
       <li><a href="../media/TheClive_logo_noir.png" download>Logo schwarz (heller Hintergrund)</a> <span class="when"><a href="../media/TheClive_logo_noir.png" download>PNG</a> · <a href="../media/TheClive_logo_noir.svg" download>SVG</a></span></li>
+      <li><span>Visuals der Single Z19</span> <span class="when"><a href="../media/TheClive_photo-groupe_16x9.jpg" download>16:9</a> · <a href="../media/TheClive_photo-groupe_4x3.jpg" download>4:3</a></span></li>
     </ul>
     <p class="label muted sub">Kurzbio</p>
     <div class="bio"><div class="head"><span class="label muted">Français</span><button class="copy" type="button" data-target="bio-0" data-done="Kopiert">Kopieren</button></div><p class="bio-text" id="bio-0">The Clive est un quatuor rock de Bienne. Son « intergalactic rock » direct, nourri de science-fiction, se vit d'abord sur scène, avec son propre light show. Le troisième album sort en juin 2027 chez Zwicky Records, enregistré à Liverpool au Kempston Street Studios avec James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets). Groupe 100 % indépendant, The Clive a réalisé lui-même les clips de Z19 et d'A10. Derniers singles : A02 // LOST IN TIME et Z19 // DON'T PANIC.</p></div>

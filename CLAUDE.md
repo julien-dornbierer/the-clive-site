@@ -35,9 +35,10 @@ n'y mets jamais de stratégie interne, de budget, de contacts privés ni le titr
   20.12) et A02 intégrés, version provisoire du clip A10 (YouTube non répertorié 8G1Rrra3Thw, inédit, titre jamais affiché ;
   « light show » dans toutes les langues, concert de salon, pas exactement le matériel du live), bouton vers l'album
   complet (dossier Drive partagé par lien, fichiers nommés par codes, tags ID3 nettoyés), infos live (plan de scène retiré le 16.12.2026 : design jugé trop « IA » par Julien, sur demande seulement), références,
-  « Déjà sur scène » (liste en une phrase, plus de ligne Médias), section « Pour votre communication » (16.12.2026) : 2 photos de groupe
-  sans texte en pleine résolution et 2 logos PNG/SVG blanc et noir dans `site/booking/tc-4d81b7/media/`, photos presse 01-03
-  (Drive), bios courtes FR/DE/EN avec bouton Copier ; plus de lien vers le dossier EPK. Contact booking. Pas de durée d'existence
+  Ordre des clips : A10, Z19, A02. « Déjà sur scène » : plus de 100 concerts, listes Festivals et Salles (source : BOOKING/CAMPAGNE 2027/
+  04_reseau-et-historique.md + ajouts de Julien du 16.12.2026 : Hacienda, La Coupole, Morgins). Section « Pour votre communication » :
+  photos presse 01-03 de Pierre Daendliker (tournage A02) en premier, logos officiels PNG/SVG (catalogue LOGO), visuels Z19 en ligne
+  secondaire, tout dans `site/booking/tc-4d81b7/media/` ; bios courtes FR/DE/EN avec bouton Copier ; plus de lien vers le dossier EPK. Contact booking. Pas de durée d'existence
   du groupe ni de titre d'album.
 - `site/assets/style.css` : styles partagés (lien versionné `?v=N` dans les pages : incrémenter N à chaque changement du CSS, sinon les navigateurs gardent l'ancien), couleurs en variables CSS (`--void`, `--surface`, `--line`, `--ink`, `--muted`, `--accent` = rouge du clip A02 #990001 depuis le 06.11.2026, `--accent-hi` = rouge clair pour texte et contours sur fond noir).
 - `site/assets/fonts/` : Jost 400/500/600 auto-hébergée (aucun appel à Google Fonts).

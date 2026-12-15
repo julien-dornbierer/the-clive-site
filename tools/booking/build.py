@@ -35,7 +35,8 @@ HEAD = """<!doctype html>
 .clip .caps{{margin:var(--s4) 0 0;font-size:15px}}
 .clip .caps:first-child{{margin-top:0}}
 .thumbs{{display:grid;grid-template-columns:1fr 1fr;gap:var(--s4);margin-top:var(--s4)}}
-@media (max-width:560px){{.thumbs{{grid-template-columns:1fr}}}}
+.thumbs.three{{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:560px){{.thumbs,.thumbs.three{{grid-template-columns:1fr}}}}
 .thumbs figure{{margin:0}}
 .thumbs img{{display:block;width:100%;height:auto;border:1px solid var(--line)}}
 .thumbs figcaption{{margin-top:var(--s2);font-size:14px;line-height:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 var(--s3)}}
@@ -120,11 +121,11 @@ def page(code):
 
     o.append(f'  <section aria-labelledby="h-videos">\n    <h2 class="label" id="h-videos">{c["h_videos"]}</h2>\n')
     o.append('    <div class="clip">\n')
-    o.append(yt(Z19_VIDEO, f'The Clive, {c["z19_title"]}, {c["video_word"]}'))
-    o.append(f'    <p class="caps">{c["z19_title"]}</p>\n    <p class="caption muted">{c["z19_caption"]}</p>\n    </div>\n')
-    o.append('    <div class="clip">\n')
     o.append(yt(A10_VIDEO, f'The Clive, {c["a10_title"]}, {c["video_word"]}'))
     o.append(f'    <p class="caps">{c["a10_title"]}</p>\n    <p class="caption muted">{c["a10_caption"]}</p>\n    </div>\n')
+    o.append('    <div class="clip">\n')
+    o.append(yt(Z19_VIDEO, f'The Clive, {c["z19_title"]}, {c["video_word"]}'))
+    o.append(f'    <p class="caps">{c["z19_title"]}</p>\n    <p class="caption muted">{c["z19_caption"]}</p>\n    </div>\n')
     o.append('    <div class="clip">\n')
     o.append(yt(A02_VIDEO, f'The Clive, {c["a02_title"]}, {c["video_word"]}'))
     o.append(f'    <p class="caps">{c["a02_title"]}</p>\n    <p class="caption muted">{c["a02_caption"]}</p>\n    </div>\n  </section>\n\n')
@@ -138,19 +139,19 @@ def page(code):
     o.append('  </section>\n\n')
 
     o.append(f'  <section aria-labelledby="h-refs">\n    <h2 class="label" id="h-refs">{c["h_refs"]}</h2>\n')
-    o.append(f'    <div class="prose"><p>{c["refs"]}</p></div>\n  </section>\n\n')
+    o.append(f'    <div class="prose"><p>{c["refs_intro"]}</p></div>\n')
+    o.append(facts(c["refs"]) + '  </section>\n\n')
 
     o.append(f'  <section aria-labelledby="h-kit">\n    <h2 class="label" id="h-kit">{c["h_kit"]}</h2>\n')
-    o.append(f'    <div class="prose"><p>{c["kit_intro"]}</p></div>\n    <div class="thumbs">\n')
-    for thumb, full, label, size in (("thumb_16x9.jpg", "TheClive_photo-groupe_16x9.jpg", c["photo_169"], "3840 × 2160"),
-                                     ("thumb_4x3.jpg", "TheClive_photo-groupe_4x3.jpg", c["photo_43"], "3600 × 2688")):
-        o.append(f'      <figure><a href="{MEDIA}{full}" download><img src="{MEDIA}{thumb}" alt="{c["photo_alt"]}" width="720" loading="lazy"></a>'
-                 f'<figcaption><span>{label}</span><a href="{MEDIA}{full}" download>{c["dl"]} · {size}</a></figcaption></figure>\n')
-    o.append('    </div>\n    <ul class="dl caps">\n')
-    for i, href in enumerate(PRESS_PHOTOS, 1):
-        o.append(f'      <li><a href="{href}">{c["press_photo"]} 0{i}</a> <span class="when">{c["press_credit"]}</span></li>\n')
+    o.append(f'    <div class="prose"><p>{c["kit_intro"]}</p></div>\n    <div class="thumbs three">\n')
+    for n in PRESS_PHOTOS:
+        full = f"TheClive_photo-{n}_Pierre-Daendliker.jpg"
+        o.append(f'      <figure><a href="{MEDIA}{full}" download><img src="{MEDIA}thumb_p{n}.jpg" alt="{c["photo_alt"]}" width="720" height="720" loading="lazy"></a>'
+                 f'<figcaption><span>{c["press_photo"]} {n}</span><a href="{MEDIA}{full}" download>{c["dl"]}</a></figcaption></figure>\n')
+    o.append(f'    </div>\n    <p class="caption muted">{c["press_credit"]}.</p>\n    <ul class="dl caps">\n')
     o.append(f'      <li><a href="{MEDIA}TheClive_logo_blanc.png" download>{c["logo_w"]}</a> <span class="when"><a href="{MEDIA}TheClive_logo_blanc.png" download>PNG</a> · <a href="{MEDIA}TheClive_logo_blanc.svg" download>SVG</a></span></li>\n')
     o.append(f'      <li><a href="{MEDIA}TheClive_logo_noir.png" download>{c["logo_b"]}</a> <span class="when"><a href="{MEDIA}TheClive_logo_noir.png" download>PNG</a> · <a href="{MEDIA}TheClive_logo_noir.svg" download>SVG</a></span></li>\n')
+    o.append(f'      <li><span>{c["z19_visuals"]}</span> <span class="when"><a href="{MEDIA}TheClive_photo-groupe_16x9.jpg" download>16:9</a> · <a href="{MEDIA}TheClive_photo-groupe_4x3.jpg" download>4:3</a></span></li>\n')
     o.append('    </ul>\n')
     o.append(f'    <p class="label muted sub">{c["h_bio"]}</p>\n')
     for i, (lname, text) in enumerate(BIOS):
