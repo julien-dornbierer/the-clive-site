@@ -148,10 +148,9 @@ def page(code):
         full = f"TheClive_photo-{n}_Pierre-Daendliker.jpg"
         o.append(f'      <figure><a href="{MEDIA}{full}" download><img src="{MEDIA}thumb_p{n}.jpg" alt="{c["photo_alt"]}" width="720" height="720" loading="lazy"></a>'
                  f'<figcaption><span>{c["press_photo"]} {n}</span><a href="{MEDIA}{full}" download>{c["dl"]}</a></figcaption></figure>\n')
-    o.append(f'    </div>\n    <p class="caption muted">{c["press_credit"]}.</p>\n    <ul class="dl caps">\n')
+    o.append(f'    </div>\n    <p class="caption muted">{c["press_credit"]}. {c["photos_soon"]}</p>\n    <ul class="dl caps">\n')
     o.append(f'      <li><a href="{MEDIA}TheClive_logo_blanc.png" download>{c["logo_w"]}</a> <span class="when"><a href="{MEDIA}TheClive_logo_blanc.png" download>PNG</a> · <a href="{MEDIA}TheClive_logo_blanc.svg" download>SVG</a></span></li>\n')
     o.append(f'      <li><a href="{MEDIA}TheClive_logo_noir.png" download>{c["logo_b"]}</a> <span class="when"><a href="{MEDIA}TheClive_logo_noir.png" download>PNG</a> · <a href="{MEDIA}TheClive_logo_noir.svg" download>SVG</a></span></li>\n')
-    o.append(f'      <li><span>{c["z19_visuals"]}</span> <span class="when"><a href="{MEDIA}TheClive_photo-groupe_16x9.jpg" download>16:9</a> · <a href="{MEDIA}TheClive_photo-groupe_4x3.jpg" download>4:3</a></span></li>\n')
     o.append('    </ul>\n')
     o.append(f'    <p class="label muted sub">{c["h_bio"]}</p>\n')
     for i, (lname, text) in enumerate(BIOS):
