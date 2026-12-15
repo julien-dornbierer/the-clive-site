@@ -29,6 +29,12 @@ n'y mets jamais de stratégie interne, de budget, de contacts privés ni le titr
   téléchargements (dossier EPK, WAV, MP3, communiqué, pochette, photos 01-03, bio). Depuis le 09.12.2026 : version provisoire du clip intégrée (YouTube non répertorié, ID `VIDEO_ID` = pX2OHMzeDq8 dans
   `content.py`), légende « fait maison » ; au 20.12, mettre l'ID du clip final et retirer « version provisoire ».
 - `site/press/a02-0b6f62f4/` : choix de langue ; `fr/` et `de/` = page presse **non répertoriée** en français et en allemand (exception à la règle « site en anglais », demandée par Julien le 06.11.2026 ; pages générées par un script, garder les deux versions identiques en contenu) (noindex, hors sitemap et navigation) envoyée aux médias pour A02 : reprend tout le contenu du mail presse : texte, bouton vers le titre complet sur Google Drive (l aperçu Drive intégré restait vide), clip YouTube intégré (youtube-nocookie, ID final tvCrLse6IT0 depuis le 06.11.2026), liens Drive (dossier EPK, WAV, MP3), communiqué, bio, fact sheet, pochette. Choix de Julien (06.11.2026) : les liens Drive sont acceptés ici bien que le dépôt soit public ; le MP3/WAV ne va jamais dans le dépôt lui-même. L'EPK public `/press/` ne pointe plus vers ce dossier non plus.
+- `site/booking/tc-4d81b7/` : page booking **non répertoriée** pour les programmateurs (noindex, hors sitemap et navigation, ne jamais
+  la lier depuis une page publique), FR, DE et EN (choix de langue à la racine), demandée par Julien le 16.12.2026. Générée par
+  `tools/booking/build.py` à partir de `tools/booking/content.py` : présentation, clips Z19 (YouTube, à passer à l'ID final après le
+  20.12) et A02 intégrés, bouton vers le premier rendu du clip A10 (Drive, inédit, titre jamais affiché), bouton vers l'album
+  complet (dossier Drive partagé par lien, fichiers nommés par codes, tags ID3 nettoyés), infos live, plan de scène, références,
+  EPK, contact booking. Pas de durée d'existence du groupe ni de titre d'album.
 - `site/assets/style.css` : styles partagés (lien versionné `?v=N` dans les pages : incrémenter N à chaque changement du CSS, sinon les navigateurs gardent l'ancien), couleurs en variables CSS (`--void`, `--surface`, `--line`, `--ink`, `--muted`, `--accent` = rouge du clip A02 #990001 depuis le 06.11.2026, `--accent-hi` = rouge clair pour texte et contours sur fond noir).
 - `site/assets/fonts/` : Jost 400/500/600 auto-hébergée (aucun appel à Google Fonts).
 - `site/assets/lost-in-time-preview.mp3` : extrait de 60 s (3:00 à 4:00 du master, fondus). Le titre complet ne va jamais ici.
