@@ -23,7 +23,23 @@
 .clip+.clip{margin-top:var(--s6)}
 .clip .caps{margin:var(--s4) 0 0;font-size:15px}
 .clip .caps:first-child{margin-top:0}
-.plot{display:block;width:100%;height:auto;margin-top:var(--s5);border:1px solid var(--line)}
+.thumbs{display:grid;grid-template-columns:1fr 1fr;gap:var(--s4);margin-top:var(--s4)}
+@media (max-width:560px){.thumbs{grid-template-columns:1fr}}
+.thumbs figure{margin:0}
+.thumbs img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.thumbs figcaption{margin-top:var(--s2);font-size:14px;line-height:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 var(--s3)}
+.thumbs figcaption a{color:var(--ink)}
+.thumbs figcaption a:hover{color:var(--accent-hi)}
+ul.dl{list-style:none;margin:var(--s4) 0 0;padding:0}
+ul.dl li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 var(--s4);padding-block:var(--s2);font-size:14px;line-height:20px;border-bottom:1px solid var(--line)}
+ul.dl li a{text-decoration:none;color:var(--ink)}
+ul.dl li a:hover{color:var(--accent-hi)}
+ul.dl li .when{color:var(--muted)}
+.bio{margin-top:var(--s4);padding:var(--s4);background:var(--surface);border:1px solid var(--line)}
+.bio p{margin:0}
+.bio .head{display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--s2)}
+.bio-text{font-size:15px;line-height:24px}
+.sub{margin:var(--s5) 0 0}
 .facts+.actions,.prose+.actions{margin-top:var(--s4)}
 .keyfacts{margin-top:var(--s5)}
 </style>
@@ -104,16 +120,29 @@
   </section>
 
   <section aria-labelledby="h-refs">
-    <h2 class="label" id="h-refs">References</h2>
-    <dl class="facts">
-      <dt>Stages</dt><dd>Festi'neuch, Rock Altitude, Bikini Test, Case à Chocs, Ebullition, MTZ Festival, Sounds'Boz, Braderie Biel/Bienne</dd>
-      <dt>Media</dt><dd>Couleur 3 (“Horsepower”), Le Journal du Jura</dd>
-    </dl>
+    <h2 class="label" id="h-refs">Played at</h2>
+    <div class="prose"><p>Festi'neuch, Rock Altitude, Bikini Test, Case à Chocs, Ebullition, MTZ Festival, Sounds'Boz, Braderie Biel/Bienne.</p></div>
   </section>
 
-  <section aria-labelledby="h-press">
-    <h2 class="label" id="h-press">Photos and press</h2>
-    <div class="actions" style="margin-top:0"><a class="btn" href="https://drive.google.com/drive/folders/19b0hrpm29Hma1S8oz8RO3ntGw73y_liC" target="_blank" rel="noopener">Press kit (photos, bio, artwork)</a></div>
+  <section aria-labelledby="h-kit">
+    <h2 class="label" id="h-kit">For your promotion</h2>
+    <div class="prose"><p>Everything you need for the poster, the programme and social media, as direct downloads.</p></div>
+    <div class="thumbs">
+      <figure><a href="../media/TheClive_photo-groupe_16x9.jpg" download><img src="../media/thumb_16x9.jpg" alt="The Clive, the four musicians" width="720" loading="lazy"></a><figcaption><span>Band photo · 16:9</span><a href="../media/TheClive_photo-groupe_16x9.jpg" download>Download · 3840 × 2160</a></figcaption></figure>
+      <figure><a href="../media/TheClive_photo-groupe_4x3.jpg" download><img src="../media/thumb_4x3.jpg" alt="The Clive, the four musicians" width="720" loading="lazy"></a><figcaption><span>Band photo · 4:3</span><a href="../media/TheClive_photo-groupe_4x3.jpg" download>Download · 3600 × 2688</a></figcaption></figure>
+    </div>
+    <ul class="dl caps">
+      <li><a href="https://drive.google.com/uc?export=download&id=1TQ9XO0hn4w_qxeBQtKfeT2DhT4vW7suH">Press photo 01</a> <span class="when">Pierre Daendliker, credit required</span></li>
+      <li><a href="https://drive.google.com/uc?export=download&id=1fSpIN8HSU5-vCN5HBFyH0KRsAdygS3wR">Press photo 02</a> <span class="when">Pierre Daendliker, credit required</span></li>
+      <li><a href="https://drive.google.com/uc?export=download&id=1h4-gvwckjodGB8GHgskgcn4xHZ7tqLr0">Press photo 03</a> <span class="when">Pierre Daendliker, credit required</span></li>
+      <li><a href="../media/TheClive_logo_blanc.png" download>White logo (dark background)</a> <span class="when"><a href="../media/TheClive_logo_blanc.png" download>PNG</a> · <a href="../media/TheClive_logo_blanc.svg" download>SVG</a></span></li>
+      <li><a href="../media/TheClive_logo_noir.png" download>Black logo (light background)</a> <span class="when"><a href="../media/TheClive_logo_noir.png" download>PNG</a> · <a href="../media/TheClive_logo_noir.svg" download>SVG</a></span></li>
+    </ul>
+    <p class="label muted sub">Short bio</p>
+    <div class="bio"><div class="head"><span class="label muted">Français</span><button class="copy" type="button" data-target="bio-0" data-done="Copied">Copy</button></div><p class="bio-text" id="bio-0">The Clive est un quatuor rock de Bienne. Son « intergalactic rock » direct, nourri de science-fiction, se vit d'abord sur scène, avec son propre light show. Le troisième album sort en juin 2027 chez Zwicky Records, enregistré à Liverpool au Kempston Street Studios avec James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets). Groupe 100 % indépendant, The Clive tourne lui-même ses clips. Derniers singles : A02 // LOST IN TIME et Z19 // DON'T PANIC.</p></div>
+    <div class="bio"><div class="head"><span class="label muted">Deutsch</span><button class="copy" type="button" data-target="bio-1" data-done="Copied">Copy</button></div><p class="bio-text" id="bio-1">The Clive ist eine Rockband aus Biel. Ihr direkter «Intergalactic Rock» voller Science-Fiction lebt vor allem auf der Bühne, mit eigener Light Show. Das dritte Album erscheint im Juni 2027 bei Zwicky Records, aufgenommen in Liverpool in den Kempston Street Studios mit James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets). Die Band ist zu 100 % unabhängig und dreht ihre Videoclips selbst. Aktuelle Singles: A02 // LOST IN TIME und Z19 // DON'T PANIC.</p></div>
+    <div class="bio"><div class="head"><span class="label muted">English</span><button class="copy" type="button" data-target="bio-2" data-done="Copied">Copy</button></div><p class="bio-text" id="bio-2">The Clive are a rock four-piece from Biel/Bienne, Switzerland. Their straight-ahead “intergalactic rock”, steeped in science fiction, comes alive on stage with their own light show. The third album is out in June 2027 on Zwicky Records, recorded in Liverpool at Kempston Street Studios with James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets). 100% independent, the band make their own music videos. Latest singles: A02 // LOST IN TIME and Z19 // DON'T PANIC.</p></div>
+    <p class="caption muted">Line-up: Malik Nashash · Bastien Jeandrevin · Julien Dornbierer · Jason Zihlmann</p>
   </section>
 
   <section aria-labelledby="h-contact">
@@ -135,7 +164,7 @@
 </footer>
 </div>
 <script>
-document.querySelectorAll('.copy').forEach(function(b){var lab=b.textContent;b.addEventListener('click',function(){var t=b.getAttribute('data-copy');function sel(){var c=b.previousElementSibling,r=document.createRange();r.selectNodeContents(c);var g=getSelection();g.removeAllRanges();g.addRange(r)}function done(){b.textContent=b.getAttribute('data-done');setTimeout(function(){b.textContent=lab},1600)}try{navigator.clipboard.writeText(t).then(done,sel)}catch(e){sel()}})});
+document.querySelectorAll('.copy').forEach(function(b){var lab=b.textContent;b.addEventListener('click',function(){var t=b.getAttribute('data-copy')||document.getElementById(b.getAttribute('data-target')).innerText;function sel(){var c=b.getAttribute('data-target')?document.getElementById(b.getAttribute('data-target')):b.previousElementSibling,r=document.createRange();r.selectNodeContents(c);var g=getSelection();g.removeAllRanges();g.addRange(r)}function done(){b.textContent=b.getAttribute('data-done');setTimeout(function(){b.textContent=lab},1600)}try{navigator.clipboard.writeText(t).then(done,sel)}catch(e){sel()}})});
 </script>
 </body>
 </html>

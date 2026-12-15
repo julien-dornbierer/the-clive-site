@@ -2,8 +2,8 @@
 # Usage (from the repo root): python tools/booking/build.py
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from content import (LANGS, SLUG, Z19_VIDEO, A02_VIDEO, A10_VIDEO, ALBUM, EPK, SPOTIFY,
-                     INSTAGRAM, YOUTUBE, MAIL, PLOT, PLOT_PRINT)
+from content import (LANGS, SLUG, Z19_VIDEO, A02_VIDEO, A10_VIDEO, ALBUM, SPOTIFY,
+                     INSTAGRAM, YOUTUBE, MAIL, MEDIA, PRESS_PHOTOS, BIOS, LINEUP)
 
 OUT = os.path.join("site", "booking", SLUG)
 ORDER = ["fr", "de", "en"]
@@ -34,7 +34,23 @@ HEAD = """<!doctype html>
 .clip+.clip{{margin-top:var(--s6)}}
 .clip .caps{{margin:var(--s4) 0 0;font-size:15px}}
 .clip .caps:first-child{{margin-top:0}}
-.plot{{display:block;width:100%;height:auto;margin-top:var(--s5);border:1px solid var(--line)}}
+.thumbs{{display:grid;grid-template-columns:1fr 1fr;gap:var(--s4);margin-top:var(--s4)}}
+@media (max-width:560px){{.thumbs{{grid-template-columns:1fr}}}}
+.thumbs figure{{margin:0}}
+.thumbs img{{display:block;width:100%;height:auto;border:1px solid var(--line)}}
+.thumbs figcaption{{margin-top:var(--s2);font-size:14px;line-height:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 var(--s3)}}
+.thumbs figcaption a{{color:var(--ink)}}
+.thumbs figcaption a:hover{{color:var(--accent-hi)}}
+ul.dl{{list-style:none;margin:var(--s4) 0 0;padding:0}}
+ul.dl li{{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 var(--s4);padding-block:var(--s2);font-size:14px;line-height:20px;border-bottom:1px solid var(--line)}}
+ul.dl li a{{text-decoration:none;color:var(--ink)}}
+ul.dl li a:hover{{color:var(--accent-hi)}}
+ul.dl li .when{{color:var(--muted)}}
+.bio{{margin-top:var(--s4);padding:var(--s4);background:var(--surface);border:1px solid var(--line)}}
+.bio p{{margin:0}}
+.bio .head{{display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--s2)}}
+.bio-text{{font-size:15px;line-height:24px}}
+.sub{{margin:var(--s5) 0 0}}
 .facts+.actions,.prose+.actions{{margin-top:var(--s4)}}
 .keyfacts{{margin-top:var(--s5)}}
 </style>
@@ -65,7 +81,7 @@ FOOT = """</main>
 </footer>
 </div>
 <script>
-document.querySelectorAll('.copy').forEach(function(b){{var lab=b.textContent;b.addEventListener('click',function(){{var t=b.getAttribute('data-copy');function sel(){{var c=b.previousElementSibling,r=document.createRange();r.selectNodeContents(c);var g=getSelection();g.removeAllRanges();g.addRange(r)}}function done(){{b.textContent=b.getAttribute('data-done');setTimeout(function(){{b.textContent=lab}},1600)}}try{{navigator.clipboard.writeText(t).then(done,sel)}}catch(e){{sel()}}}})}});
+document.querySelectorAll('.copy').forEach(function(b){{var lab=b.textContent;b.addEventListener('click',function(){{var t=b.getAttribute('data-copy')||document.getElementById(b.getAttribute('data-target')).innerText;function sel(){{var c=b.getAttribute('data-target')?document.getElementById(b.getAttribute('data-target')):b.previousElementSibling,r=document.createRange();r.selectNodeContents(c);var g=getSelection();g.removeAllRanges();g.addRange(r)}}function done(){{b.textContent=b.getAttribute('data-done');setTimeout(function(){{b.textContent=lab}},1600)}}try{{navigator.clipboard.writeText(t).then(done,sel)}}catch(e){{sel()}}}})}});
 </script>
 </body>
 </html>
@@ -122,10 +138,26 @@ def page(code):
     o.append('  </section>\n\n')
 
     o.append(f'  <section aria-labelledby="h-refs">\n    <h2 class="label" id="h-refs">{c["h_refs"]}</h2>\n')
-    o.append(facts(c["refs"]) + '  </section>\n\n')
+    o.append(f'    <div class="prose"><p>{c["refs"]}</p></div>\n  </section>\n\n')
 
-    o.append(f'  <section aria-labelledby="h-press">\n    <h2 class="label" id="h-press">{c["h_press"]}</h2>\n')
-    o.append(f'    <div class="actions" style="margin-top:0">{ext(EPK, c["press_btn"])}</div>\n  </section>\n\n')
+    o.append(f'  <section aria-labelledby="h-kit">\n    <h2 class="label" id="h-kit">{c["h_kit"]}</h2>\n')
+    o.append(f'    <div class="prose"><p>{c["kit_intro"]}</p></div>\n    <div class="thumbs">\n')
+    for thumb, full, label, size in (("thumb_16x9.jpg", "TheClive_photo-groupe_16x9.jpg", c["photo_169"], "3840 × 2160"),
+                                     ("thumb_4x3.jpg", "TheClive_photo-groupe_4x3.jpg", c["photo_43"], "3600 × 2688")):
+        o.append(f'      <figure><a href="{MEDIA}{full}" download><img src="{MEDIA}{thumb}" alt="{c["photo_alt"]}" width="720" loading="lazy"></a>'
+                 f'<figcaption><span>{label}</span><a href="{MEDIA}{full}" download>{c["dl"]} · {size}</a></figcaption></figure>\n')
+    o.append('    </div>\n    <ul class="dl caps">\n')
+    for i, href in enumerate(PRESS_PHOTOS, 1):
+        o.append(f'      <li><a href="{href}">{c["press_photo"]} 0{i}</a> <span class="when">{c["press_credit"]}</span></li>\n')
+    o.append(f'      <li><a href="{MEDIA}TheClive_logo_blanc.png" download>{c["logo_w"]}</a> <span class="when"><a href="{MEDIA}TheClive_logo_blanc.png" download>PNG</a> · <a href="{MEDIA}TheClive_logo_blanc.svg" download>SVG</a></span></li>\n')
+    o.append(f'      <li><a href="{MEDIA}TheClive_logo_noir.png" download>{c["logo_b"]}</a> <span class="when"><a href="{MEDIA}TheClive_logo_noir.png" download>PNG</a> · <a href="{MEDIA}TheClive_logo_noir.svg" download>SVG</a></span></li>\n')
+    o.append('    </ul>\n')
+    o.append(f'    <p class="label muted sub">{c["h_bio"]}</p>\n')
+    for i, (lname, text) in enumerate(BIOS):
+        o.append(f'    <div class="bio"><div class="head"><span class="label muted">{lname}</span>'
+                 f'<button class="copy" type="button" data-target="bio-{i}" data-done="{c["copied"]}">{c["copy"]}</button></div>'
+                 f'<p class="bio-text" id="bio-{i}">{text}</p></div>\n')
+    o.append(f'    <p class="caption muted">{c["lineup_label"]} : {LINEUP}</p>\n  </section>\n\n'.replace(" : ", " : " if code == "fr" else ": "))
 
     o.append(f'  <section aria-labelledby="h-contact">\n    <h2 class="label" id="h-contact">{c["h_contact"]}</h2>\n')
     o.append(f'    <p class="label muted" style="margin:0 0 var(--s3)">{c["contact_label"]}</p>\n')

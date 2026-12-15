@@ -23,7 +23,23 @@
 .clip+.clip{margin-top:var(--s6)}
 .clip .caps{margin:var(--s4) 0 0;font-size:15px}
 .clip .caps:first-child{margin-top:0}
-.plot{display:block;width:100%;height:auto;margin-top:var(--s5);border:1px solid var(--line)}
+.thumbs{display:grid;grid-template-columns:1fr 1fr;gap:var(--s4);margin-top:var(--s4)}
+@media (max-width:560px){.thumbs{grid-template-columns:1fr}}
+.thumbs figure{margin:0}
+.thumbs img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.thumbs figcaption{margin-top:var(--s2);font-size:14px;line-height:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 var(--s3)}
+.thumbs figcaption a{color:var(--ink)}
+.thumbs figcaption a:hover{color:var(--accent-hi)}
+ul.dl{list-style:none;margin:var(--s4) 0 0;padding:0}
+ul.dl li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 var(--s4);padding-block:var(--s2);font-size:14px;line-height:20px;border-bottom:1px solid var(--line)}
+ul.dl li a{text-decoration:none;color:var(--ink)}
+ul.dl li a:hover{color:var(--accent-hi)}
+ul.dl li .when{color:var(--muted)}
+.bio{margin-top:var(--s4);padding:var(--s4);background:var(--surface);border:1px solid var(--line)}
+.bio p{margin:0}
+.bio .head{display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--s2)}
+.bio-text{font-size:15px;line-height:24px}
+.sub{margin:var(--s5) 0 0}
 .facts+.actions,.prose+.actions{margin-top:var(--s4)}
 .keyfacts{margin-top:var(--s5)}
 </style>
@@ -61,7 +77,7 @@
 </footer>
 </div>
 <script>
-document.querySelectorAll('.copy').forEach(function(b){var lab=b.textContent;b.addEventListener('click',function(){var t=b.getAttribute('data-copy');function sel(){var c=b.previousElementSibling,r=document.createRange();r.selectNodeContents(c);var g=getSelection();g.removeAllRanges();g.addRange(r)}function done(){b.textContent=b.getAttribute('data-done');setTimeout(function(){b.textContent=lab},1600)}try{navigator.clipboard.writeText(t).then(done,sel)}catch(e){sel()}})});
+document.querySelectorAll('.copy').forEach(function(b){var lab=b.textContent;b.addEventListener('click',function(){var t=b.getAttribute('data-copy')||document.getElementById(b.getAttribute('data-target')).innerText;function sel(){var c=b.getAttribute('data-target')?document.getElementById(b.getAttribute('data-target')):b.previousElementSibling,r=document.createRange();r.selectNodeContents(c);var g=getSelection();g.removeAllRanges();g.addRange(r)}function done(){b.textContent=b.getAttribute('data-done');setTimeout(function(){b.textContent=lab},1600)}try{navigator.clipboard.writeText(t).then(done,sel)}catch(e){sel()}})});
 </script>
 </body>
 </html>
