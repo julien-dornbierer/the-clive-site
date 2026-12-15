@@ -32,7 +32,8 @@ n'y mets jamais de stratégie interne, de budget, de contacts privés ni le titr
 - `site/booking/tc-4d81b7/` : page booking **non répertoriée** pour les programmateurs (noindex, hors sitemap et navigation, ne jamais
   la lier depuis une page publique), FR, DE et EN (choix de langue à la racine), demandée par Julien le 16.12.2026. Générée par
   `tools/booking/build.py` à partir de `tools/booking/content.py` : présentation, clips Z19 (YouTube, à passer à l'ID final après le
-  20.12) et A02 intégrés, bouton vers le premier rendu du clip A10 (Drive, inédit, titre jamais affiché), bouton vers l'album
+  20.12) et A02 intégrés, version provisoire du clip A10 (YouTube non répertorié 8G1Rrra3Thw, inédit, titre jamais affiché ;
+  « light show » dans toutes les langues, concert de salon, pas exactement le matériel du live), bouton vers l'album
   complet (dossier Drive partagé par lien, fichiers nommés par codes, tags ID3 nettoyés), infos live, plan de scène, références,
   EPK, contact booking. Pas de durée d'existence du groupe ni de titre d'album.
 - `site/assets/style.css` : styles partagés (lien versionné `?v=N` dans les pages : incrémenter N à chaque changement du CSS, sinon les navigateurs gardent l'ancien), couleurs en variables CSS (`--void`, `--surface`, `--line`, `--ink`, `--muted`, `--accent` = rouge du clip A02 #990001 depuis le 06.11.2026, `--accent-hi` = rouge clair pour texte et contours sur fond noir).

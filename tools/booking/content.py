@@ -4,7 +4,7 @@
 SLUG = "tc-4d81b7"
 Z19_VIDEO = "pX2OHMzeDq8"      # provisional cut (unlisted); replace with the final ID after 20.12.2026
 A02_VIDEO = "tvCrLse6IT0"      # official video, public
-A10_CLIP = "https://drive.google.com/file/d/13ZMvVKpGwXgWkYDy0ZxsdlOw0M_sDTMs/view"   # first cut, unreleased
+A10_VIDEO = "8G1Rrra3Thw"      # provisional cut (unlisted YouTube), unreleased
 ALBUM = "https://drive.google.com/drive/folders/1RSZwZAYJ9-A8_ayADpTOGmBLB5Iwx690"     # 11 tracks, codes only
 EPK = "https://drive.google.com/drive/folders/19b0hrpm29Hma1S8oz8RO3ntGw73y_liC"
 SPOTIFY = "https://open.spotify.com/artist/47yrP8BFVfdiWrKkcgoHmh"
@@ -20,7 +20,7 @@ LANGS = {
     "page_title": "Booking — The Clive",
     "top_label": "Booking · page privée, merci de ne pas la partager",
     "intro": [
-        "The Clive, quatuor rock de Bienne. Un « intergalactic rock » direct, nourri de science-fiction, et un live pensé comme un spectacle, avec sa propre lumière.",
+        "The Clive, quatuor rock de Bienne. Un « intergalactic rock » direct, nourri de science-fiction, et un live pensé comme un spectacle, avec son propre light show.",
         "Troisième album en juin 2027 chez Zwicky Records, enregistré à Liverpool au Kempston Street Studios avec James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets) et masterisé par Kevin Tuffy. Le groupe est 100 % indépendant, autoproduit et autofinancé, et fait ses clips lui-même.",
     ],
     "keyfacts": [
@@ -33,8 +33,7 @@ LANGS = {
     "z19_title": "Z19 // DON'T PANIC",
     "z19_caption": "Deuxième single, sorti le 18.12.2026. Clip fait maison, tourné sur fond vert par le groupe et ses amis. Version provisoire : la version finale est en ligne le 20.12.2026 à 18 h.",
     "a10_title": "A10",
-    "a10_caption": "Troisième single, février 2027. Premier rendu du clip, tourné par le groupe avec sa propre lumière : barres à têtes mobiles, strobes, miroir et machine à brouillard. C'est un clip, pas une captation live, mais c'est le même matériel qu'en concert. Inédit : merci de le garder pour vous.",
-    "a10_btn": "Voir le clip A10",
+    "a10_caption": "Troisième single, février 2027. Version provisoire du clip, tournée par le groupe lors d'un concert de salon avec son propre light show. Ce n'est pas exactement le matériel du live, mais c'est la même idée : un premier aperçu. Le light show est encore en développement et sera adapté pour la scène. Inédit : merci de le garder pour vous.",
     "a02_title": "A02 // LOST IN TIME",
     "a02_caption": "Premier single, sorti le 13.11.2026. Clip réalisé par Pierre Daendliker au col du Sanetsch.",
     "h_album": "L'album",
@@ -44,8 +43,8 @@ LANGS = {
     "h_live": "Live",
     "live": [
         ("Ce que le groupe amène", "Backline, retours in-ear (rack IEM et splitter), DI, multipaire 16 voies vers la régie"),
-        ("Lumière", "Show lumière propre au groupe, programmé morceau par morceau : barres à têtes mobiles, strobes, washes, miroir, machine à brouillard, toile de fond s'il y a de quoi l'accrocher. Il s'adapte à la scène et rend encore mieux à la nuit tombée."),
-        ("Créneau", "Le soir de préférence, pour la lumière, mais ce n'est pas une condition"),
+        ("Light show", "Light show propre au groupe, programmé morceau par morceau : barres à têtes mobiles, strobes, washes, miroir, machine à brouillard, toile de fond s'il y a de quoi l'accrocher. Il s'adapte à la scène et rend encore mieux à la nuit tombée."),
+        ("Créneau", "Le soir de préférence, pour le light show, mais ce n'est pas une condition"),
         ("Ce qu'il faut sur place", "Façade, alimentation fantôme, éclairage de face, prises 230 V (voir le plan de scène)"),
         ("Fiche technique", "Complète, sur demande à " + MAIL),
     ],
@@ -71,7 +70,7 @@ LANGS = {
     "page_title": "Booking — The Clive",
     "top_label": "Booking · private Seite, bitte nicht weitergeben",
     "intro": [
-        "The Clive, eine Rockband aus Biel. Direkter «Intergalactic Rock» voller Science-Fiction, und ein Live-Set, das als Show gedacht ist, mit eigener Lichtshow.",
+        "The Clive, eine Rockband aus Biel. Direkter «Intergalactic Rock» voller Science-Fiction, und ein Live-Set, das als Show gedacht ist, mit eigener Light Show.",
         "Das dritte Album erscheint im Juni 2027 bei Zwicky Records, aufgenommen in Liverpool in den Kempston Street Studios mit James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets), gemastert von Kevin Tuffy. Die Band ist zu 100 % unabhängig, selbst produziert und selbst finanziert und dreht ihre Videoclips selbst.",
     ],
     "keyfacts": [
@@ -84,8 +83,7 @@ LANGS = {
     "z19_title": "Z19 // DON'T PANIC",
     "z19_caption": "Zweite Single, erschienen am 18.12.2026. Selbstgemachter Clip, von der Band und ihren Freunden vor dem Greenscreen gedreht. Provisorische Version: die finale Version ist ab 20.12.2026, 18 Uhr online.",
     "a10_title": "A10",
-    "a10_caption": "Dritte Single, Februar 2027. Erste Schnittfassung des Clips, von der Band mit ihrer eigenen Lichtshow gedreht: Moving-Head-Bars, Strobes, Spiegel und Nebelmaschine. Es ist ein Videoclip, keine Live-Aufnahme, aber es ist dasselbe Material wie im Konzert. Unveröffentlicht: bitte für sich behalten.",
-    "a10_btn": "Clip A10 ansehen",
+    "a10_caption": "Dritte Single, Februar 2027. Provisorische Version des Clips, von der Band bei einem Wohnzimmerkonzert mit ihrer eigenen Light Show gedreht. Es ist nicht genau das Material vom Live-Set, aber dieselbe Idee: ein erster Eindruck. Die Light Show wird noch weiterentwickelt und für die Bühne angepasst. Unveröffentlicht: bitte für sich behalten.",
     "a02_title": "A02 // LOST IN TIME",
     "a02_caption": "Erste Single, erschienen am 13.11.2026. Clip von Pierre Daendliker, gedreht auf dem Sanetschpass.",
     "h_album": "Das Album",
@@ -95,8 +93,8 @@ LANGS = {
     "h_live": "Live",
     "live": [
         ("Die Band bringt mit", "Backline, In-Ear-Monitoring (IEM-Rack und Splitter), DIs, 16-Kanal-Multicore zum FOH"),
-        ("Licht", "Eigene Lichtshow, Song für Song programmiert: Moving-Head-Bars, Strobes, Washes, Spiegel, Nebelmaschine, Backdrop wenn es eine Aufhängung gibt. Sie passt sich der Bühne an und wirkt nach Einbruch der Dunkelheit am besten."),
-        ("Slot", "Am liebsten abends, wegen des Lichts, aber keine Bedingung"),
+        ("Light Show", "Eigene Light Show, Song für Song programmiert: Moving-Head-Bars, Strobes, Washes, Spiegel, Nebelmaschine, Backdrop wenn es eine Aufhängung gibt. Sie passt sich der Bühne an und wirkt nach Einbruch der Dunkelheit am besten."),
+        ("Slot", "Am liebsten abends, wegen der Light Show, aber keine Bedingung"),
         ("Vor Ort benötigt", "PA, Phantomspeisung, Frontlicht, 230-V-Anschlüsse (siehe Stageplot)"),
         ("Technical Rider", "Vollständig, auf Anfrage an " + MAIL),
     ],
@@ -135,8 +133,7 @@ LANGS = {
     "z19_title": "Z19 // DON'T PANIC",
     "z19_caption": "Second single, out 18.12.2026. Homemade video, shot against a green screen by the band and their friends. Provisional cut: the final version goes live on 20.12.2026 at 6 pm CET.",
     "a10_title": "A10",
-    "a10_caption": "Third single, February 2027. First cut of the video, shot by the band with their own light show: moving-head bars, strobes, mirror and haze. It is a music video, not a live recording, but it is the same gear as on stage. Unreleased: please keep it to yourself.",
-    "a10_btn": "Watch the A10 video",
+    "a10_caption": "Third single, February 2027. Provisional cut of the video, shot by the band at a living-room concert with their own light show. It is not exactly the gear of the live show, but it is the same idea: a first glimpse. The light show is still in development and will be adapted for the stage. Unreleased: please keep it to yourself.",
     "a02_title": "A02 // LOST IN TIME",
     "a02_caption": "First single, out 13.11.2026. Directed by Pierre Daendliker, filmed at the Sanetsch Pass.",
     "h_album": "The album",
@@ -146,8 +143,8 @@ LANGS = {
     "h_live": "Live",
     "live": [
         ("The band bring", "Backline, in-ear monitoring (IEM rack and splitter), DIs, 16-channel multicore to FOH"),
-        ("Lights", "The band's own light show, programmed song by song: moving-head bars, strobes, washes, mirror, haze, backdrop when there is something to hang it from. It adapts to the stage and looks even better after dark."),
-        ("Slot", "Evening preferred, for the lights, but not a requirement"),
+        ("Light show", "The band's own light show, programmed song by song: moving-head bars, strobes, washes, mirror, haze, backdrop when there is something to hang it from. It adapts to the stage and looks even better after dark."),
+        ("Slot", "Evening preferred, for the light show, but not a requirement"),
         ("Needed on site", "PA, phantom power, front light, 230 V power (see the stage plot)"),
         ("Technical rider", "Full rider on request at " + MAIL),
     ],

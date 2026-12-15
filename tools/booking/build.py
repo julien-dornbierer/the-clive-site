@@ -2,7 +2,7 @@
 # Usage (from the repo root): python tools/booking/build.py
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from content import (LANGS, SLUG, Z19_VIDEO, A02_VIDEO, A10_CLIP, ALBUM, EPK, SPOTIFY,
+from content import (LANGS, SLUG, Z19_VIDEO, A02_VIDEO, A10_VIDEO, ALBUM, EPK, SPOTIFY,
                      INSTAGRAM, YOUTUBE, MAIL, PLOT, PLOT_PRINT)
 
 OUT = os.path.join("site", "booking", SLUG)
@@ -107,8 +107,8 @@ def page(code):
     o.append(yt(Z19_VIDEO, f'The Clive, {c["z19_title"]}, {c["video_word"]}'))
     o.append(f'    <p class="caps">{c["z19_title"]}</p>\n    <p class="caption muted">{c["z19_caption"]}</p>\n    </div>\n')
     o.append('    <div class="clip">\n')
-    o.append(f'    <p class="caps">{c["a10_title"]}</p>\n    <p class="caption muted">{c["a10_caption"]}</p>\n')
-    o.append(f'    <div class="actions">{ext(A10_CLIP, c["a10_btn"], "btn solid")}</div>\n    </div>\n')
+    o.append(yt(A10_VIDEO, f'The Clive, {c["a10_title"]}, {c["video_word"]}'))
+    o.append(f'    <p class="caps">{c["a10_title"]}</p>\n    <p class="caption muted">{c["a10_caption"]}</p>\n    </div>\n')
     o.append('    <div class="clip">\n')
     o.append(yt(A02_VIDEO, f'The Clive, {c["a02_title"]}, {c["video_word"]}'))
     o.append(f'    <p class="caps">{c["a02_title"]}</p>\n    <p class="caption muted">{c["a02_caption"]}</p>\n    </div>\n  </section>\n\n')
