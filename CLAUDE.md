@@ -34,7 +34,7 @@ n'y mets jamais de stratégie interne, de budget, de contacts privés ni le titr
   `tools/booking/build.py` à partir de `tools/booking/content.py` : présentation, clips Z19 (YouTube, à passer à l'ID final après le
   20.12) et A02 intégrés, version provisoire du clip A10 (YouTube non répertorié 8G1Rrra3Thw, inédit, titre jamais affiché ;
   « light show » dans toutes les langues, concert de salon, pas exactement le matériel du live), bouton vers l'album
-  complet (dossier Drive partagé par lien, fichiers nommés par codes, tags ID3 nettoyés), infos live, plan de scène, références,
+  complet (dossier Drive partagé par lien, fichiers nommés par codes, tags ID3 nettoyés), infos live (plan de scène retiré le 16.12.2026 : design jugé trop « IA » par Julien, sur demande seulement), références,
   EPK, contact booking. Pas de durée d'existence du groupe ni de titre d'album.
 - `site/assets/style.css` : styles partagés (lien versionné `?v=N` dans les pages : incrémenter N à chaque changement du CSS, sinon les navigateurs gardent l'ancien), couleurs en variables CSS (`--void`, `--surface`, `--line`, `--ink`, `--muted`, `--accent` = rouge du clip A02 #990001 depuis le 06.11.2026, `--accent-hi` = rouge clair pour texte et contours sur fond noir).
 - `site/assets/fonts/` : Jost 400/500/600 auto-hébergée (aucun appel à Google Fonts).

@@ -119,9 +119,7 @@ def page(code):
 
     o.append(f'  <section aria-labelledby="h-live">\n    <h2 class="label" id="h-live">{c["h_live"]}</h2>\n')
     o.append(facts(c["live"]))
-    o.append(f'    <img class="plot" src="{PLOT}" alt="{c["plot_alt"]}" width="1800" height="1200" loading="lazy">\n')
-    o.append(f'    <p class="caption muted">{c["plot_caption"]}</p>\n')
-    o.append(f'    <div class="actions">{ext(PLOT_PRINT, c["plot_btn"])}</div>\n  </section>\n\n')
+    o.append('  </section>\n\n')
 
     o.append(f'  <section aria-labelledby="h-refs">\n    <h2 class="label" id="h-refs">{c["h_refs"]}</h2>\n')
     o.append(facts(c["refs"]) + '  </section>\n\n')
