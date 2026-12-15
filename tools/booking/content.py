@@ -20,9 +20,9 @@ PRESS_PHOTOS = [   # Pierre Daendliker, credit required (Drive, public EPK)
 LINEUP = "Malik Nashash · Bastien Jeandrevin · Julien Dornbierer · Jason Zihlmann"
 # Short bios, same on every language page (the booker copies the one they need)
 BIOS = [
-    ("Français", "The Clive est un quatuor rock de Bienne. Son « intergalactic rock » direct, nourri de science-fiction, se vit d'abord sur scène, avec son propre light show. Le troisième album sort en juin 2027 chez Zwicky Records, enregistré à Liverpool au Kempston Street Studios avec James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets). Groupe 100 % indépendant, The Clive tourne lui-même ses clips. Derniers singles : A02 // LOST IN TIME et Z19 // DON'T PANIC."),
-    ("Deutsch", "The Clive ist eine Rockband aus Biel. Ihr direkter «Intergalactic Rock» voller Science-Fiction lebt vor allem auf der Bühne, mit eigener Light Show. Das dritte Album erscheint im Juni 2027 bei Zwicky Records, aufgenommen in Liverpool in den Kempston Street Studios mit James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets). Die Band ist zu 100 % unabhängig und dreht ihre Videoclips selbst. Aktuelle Singles: A02 // LOST IN TIME und Z19 // DON'T PANIC."),
-    ("English", "The Clive are a rock four-piece from Biel/Bienne, Switzerland. Their straight-ahead “intergalactic rock”, steeped in science fiction, comes alive on stage with their own light show. The third album is out in June 2027 on Zwicky Records, recorded in Liverpool at Kempston Street Studios with James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets). 100% independent, the band make their own music videos. Latest singles: A02 // LOST IN TIME and Z19 // DON'T PANIC."),
+    ("Français", "The Clive est un quatuor rock de Bienne. Son « intergalactic rock » direct, nourri de science-fiction, se vit d'abord sur scène, avec son propre light show. Le troisième album sort en juin 2027 chez Zwicky Records, enregistré à Liverpool au Kempston Street Studios avec James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets). Groupe 100 % indépendant, The Clive a réalisé lui-même les clips de Z19 et d'A10. Derniers singles : A02 // LOST IN TIME et Z19 // DON'T PANIC."),
+    ("Deutsch", "The Clive ist eine Rockband aus Biel. Ihr direkter «Intergalactic Rock» voller Science-Fiction lebt vor allem auf der Bühne, mit eigener Light Show. Das dritte Album erscheint im Juni 2027 bei Zwicky Records, aufgenommen in Liverpool in den Kempston Street Studios mit James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets). Die Band ist zu 100 % unabhängig und hat die Videoclips zu Z19 und A10 selbst gemacht. Aktuelle Singles: A02 // LOST IN TIME und Z19 // DON'T PANIC."),
+    ("English", "The Clive are a rock four-piece from Biel/Bienne, Switzerland. Their straight-ahead “intergalactic rock”, steeped in science fiction, comes alive on stage with their own light show. The third album is out in June 2027 on Zwicky Records, recorded in Liverpool at Kempston Street Studios with James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets). 100% independent, the band made the Z19 and A10 videos themselves. Latest singles: A02 // LOST IN TIME and Z19 // DON'T PANIC."),
 ]
 
 LANGS = {
@@ -32,7 +32,7 @@ LANGS = {
     "top_label": "Booking · page privée, merci de ne pas la partager",
     "intro": [
         "The Clive, quatuor rock de Bienne. Un « intergalactic rock » direct, nourri de science-fiction, et un live pensé comme un spectacle, avec son propre light show.",
-        "Troisième album en juin 2027 chez Zwicky Records, enregistré à Liverpool au Kempston Street Studios avec James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets) et masterisé par Kevin Tuffy. Le groupe est 100 % indépendant, autoproduit et autofinancé, et fait ses clips lui-même.",
+        "Troisième album en juin 2027 chez Zwicky Records, enregistré à Liverpool au Kempston Street Studios avec James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets) et masterisé par Kevin Tuffy. Le groupe est 100 % indépendant, autoproduit et autofinancé, et a réalisé lui-même les clips de Z19 et d'A10.",
     ],
     "keyfacts": [
         ("Formation", "4 musiciens, uniquement des compositions"),
@@ -86,7 +86,7 @@ LANGS = {
     "top_label": "Booking · private Seite, bitte nicht weitergeben",
     "intro": [
         "The Clive, eine Rockband aus Biel. Direkter «Intergalactic Rock» voller Science-Fiction, und ein Live-Set, das als Show gedacht ist, mit eigener Light Show.",
-        "Das dritte Album erscheint im Juni 2027 bei Zwicky Records, aufgenommen in Liverpool in den Kempston Street Studios mit James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets), gemastert von Kevin Tuffy. Die Band ist zu 100 % unabhängig, selbst produziert und selbst finanziert und dreht ihre Videoclips selbst.",
+        "Das dritte Album erscheint im Juni 2027 bei Zwicky Records, aufgenommen in Liverpool in den Kempston Street Studios mit James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets), gemastert von Kevin Tuffy. Die Band ist zu 100 % unabhängig, selbst produziert und selbst finanziert und hat die Videoclips zu Z19 und A10 selbst gemacht.",
     ],
     "keyfacts": [
         ("Besetzung", "4 Musiker, ausschliesslich eigene Songs"),
@@ -140,7 +140,7 @@ LANGS = {
     "top_label": "Booking · private page, please do not share",
     "intro": [
         "The Clive, a rock four-piece from Biel/Bienne, Switzerland. Straight-ahead “intergalactic rock” steeped in science fiction, and a live set built as a show, with its own light show.",
-        "Third album out in June 2027 on Zwicky Records, recorded in Liverpool at Kempston Street Studios with James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets) and mastered by Kevin Tuffy. The band are 100% independent, self-released and self-funded, and make their own music videos.",
+        "Third album out in June 2027 on Zwicky Records, recorded in Liverpool at Kempston Street Studios with James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets) and mastered by Kevin Tuffy. The band are 100% independent, self-released and self-funded, and made the Z19 and A10 videos themselves.",
     ],
     "keyfacts": [
         ("Line-up", "4 musicians, original songs only"),
