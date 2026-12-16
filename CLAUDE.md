@@ -48,7 +48,7 @@ n'y mets jamais de stratégie interne, de budget, de contacts privés ni le titr
   04_reseau-et-historique.md + ajouts de Julien du 16.12.2026 : Hacienda, La Coupole, Morgins, Les Hivernales, Champex-Lac, Magic Masses). Section « Pour votre communication » :
   photos presse 01-03 de Pierre Daendliker (tournage A02) en premier, logos officiels PNG/SVG (catalogue LOGO), aucun visuel Z19 (décision du 16.12.2026),
   pochette de l'album en JPG, mention « pour l'instant photos du tournage du premier clip, photos officielles de l'album et de la tournée bientôt disponibles »,
-  listes de références suivies de « et bien d'autres » / « und viele mehr » / « and many more », tout dans `site/booking/tc-4d81b7/media/` ; bios courtes FR/DE/EN avec bouton Copier ; plus de lien vers le dossier EPK. Contact booking. Pas de durée d'existence
+  listes de références suivies de « et bien d'autres » / « und viele mehr » / « and many more », tout dans `site/booking/tc-4d81b7/media/` ; bios courtes FR/DE/EN avec bouton Copier ; plus de lien vers le dossier EPK. Faits clés (16.12.2026) : formation 4 musiciens avec instruments + 1 technicien son (sans nom), set flexible 30 à 75 min (60 en standard), disponibles dès mai 2027 sans limite de région. Contact booking. Pas de durée d'existence
   du groupe ni de titre d'album.
 - `site/assets/style.css` : styles partagés (lien versionné `?v=N` dans les pages : incrémenter N à chaque changement du CSS, sinon les navigateurs gardent l'ancien), couleurs en variables CSS (`--void`, `--surface`, `--line`, `--ink`, `--muted`, `--accent` = rouge du clip A02 #990001 depuis le 06.11.2026, `--accent-hi` = rouge clair pour texte et contours sur fond noir).
 - `site/assets/fonts/` : Jost 400/500/600 auto-hébergée (aucun appel à Google Fonts).
