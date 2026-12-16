@@ -45,9 +45,9 @@
 <circle cx="390.9" cy="438.1" r="5.2" fill="none" stroke="#1d1d1b" stroke-width="0.8"/>
 <circle cx="407.5" cy="488.0" r="20.8" fill="none" stroke="#1d1d1b" stroke-width="1" stroke-dasharray="3 2"/>
 <circle cx="546.9" cy="490.1" r="22.9" fill="none" stroke="#1d1d1b" stroke-width="1" stroke-dasharray="3 2"/>
-<rect x="579.1" y="374.6" width="35.4" height="25.0" rx="3" fill="#dde8f1" stroke="#2b6496" stroke-width="1.4"/>
-<text x="596.8" y="391.3" font-size="10.649999999999999" font-weight="600" text-anchor="middle" fill="#2b6496">MIDI</text>
-<line x1="614.5" y1="387.1" x2="664.4" y2="387.1" stroke="#2b6496" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+<rect x="505.3" y="378.8" width="31.2" height="20.8" rx="3" fill="#dde8f1" stroke="#2b6496" stroke-width="1.4"/>
+<text x="520.9" y="393.4" font-size="9.94" font-weight="600" text-anchor="middle" fill="#2b6496">MIDI</text>
+<line x1="536.5" y1="389.2" x2="664.4" y2="389.2" stroke="#2b6496" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3"/>
 <text x="472.0" y="536.9" font-size="14.91" font-weight="600" text-anchor="middle" fill="#2b6496">DRUMS · 1–10</text>
 <text x="472.0" y="580.6" font-size="13.489999999999998" font-weight="400" text-anchor="middle" fill="#1d1d1b">riser ~3 × 2 m (2 × 2 m OK) · h 40 cm</text>
 <rect x="664.4" y="372.6" width="104.0" height="64.5" rx="0" fill="#dde8f1" stroke="#2b6496" stroke-width="1.6"/>

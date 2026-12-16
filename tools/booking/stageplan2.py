@@ -182,9 +182,9 @@ def plot():
     cym(4.66, 3.22, 0.23)                # crash
     cym(3.26, 3.2, 0.27)                 # ride
     # drummer's MIDI controller: starts songs, samples and light cues; cable to the computer in the rack
-    r(5.2, 2.28, 0.34, 0.24, fill=PAPER, sw=2.2, rx=4)
-    t(5.2, 2.33, "MIDI", size=15, weight=600)
-    ln(5.37, 2.28, 5.85, 2.28, sw=1.8, dash="4 4")
+    r(4.47, 2.3, 0.3, 0.2, fill=PAPER, sw=2.2, rx=4)      # above the snare, within the drummer's reach
+    t(4.47, 2.345, "MIDI", size=14, weight=600)
+    ln(4.62, 2.3, 5.85, 2.3, sw=1.8, dash="4 4")
     t(4, 3.72, "DRUMS", size=21, weight=600, ls=1)
     chip(4, 2.13, "1–10")
 
