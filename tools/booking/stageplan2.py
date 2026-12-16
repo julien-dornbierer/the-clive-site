@@ -147,11 +147,11 @@ def plot():
     t(4, 0.24, "UPSTAGE", size=17, weight=500, fill=MUTE, ls=4)
 
     # backdrop and its uplights
-    ln(1, 1.0, 7, 1.0, sw=7)
-    t(4, 0.62, "WHITE BACKDROP 6 × 4 m", size=20, weight=600, ls=1)
-    t(4, 0.84, "hung from a pipe or truss at ~4 m", size=18, fill=MUTE)
+    ln(1, 1.0, 7, 1.0, sw=6, dash="16 9")
+    t(4, 0.62, "WHITE BACKDROP 6 × 4 m  ·  OPTIONAL", size=20, weight=600, ls=1)
+    t(4, 0.84, "only if the venue has a pipe or truss at ~4 m; the uplights go with it", size=18, fill=MUTE)
     for x in (1.7, 6.3):
-        r(x, 1.5, 0.25, 0.25, fill=ACC_L, stroke=ACC, sw=2.4)
+        r(x, 1.5, 0.25, 0.25, fill=ACC_L, stroke=ACC, sw=2.4, dash="6 4")
         ln(x, 1.36, x, 1.12, stroke=ACC, sw=2.4, arrow="aa")
         t(x, 1.86, "uplight", size=18, fill=ACC, weight=500)
 
@@ -159,13 +159,14 @@ def plot():
     r(4, 1.72, 1.24, 0.45, fill=GREY_L, stroke=INK, sw=2)
     for x in (3.64, 4.36):
         r(x, 1.72, 0.52, 0.215, fill=ACC_L, stroke=ACC, sw=2.4)
-    t(4, 1.37, "2 LED bars · 12 moving heads, on their case", size=18, fill=ACC, weight=500)
-    r(5.0, 1.72, 0.32, 0.39, fill=ACC_L, stroke=ACC, sw=2.4)
-    t(5.22, 1.78, "hazer", size=18, fill=ACC, weight=500, anchor="start")
+    t(4, 1.37, "2 LED bars · 12 moving heads, on their case on the floor", size=18, fill=ACC, weight=500)
+    r(5.0, 1.72, 0.32, 0.39, fill=ACC_L, stroke=ACC, sw=2.4, dash="6 4")
+    t(5.22, 1.7, "hazer", size=18, fill=ACC, weight=500, anchor="start")
+    t(5.22, 1.86, "optional", size=15, fill=MUTE, anchor="start")
 
     # riser and kit
     r(4, 2.95, 3, 2, fill="url(#hatch)", sw=2.4)
-    t(4, 4.13, "RISER 3 × 2 m · h 40 cm", size=17, weight=500, fill=MUTE, ls=1)
+    t(4, 4.13, "RISER ~3 × 2 m (2 × 2 m OK) · h 40 cm", size=17, weight=500, fill=MUTE, ls=1)
     # throne
     ci(4.0, 2.42, 0.17, fill=GREY, sw=1.6)
     ci(4.0, 2.42, 0.09, fill=GREY_L, sw=1.2)
@@ -182,7 +183,6 @@ def plot():
     cym(3.26, 3.2, 0.27)                 # ride
     t(4, 3.72, "DRUMS", size=21, weight=600, ls=1)
     chip(4, 2.13, "1–10")
-    bulb(2.75, 3.75)
 
     # X32 rack and stage box
     r(6.35, 2.45, 1.0, 0.62, fill=PAPER, sw=2.6)
@@ -211,7 +211,6 @@ def plot():
     person(1.6, 4.62, "BASS")
     person(4.0, 4.62, "VOCALS")
     person(6.4, 4.62, "GUITAR")
-    bulb(4.62, 4.95)
     r(1.6, 5.1, 0.74, 0.24, fill=GREY_L, sw=1.8)
     chip(1.6, 5.1, "11 · 12")
     r(6.4, 5.1, 0.74, 0.24, fill=GREY_L, sw=1.8)
@@ -242,7 +241,7 @@ def plot():
     ky = by + 100
     kx = X0
     items = [("acc", "Band's lights, on the floor"), ("case", "Flight case"), ("pw", "230 V drop: L = light, S = sound"),
-             ("chip", "FOH input"), ("bulb", "Vintage bulb")]
+             ("chip", "FOH input"), ("opt", "Optional")]
     for kind, lab in items:
         if kind == "acc":
             add(f'<rect x="{kx}" y="{ky - 18}" width="30" height="22" fill="{ACC_L}" stroke="{ACC}" stroke-width="2.4"/>')
@@ -255,6 +254,9 @@ def plot():
                 f'<path d="M{kx + 12},{ky - 7} l7,-9 l-2,7 h6 l-7,9 l2,-7 z" fill="{INK}"/>')
             t(kx + 39, ky, "S", size=17, weight=600, m=False)
             w = 70
+        elif kind == "opt":
+            add(f'<rect x="{kx}" y="{ky - 18}" width="30" height="22" fill="none" stroke="{INK}" stroke-width="2" stroke-dasharray="6 4"/>')
+            w = 40
         elif kind == "bulb":
             add(f'<circle cx="{kx + 12}" cy="{ky - 7}" r="11" fill="{ACC_L}" stroke="{ACC}" stroke-width="2"/><circle cx="{kx + 12}" cy="{ky - 7}" r="3.7" fill="{ACC}"/>')
             w = 32
@@ -263,7 +265,7 @@ def plot():
             t(kx + 20, ky, "18", size=20, weight=600, fill=PAPER, m=False)
             w = 50
         t(kx + w, ky, lab, size=19, anchor="start", m=False)
-        kx += w + 22 + len(lab) * 9.6
+        kx += w + 18 + len(lab) * 9.3
 
 
 def inputs():
