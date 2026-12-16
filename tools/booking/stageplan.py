@@ -81,7 +81,7 @@ def bulb(x, y):
 
 
 def build():
-    cw, ch = X0 * 2 + W * S, Y0 + H * S + 290
+    cw, ch = X0 * 2 + W * S, Y0 + H * S + 320
     add(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {cw:.0f} {ch:.0f}" width="{cw:.0f}" height="{ch:.0f}" '
         f'font-family="{FONT}" fill="{INK}">')
     add('<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
@@ -111,19 +111,20 @@ def build():
     text(4, 0.45, "white backdrop 6 × 4 m", size=10.5, weight=500)
     text(4, 0.72, "needs a pipe or truss at ~4 m", size=10)
     for x in (1.7, 6.3):
-        rect(x, 1.5, 0.34, 0.24, fill=LGT_F, sw=1.5, c=LGT)
-        line(x, 1.37, x, 1.1, sw=1.4, arrow=True, c=LGT)
+        rect(x, 1.5, 0.25, 0.25, fill=LGT_F, sw=1.5, c=LGT)
+        line(x, 1.36, x, 1.1, sw=1.4, arrow=True, c=LGT)
         text(x, 1.8, "uplight", size=10, weight=500, c=LGT)
 
     # hazer, jardin
-    rect(1.0, 2.2, 0.6, 0.36, fill=LGT_F, sw=1.5, c=LGT)
-    text(1.0, 2.26, "HAZER", size=9, weight=600, c=LGT)
+    rect(1.0, 2.2, 0.32, 0.39, fill=LGT_F, sw=1.5, c=LGT)
+    text(1.0, 2.62, "hazer", size=9.5, weight=500, c=LGT)
 
     # drum riser 3 x 2 m (1 m clear in front of the backdrop), the two LED bars on it, the kit
     rect(4, 2.95, 3, 2, fill="url(#hatch)", sw=1.8)
-    for x in (3.25, 4.75):
-        rect(x, 2.12, 1.0, 0.15, fill=LGT_F, sw=1.5, c=LGT)
-    text(4, 2.43, "2 LED bars · 12 moving heads", size=9.5, weight=500, c=LGT)
+    rect(4, 1.72, 1.24, 0.45, fill=GEAR_F, sw=1.3)              # bar case, on the floor behind the riser
+    for x in (3.64, 4.36):
+        rect(x, 1.72, 0.52, 0.215, fill=LGT_F, sw=1.5, c=LGT)    # 6-head bar, 52 cm
+    text(4, 1.3, "2 LED bars · 12 moving heads, on their case", size=9.5, weight=500, c=LGT)
     circle(4, 2.62, 0.12, fill=PAPER, sw=1.1)                       # throne
     rect(4, 3.33, 0.5, 0.36, fill=PAPER, sw=1.5, rx=8)              # kick
     circle(4, 3.37, 0.05, fill=LGT, sw=0, c=LGT)                    # strobe in the kick
@@ -153,10 +154,11 @@ def build():
     text(5.72, 2.2, "DMX", size=8, weight=600, c=LGT)
 
     # Nuke 2 on their cases, facing the audience
-    for x in (2.25, 5.75):
-        rect(x, 3.55, 0.48, 0.48, fill=LGT_F, sw=1.5, c=LGT)
-        text(x, 3.61, "NUKE", size=8.5, weight=600, c=LGT)
-        line(x, 3.84, x, 4.3, sw=1.4, arrow=True, c=LGT)
+    for x in (2.15, 5.85):
+        rect(x, 3.55, 0.625, 0.625, fill=GEAR_F, sw=1.3)        # Thon case 62.5 x 62.5 cm
+        rect(x, 3.62, 0.42, 0.17, fill=LGT_F, sw=1.5, c=LGT)     # Nuke 2, 42 x 17 cm, facing the audience
+        text(x, 3.47, "NUKE", size=8.5, weight=600, c=LGT)
+        line(x, 3.9, x, 4.3, sw=1.4, arrow=True, c=LGT)
 
     # bass, jardin
     rect(1.05, 3.45, 0.95, 0.46, fill=GEAR_F, sw=1.5)
@@ -186,7 +188,7 @@ def build():
 
     # front-side washes on the floor, downstage corners, at 45 degrees towards the band
     for x in (0.32, 7.68):
-        rect(x, 5.68, 0.36, 0.36, fill=LGT_F, sw=1.5, c=LGT)
+        rect(x, 5.68, 0.3, 0.3, fill=LGT_F, sw=1.5, c=LGT)
     line(0.55, 5.45, 1.15, 4.95, sw=1.4, arrow=True, c=LGT)
     line(7.45, 5.45, 6.85, 4.95, sw=1.4, arrow=True, c=LGT)
     text(0.32, 5.25, "front-side", size=9.5, weight=500, c=LGT)
@@ -195,7 +197,7 @@ def build():
     # 230 V: 3 separate lighting circuits (L1-L3), sound on its own (S)
     socket(0.4, 4.25, "L1")
     socket(7.6, 4.25, "L2")
-    socket(3.0, 1.55, "L3")
+    socket(2.9, 1.65, "L3")
     socket(0.4, 2.85, "S")
     socket(2.25, 5.1, "S")     # bass pedalboard
     socket(5.75, 5.1, "S")     # guitar pedalboard
@@ -213,8 +215,9 @@ def build():
     add(f'<line x1="{lx}" y1="{ly - 22}" x2="{X0 + W * S}" y2="{ly - 22}" stroke="{INK}" stroke-width="0.8"/>')
     items = [
         ("sw", SND, SND_F, "Sound: X32 rack (in-ear, samples), mics, stage box"),
-        ("sw", LGT, LGT_F, "Light: band's rig on its own flight cases, DMX from the rack"),
+        ("sw", LGT, LGT_F, "Light: band's rig on the floor, DMX from the rack"),
         ("sw", INK, GEAR_F, "Backline"),
+        ("case", None, None, "Flight case, to scale: Nukes and LED bars stand on them"),
         ("mic", None, None, "Vocal mic + FOH input"),
         ("sock", None, None, "230 V · L1–L3 lighting (separate) · S sound"),
         ("bulb", None, None, "Vintage bulb, one per musician"),
@@ -222,7 +225,10 @@ def build():
     for i, (kind, c1, c2, label) in enumerate(items):
         y = ly + i * 30
         sx, sy = lx + 12, y - 4
-        if kind == "sw":
+        if kind == "case":
+            add(f'<rect x="{sx - 12}" y="{sy - 9}" width="24" height="18" fill="{GEAR_F}" stroke="{INK}" stroke-width="1.3"/>'
+                f'<rect x="{sx - 7}" y="{sy - 5}" width="14" height="10" fill="{LGT_F}" stroke="{LGT}" stroke-width="1.3"/>')
+        elif kind == "sw":
             add(f'<rect x="{sx - 10}" y="{sy - 7}" width="20" height="14" fill="{c2}" stroke="{c1}" stroke-width="1.5"/>')
         elif kind == "mic":
             add(f'<circle cx="{sx}" cy="{sy}" r="9" fill="{SND_F}" stroke="{SND}" stroke-width="1.2"/>'
