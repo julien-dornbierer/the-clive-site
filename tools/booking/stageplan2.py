@@ -181,6 +181,10 @@ def plot():
     cym(4.8, 2.6, 0.18)                  # hi-hat
     cym(4.66, 3.22, 0.23)                # crash
     cym(3.26, 3.2, 0.27)                 # ride
+    # drummer's MIDI controller: starts songs, samples and light cues; cable to the computer in the rack
+    r(5.2, 2.28, 0.34, 0.24, fill=PAPER, sw=2.2, rx=4)
+    t(5.2, 2.33, "MIDI", size=15, weight=600)
+    ln(5.37, 2.28, 5.85, 2.28, sw=1.8, dash="4 4")
     t(4, 3.72, "DRUMS", size=21, weight=600, ls=1)
     chip(4, 2.13, "1–10")
 
@@ -314,6 +318,7 @@ def inputs():
         ("MONITORING", "In-ear only, from our X32 rack and split. No wedges, no monitor desk."),
         ("FOH", "Lines marked direct go straight to your stage box. The 16 others leave our X32 split on our 16-ch XLR multicore (3 m)."),
         ("POWER", "230 V: 3 separate lighting circuits (L1–L3), sound on its own circuit (S)."),
+        ("SHOW CONTROL", "The drummer starts each song from a MIDI controller on the riser: click, samples and our light cues follow."),
         ("LIGHT", "Our rig, all on the floor, run from the rack over DMX. House keeps front and house lights."),
     ]
     y += 52
@@ -328,7 +333,7 @@ def inputs():
                 line = (line + " " + wd).strip()
         lines.append(line)
         for k, l in enumerate(lines):
-            t(x0 + 150, y + k * 28, l, size=19.5, anchor="start", m=False)
+            t(x0 + 170, y + k * 28, l, size=19.5, anchor="start", m=False)
         y += 28 * len(lines) + 20
 
 

@@ -135,6 +135,9 @@ def build():
     circle(3.22, 2.77, 0.05, sw=0.8)
     circle(3.38, 3.25, 0.2, sw=1, dash="3 2")                       # crash
     circle(4.72, 3.27, 0.22, sw=1, dash="3 2")                      # ride
+    rect(5.2, 2.28, 0.34, 0.24, fill=SND_F, sw=1.4, c=SND, rx=3)   # drummer's MIDI controller (song, sample and light triggers)
+    text(5.2, 2.32, "MIDI", size=7.5, weight=600, c=SND)
+    line(5.37, 2.28, 5.85, 2.28, sw=1.2, dash="3 3", c=SND)
     text(4, 3.72, "DRUMS · 1–10", size=10.5, weight=600, c=SND)
     text(4, 4.14, "riser ~3 × 2 m (2 × 2 m OK) · h 40 cm", size=9.5)
 
