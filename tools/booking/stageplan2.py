@@ -207,7 +207,6 @@ def plot():
         r(x, 3.45, 0.95, 0.46, fill=GREY, sw=2)
         t(x, 3.47, name, size=17, weight=600)
         chip(x, 3.62 + 0.01, n, dark=False)
-        bulb(x, 3.0)
     person(1.6, 4.62, "BASS")
     person(4.0, 4.62, "VOCALS")
     person(6.4, 4.62, "GUITAR")
