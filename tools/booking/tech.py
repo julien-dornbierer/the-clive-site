@@ -5,6 +5,7 @@ Public repo: no private phone numbers or names of technicians here.
 """
 
 MAIL = "booking@zwickyrecords.com"
+DIRECT = {2, 4, 5, 7}   # straight to the venue stage box, not through the band's 16-ch split (Julien, 16.12.2026)
 
 # (n, source, mic/output, 48V, stand, provided by venue?) ; source and stand in FR / DE / EN
 PATCH = [
@@ -52,12 +53,13 @@ TECH = {
             "Un point d'accroche à environ 4 m derrière la batterie pour la toile 6 × 4 m (sans accroche, le groupe joue sans toile)",
             "3 prises 230 V pour la lumière sur des circuits séparés, et le son sur un circuit à part",
         ],
-        "h_plan": "Plan de scène",
-        "plan_alt": "Plan de scène de The Clive, vue de dessus à l'échelle, dessiné sur 8 × 6 m",
-        "plan_dl": "Plan de scène",
-        "plan_note": "Plan indicatif : on l'adapte à chaque scène.",
+        "h_plan": "Stage plot &amp; input list",
+        "plan_alt": "Stage plot et input list de The Clive sur une page : plan de scène vu de dessus à l'échelle et liste des 20 entrées",
+        "plan_dl": "Télécharger le stage plot (PDF)",
+        "plan_note": "Plan indicatif : on l'adapte à chaque scène. Cliquer sur l'image pour l'agrandir.",
         "h_patch": "Patch",
-        "patch_head": ("N°", "Source", "Micro ou sortie", "48 V", "Pied", "Fourni par"),
+        "patch_head": ("N°", "Source", "Micro ou sortie", "48 V", "Pied", "Fourni par", "Passage"),
+        "via": ("split X32", "direct"),
         "venue_word": "le lieu",
         "band_word": "le groupe",
         "talkback": ("Talkback", "ligne de la régie vers le rack in-ear"),
@@ -85,12 +87,13 @@ TECH = {
             "Ein Aufhängepunkt auf etwa 4 m hinter dem Schlagzeug für den Backdrop 6 × 4 m (ohne Aufhängung spielt die Band ohne Backdrop)",
             "3 separate 230-V-Stromkreise fürs Licht, Ton auf einem eigenen Kreis",
         ],
-        "h_plan": "Bühnenplan",
-        "plan_alt": "Bühnenplan von The Clive, Draufsicht massstabsgetreu, gezeichnet auf 8 × 6 m",
-        "plan_dl": "Bühnenplan",
-        "plan_note": "Richtplan: Wir passen ihn jeder Bühne an.",
+        "h_plan": "Stage Plot &amp; Input List",
+        "plan_alt": "Stage Plot und Input List von The Clive auf einer Seite: Bühnenplan von oben, massstabsgetreu, und Liste der 20 Kanäle",
+        "plan_dl": "Stage Plot herunterladen (PDF)",
+        "plan_note": "Richtplan: Wir passen ihn jeder Bühne an. Zum Vergrössern auf das Bild klicken.",
         "h_patch": "Patch",
-        "patch_head": ("Nr.", "Quelle", "Mikro oder Ausgang", "48 V", "Stativ", "Von"),
+        "patch_head": ("Nr.", "Quelle", "Mikro oder Ausgang", "48 V", "Stativ", "Von", "Weg"),
+        "via": ("X32-Splitter", "direkt"),
         "venue_word": "Veranstalter",
         "band_word": "Band",
         "talkback": ("Talkback", "Leitung vom FOH zum In-Ear-Rack"),
@@ -118,12 +121,13 @@ TECH = {
             "A hanging point at about 4 m behind the drums for the 6 × 4 m backdrop (without one, the band plays without it)",
             "3 separate 230 V circuits for lighting, sound on its own circuit",
         ],
-        "h_plan": "Stage plan",
-        "plan_alt": "The Clive stage plan, top view to scale, drawn on an 8 × 6 m stage",
-        "plan_dl": "Stage plan",
-        "plan_note": "Indicative layout: we adapt it to each stage.",
+        "h_plan": "Stage plot &amp; input list",
+        "plan_alt": "The Clive stage plot and input list on one page: top view to scale and the 20 inputs",
+        "plan_dl": "Download the stage plot (PDF)",
+        "plan_note": "Indicative layout: we adapt it to each stage. Click the image to enlarge it.",
         "h_patch": "Patch",
-        "patch_head": ("#", "Source", "Mic or output", "48 V", "Stand", "From"),
+        "patch_head": ("#", "Source", "Mic or output", "48 V", "Stand", "From", "Via"),
+        "via": ("X32 split", "direct"),
         "venue_word": "venue",
         "band_word": "band",
         "talkback": ("Talkback", "line from FOH to the IEM rack"),
@@ -149,20 +153,18 @@ def section(lang, media, facts, mail_link):
     o += [f'      <li>{v}</li>\n' for v in t["venue"]]
     o.append('    </ul>\n')
     o.append(f'    <h3 class="label sub">{t["h_plan"]}</h3>\n')
-    o.append(f'    <figure class="plan"><a href="{media}TheClive_stage-plan-2027.png" target="_blank" rel="noopener">'
-             f'<img src="{media}TheClive_stage-plan-2027.png" alt="{t["plan_alt"]}" width="1840" height="2133" loading="lazy"></a></figure>\n')
+    o.append(f'    <figure class="plan"><a href="{media}TheClive_stage-plot-2027.png" target="_blank" rel="noopener">'
+             f'<img src="{media}TheClive_stage-plot-2027.png" alt="{t["plan_alt"]}" width="2400" height="1697" loading="lazy"></a></figure>\n')
     o.append(f'    <p class="needs">{t["plan_note"]}</p>\n')
-    o.append(f'    <ul class="dl caps">\n      <li><a href="{media}TheClive_stage-plan-2027.pdf" download>{t["plan_dl"]}</a> '
-             f'<span class="when"><a href="{media}TheClive_stage-plan-2027.pdf" download>PDF</a> · '
-             f'<a href="{media}TheClive_stage-plan-2027.png" download>PNG</a></span></li>\n    </ul>\n')
+    o.append(f'    <p><a class="btn solid" href="{media}TheClive_stage-plot-2027.pdf" download>{t["plan_dl"]}</a></p>\n')
     o.append(f'    <h3 class="label sub">{t["h_patch"]}</h3>\n    <div class="patch-wrap"><table class="patch">\n      <thead><tr>')
     o += [f'<th>{h}</th>' for h in t["patch_head"]]
     o.append('</tr></thead>\n      <tbody>\n')
     for n, src, mic, p48, stand, venue in PATCH:
         o.append(f'        <tr><td>{n}</td><td>{src[i]}</td><td>{cell(mic, i)}</td><td>{"✓" if p48 else ""}</td>'
-                 f'<td>{stand[i]}</td><td>{t["venue_word"] if venue else t["band_word"]}</td></tr>\n')
+                 f'<td>{stand[i]}</td><td>{t["venue_word"] if venue else t["band_word"]}</td><td>{t["via"][1] if n in DIRECT else t["via"][0]}</td></tr>\n')
     tb = t["talkback"]
-    o.append(f'        <tr><td>TB</td><td>{tb[0]}</td><td>{tb[1]}</td><td></td><td></td><td>{t["venue_word"]}</td></tr>\n')
+    o.append(f'        <tr><td>TB</td><td>{tb[0]}</td><td>{tb[1]}</td><td></td><td></td><td>{t["venue_word"]}</td><td></td></tr>\n')
     o.append('      </tbody>\n    </table></div>\n')
     o.append(f'    <p class="caption muted">{t["patch_note"]}</p>\n')
     o.append(f'    <p class="caption muted">{t["more"]}{mail_link}.</p>\n  </section>\n\n')

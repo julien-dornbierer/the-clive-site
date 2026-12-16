@@ -1,0 +1,385 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1697" width="2400" height="1697" font-family="Jost, Futura, Arial, sans-serif">
+<defs><pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#f4f3ef"/><line x1="0" y1="0" x2="0" y2="12" stroke="#cfcdc6" stroke-width="2"/></pattern><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9" fill="none" stroke="#16171a" stroke-width="1.6"/></marker><marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d0761c"/></marker></defs>
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<rect x="0" y="0" width="2400" height="168" fill="#16171a"/>
+<path transform="translate(92,58) scale(0.07429)" fill="#fbfaf7" d="M5.714111328125 129.2877197265625H194.285888671875V700.0H337.1453857421875V129.2877197265625H525.7171630859375V0.0H5.714111328125Z M943.714111328125 392.1441650390625H1458.001220703125V262.8564453125H943.714111328125ZM1366.714111328125 0.0V700.0H1509.5736083984375V0.0ZM896.714111328125 0.0V700.0H1039.5736083984375V0.0Z M2072.7159423828125 700.0H2425.7159423828125V579.2840576171875H2072.7159423828125ZM2072.7159423828125 120.7159423828125H2425.7159423828125V0.0H2072.7159423828125ZM2072.7159423828125 387.8582763671875H2405.7159423828125V269.2852783203125H2072.7159423828125ZM1980.714111328125 0.0V700.0H2119.2877197265625V0.0Z M3621.859619140625 350.0Q3621.859619140625 280.00048828125 3653.216552734375 229.2152099609375Q3684.573486328125 178.429931640625 3735.6445922851562 150.7159423828125Q3786.7156982421875 123.001953125 3847.1439208984375 123.001953125Q3897.1439208984375 123.001953125 3936.2866821289062 135.78765869140625Q3975.429443359375 148.5733642578125 4006.6436157226562 170.57330322265625Q4037.8577880859375 192.5732421875 4061.0006103515625 219.287353515625V58.42822265625Q4018.286376953125 23.714111328125 3967.7864379882812 4.714111328125Q3917.2864990234375 -14.285888671875 3840.2864990234375 -14.285888671875Q3759.5718994140625 -14.285888671875 3691.1431274414062 11.99981689453125Q3622.71435546875 38.2855224609375 3572.5714111328125 86.99981689453125Q3522.428466796875 135.714111328125 3494.5712890625 202.5712890625Q3466.714111328125 269.428466796875 3466.714111328125 350.0Q3466.714111328125 430.571533203125 3494.5712890625 497.4287109375Q3522.428466796875 564.285888671875 3572.5714111328125 613.0001831054688Q3622.71435546875 661.7144775390625 3691.1431274414062 688.0001831054688Q3759.5718994140625 714.285888671875 3840.2864990234375 714.285888671875Q3917.2864990234375 714.285888671875 3967.7864379882812 695.0715942382812Q4018.286376953125 675.8572998046875 4061.0006103515625 641.57177734375V480.712646484375Q4037.8577880859375 507.4267578125 4006.6436157226562 529.21240234375Q3975.429443359375 550.998046875 3936.2866821289062 563.998046875Q3897.1439208984375 576.998046875 3847.1439208984375 576.998046875Q3786.7156982421875 576.998046875 3735.6445922851562 549.2840576171875Q3684.573486328125 521.570068359375 3653.216552734375 470.49908447265625Q3621.859619140625 419.4281005859375 3621.859619140625 350.0Z M4497.714111328125 0.0V700.0H4919.8594970703125V574.9981689453125H4640.5736083984375V0.0Z M5251.714111328125 0.0V700.0H5396.716552734375V0.0Z M6147.71533203125 456.2822265625 5958.4312744140625 0.0H5792.714111328125L6147.71533203125 741.4288330078125L6502.716552734375 0.0H6336.9993896484375Z M6990.7159423828125 700.0H7343.7159423828125V579.2840576171875H6990.7159423828125ZM6990.7159423828125 120.7159423828125H7343.7159423828125V0.0H6990.7159423828125ZM6990.7159423828125 387.8582763671875H7323.7159423828125V269.2852783203125H6990.7159423828125ZM6898.714111328125 0.0V700.0H7037.2877197265625V0.0Z M7903.7159423828125 700L7997.7159423828125 700L8332.715942382812 0L8238.715942382812 0Z M8112.7159423828125 700L8206.715942382812 700L8541.715942382812 0L8447.715942382812 0Z"/>
+<text x="2312.0" y="84.0" font-size="34" font-weight="600" text-anchor="end" fill="#fbfaf7" letter-spacing="4">STAGE PLOT &amp; INPUT LIST 2027</text>
+<text x="2312.0" y="124.0" font-size="20" font-weight="400" text-anchor="end" fill="#b9bab6">Indicative layout, adapted to each stage  ·  drawn to scale on 8 × 6 m  ·  version 16.12.2026</text>
+<line x1="92.0" y1="266.0" x2="1436.0" y2="266.0" stroke="#16171a" stroke-width="1.4" stroke-linecap="round" marker-end="url(#ar)"/>
+<line x1="1436.0" y1="266.0" x2="92.0" y2="266.0" stroke="#16171a" stroke-width="1.4" stroke-linecap="round" marker-end="url(#ar)"/>
+<rect x="718.0" y="252" width="92" height="28" fill="#fbfaf7"/>
+<text x="764.0" y="273.0" font-size="19" font-weight="500" text-anchor="middle" fill="#16171a">8 m</text>
+<line x1="52.0" y1="300.0" x2="52.0" y2="1308.0" stroke="#16171a" stroke-width="1.4" stroke-linecap="round" marker-end="url(#ar)"/>
+<line x1="52.0" y1="1308.0" x2="52.0" y2="300.0" stroke="#16171a" stroke-width="1.4" stroke-linecap="round" marker-end="url(#ar)"/>
+<rect x="36" y="774.0" width="32" height="60" fill="#fbfaf7"/>
+<text transform="translate(59,804.0) rotate(-90)" font-size="19" font-weight="500" text-anchor="middle">6 m</text>
+<rect x="92.0" y="300.0" width="1344.0" height="1008.0" rx="0" fill="#ffffff" stroke="#16171a" stroke-width="3"/>
+<text x="764.0" y="340.3" font-size="17" font-weight="500" text-anchor="middle" fill="#8a8c8e" letter-spacing="4">UPSTAGE</text>
+<line x1="260.0" y1="468.0" x2="1268.0" y2="468.0" stroke="#16171a" stroke-width="6" stroke-linecap="round" stroke-dasharray="16 9"/>
+<text x="764.0" y="404.2" font-size="20" font-weight="600" text-anchor="middle" fill="#16171a" letter-spacing="1">WHITE BACKDROP 6 × 4 m  ·  OPTIONAL</text>
+<text x="764.0" y="441.1" font-size="18" font-weight="400" text-anchor="middle" fill="#8a8c8e">only if the venue has a pipe or truss at ~4 m; the uplights go with it</text>
+<rect x="356.6" y="531.0" width="42.0" height="42.0" rx="0" fill="#fbe6cf" stroke="#d0761c" stroke-width="2.4" stroke-dasharray="6 4"/>
+<line x1="377.6" y1="528.5" x2="377.6" y2="488.2" stroke="#d0761c" stroke-width="2.4" stroke-linecap="round" marker-end="url(#aa)"/>
+<text x="377.6" y="612.5" font-size="18" font-weight="500" text-anchor="middle" fill="#d0761c">uplight</text>
+<rect x="1129.4" y="531.0" width="42.0" height="42.0" rx="0" fill="#fbe6cf" stroke="#d0761c" stroke-width="2.4" stroke-dasharray="6 4"/>
+<line x1="1150.4" y1="528.5" x2="1150.4" y2="488.2" stroke="#d0761c" stroke-width="2.4" stroke-linecap="round" marker-end="url(#aa)"/>
+<text x="1150.4" y="612.5" font-size="18" font-weight="500" text-anchor="middle" fill="#d0761c">uplight</text>
+<rect x="659.8" y="551.2" width="208.3" height="75.6" rx="0" fill="#ecebe6" stroke="#16171a" stroke-width="2"/>
+<rect x="659.8" y="570.9" width="87.4" height="36.1" rx="0" fill="#fbe6cf" stroke="#d0761c" stroke-width="2.4"/>
+<rect x="780.8" y="570.9" width="87.4" height="36.1" rx="0" fill="#fbe6cf" stroke="#d0761c" stroke-width="2.4"/>
+<text x="764.0" y="530.2" font-size="18" font-weight="500" text-anchor="middle" fill="#d0761c">2 LED bars · 12 moving heads, on their case on the floor</text>
+<rect x="905.1" y="556.2" width="53.8" height="65.5" rx="0" fill="#fbe6cf" stroke="#d0761c" stroke-width="2.4" stroke-dasharray="6 4"/>
+<text x="969.0" y="585.6" font-size="18" font-weight="500" text-anchor="start" fill="#d0761c">hazer</text>
+<text x="969.0" y="612.5" font-size="15" font-weight="400" text-anchor="start" fill="#8a8c8e">optional</text>
+<rect x="512.0" y="627.6" width="504.0" height="336.0" rx="0" fill="url(#hatch)" stroke="#16171a" stroke-width="2.4"/>
+<text x="764.0" y="993.8" font-size="17" font-weight="500" text-anchor="middle" fill="#8a8c8e" letter-spacing="1">RISER ~3 × 2 m (2 × 2 m OK) · h 40 cm</text>
+<circle cx="764.0" cy="706.6" r="28.6" fill="#cfcdc6" stroke="#16171a" stroke-width="1.6"/>
+<circle cx="764.0" cy="706.6" r="15.1" fill="#ecebe6" stroke="#16171a" stroke-width="1.2"/>
+<rect x="717.0" y="802.3" width="94.1" height="70.6" rx="6" fill="#fbfaf7" stroke="#16171a" stroke-width="2.2"/>
+<line x1="722.0" y1="809.0" x2="806.0" y2="809.0" stroke="#16171a" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="722.0" y1="866.2" x2="806.0" y2="866.2" stroke="#16171a" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="764.0" cy="837.6" r="8.4" fill="#d0761c" stroke="#d0761c" stroke-width="0"/>
+<circle cx="676.6" cy="767.0" r="33.6" fill="#fbfaf7" stroke="#16171a" stroke-width="2.2"/>
+<circle cx="676.6" cy="767.0" r="28.2" fill="#ffffff" stroke="#16171a" stroke-width="1"/>
+<circle cx="708.7" cy="777.0" r="3" fill="#16171a"/>
+<circle cx="684.1" cy="799.8" r="3" fill="#16171a"/>
+<circle cx="652.0" cy="789.9" r="3" fill="#16171a"/>
+<circle cx="644.5" cy="757.1" r="3" fill="#16171a"/>
+<circle cx="669.2" cy="734.3" r="3" fill="#16171a"/>
+<circle cx="701.3" cy="744.2" r="3" fill="#16171a"/>
+<circle cx="735.4" cy="792.2" r="25.2" fill="#fbfaf7" stroke="#16171a" stroke-width="2.2"/>
+<circle cx="735.4" cy="792.2" r="21.2" fill="#ffffff" stroke="#16171a" stroke-width="1"/>
+<circle cx="759.5" cy="799.7" r="3" fill="#16171a"/>
+<circle cx="741.0" cy="816.8" r="3" fill="#16171a"/>
+<circle cx="717.0" cy="809.4" r="3" fill="#16171a"/>
+<circle cx="711.4" cy="784.8" r="3" fill="#16171a"/>
+<circle cx="729.9" cy="767.7" r="3" fill="#16171a"/>
+<circle cx="753.9" cy="775.1" r="3" fill="#16171a"/>
+<circle cx="792.6" cy="792.2" r="26.9" fill="#fbfaf7" stroke="#16171a" stroke-width="2.2"/>
+<circle cx="792.6" cy="792.2" r="22.6" fill="#ffffff" stroke="#16171a" stroke-width="1"/>
+<circle cx="818.2" cy="800.2" r="3" fill="#16171a"/>
+<circle cx="798.5" cy="818.5" r="3" fill="#16171a"/>
+<circle cx="772.8" cy="810.5" r="3" fill="#16171a"/>
+<circle cx="766.9" cy="784.3" r="3" fill="#16171a"/>
+<circle cx="786.6" cy="766.0" r="3" fill="#16171a"/>
+<circle cx="812.3" cy="774.0" r="3" fill="#16171a"/>
+<circle cx="837.9" cy="750.2" r="30.2" fill="#fbfaf7" stroke="#16171a" stroke-width="2.2"/>
+<circle cx="837.9" cy="750.2" r="25.4" fill="#ffffff" stroke="#16171a" stroke-width="1"/>
+<circle cx="866.8" cy="759.2" r="3" fill="#16171a"/>
+<circle cx="844.6" cy="779.7" r="3" fill="#16171a"/>
+<circle cx="815.7" cy="770.8" r="3" fill="#16171a"/>
+<circle cx="809.0" cy="741.3" r="3" fill="#16171a"/>
+<circle cx="831.2" cy="720.8" r="3" fill="#16171a"/>
+<circle cx="860.1" cy="729.7" r="3" fill="#16171a"/>
+<circle cx="898.4" cy="736.8" r="30.2" fill="#efe7cf" fill-opacity="0.85" stroke="#7d6b3a" stroke-width="1.6"/><circle cx="898.4" cy="736.8" r="20.6" fill="none" stroke="#b5a271" stroke-width="0.9"/><circle cx="898.4" cy="736.8" r="9.1" fill="#d9caa0" stroke="#7d6b3a" stroke-width="1.2"/><circle cx="898.4" cy="736.8" r="2.6" fill="#16171a"/>
+<circle cx="874.9" cy="841.0" r="38.6" fill="#efe7cf" fill-opacity="0.85" stroke="#7d6b3a" stroke-width="1.6"/><circle cx="874.9" cy="841.0" r="26.3" fill="none" stroke="#b5a271" stroke-width="0.9"/><circle cx="874.9" cy="841.0" r="11.6" fill="#d9caa0" stroke="#7d6b3a" stroke-width="1.2"/><circle cx="874.9" cy="841.0" r="2.6" fill="#16171a"/>
+<circle cx="639.7" cy="837.6" r="45.4" fill="#efe7cf" fill-opacity="0.85" stroke="#7d6b3a" stroke-width="1.6"/><circle cx="639.7" cy="837.6" r="30.8" fill="none" stroke="#b5a271" stroke-width="0.9"/><circle cx="639.7" cy="837.6" r="13.6" fill="#d9caa0" stroke="#7d6b3a" stroke-width="1.2"/><circle cx="639.7" cy="837.6" r="2.6" fill="#16171a"/>
+<rect x="817.8" y="669.6" width="50.4" height="33.6" rx="4" fill="#fbfaf7" stroke="#16171a" stroke-width="2.2"/>
+<text x="843.0" y="694.0" font-size="14" font-weight="600" text-anchor="middle" fill="#16171a">MIDI</text>
+<line x1="868.2" y1="686.4" x2="1074.8" y2="686.4" stroke="#16171a" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="764.0" y="925.0" font-size="21" font-weight="600" text-anchor="middle" fill="#16171a" letter-spacing="1">DRUMS</text>
+<rect x="732.0" y="642.8" width="64.0" height="30" rx="3" fill="#16171a" stroke="#16171a" stroke-width="2"/>
+<text x="764.0" y="665.3" font-size="20" font-weight="600" text-anchor="middle" fill="#fbfaf7">1–10</text>
+<rect x="1074.8" y="659.5" width="168.0" height="104.2" rx="0" fill="#fbfaf7" stroke="#16171a" stroke-width="2.6"/>
+<text x="1158.8" y="691.4" font-size="20" font-weight="600" text-anchor="middle" fill="#16171a" letter-spacing="1">X32 RACK</text>
+<text x="1158.8" y="723.4" font-size="16" font-weight="400" text-anchor="middle" fill="#8a8c8e">IEM · split · DMX</text>
+<rect x="1108.0" y="731.9" width="101.5" height="30" rx="3" fill="#16171a" stroke="#16171a" stroke-width="2"/>
+<text x="1158.8" y="754.4" font-size="20" font-weight="600" text-anchor="middle" fill="#fbfaf7">16 · 17</text>
+<rect x="1293.2" y="676.3" width="100.8" height="70.6" rx="0" fill="#fbfaf7" stroke="#16171a" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="1343.6" y="706.6" font-size="15" font-weight="600" text-anchor="middle" fill="#16171a">STAGE</text>
+<text x="1343.6" y="733.4" font-size="15" font-weight="600" text-anchor="middle" fill="#16171a">BOX</text>
+<line x1="1244.5" y1="711.6" x2="1291.5" y2="711.6" stroke="#16171a" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 5"/>
+<text x="1343.6" y="787.2" font-size="15" font-weight="400" text-anchor="middle" fill="#8a8c8e">venue · ≤ 3 m</text>
+<rect x="401.1" y="844.3" width="104.2" height="104.2" rx="0" fill="#ecebe6" stroke="#16171a" stroke-width="2"/>
+<rect x="417.9" y="893.9" width="70.6" height="28.6" rx="0" fill="#fbe6cf" stroke="#d0761c" stroke-width="2.4"/>
+<text x="453.2" y="879.6" font-size="16" font-weight="600" text-anchor="middle" fill="#d0761c" letter-spacing="1">NUKE</text>
+<line x1="453.2" y1="958.6" x2="453.2" y2="1022.4" stroke="#d0761c" stroke-width="2.4" stroke-linecap="round" marker-end="url(#aa)"/>
+<rect x="1022.7" y="844.3" width="104.2" height="104.2" rx="0" fill="#ecebe6" stroke="#16171a" stroke-width="2"/>
+<rect x="1039.5" y="893.9" width="70.6" height="28.6" rx="0" fill="#fbe6cf" stroke="#d0761c" stroke-width="2.4"/>
+<text x="1074.8" y="879.6" font-size="16" font-weight="600" text-anchor="middle" fill="#d0761c" letter-spacing="1">NUKE</text>
+<line x1="1074.8" y1="958.6" x2="1074.8" y2="1022.4" stroke="#d0761c" stroke-width="2.4" stroke-linecap="round" marker-end="url(#aa)"/>
+<rect x="188.6" y="841.0" width="159.6" height="77.3" rx="0" fill="#cfcdc6" stroke="#16171a" stroke-width="2"/>
+<text x="268.4" y="883.0" font-size="17" font-weight="600" text-anchor="middle" fill="#16171a">BASS AMP</text>
+<rect x="248.9" y="894.8" width="39.0" height="30" rx="3" fill="#fbfaf7" stroke="#16171a" stroke-width="2"/>
+<text x="268.4" y="917.3" font-size="20" font-weight="600" text-anchor="middle" fill="#16171a">13</text>
+<rect x="1179.8" y="841.0" width="159.6" height="77.3" rx="0" fill="#cfcdc6" stroke="#16171a" stroke-width="2"/>
+<text x="1259.6" y="883.0" font-size="17" font-weight="600" text-anchor="middle" fill="#16171a">GTR AMP</text>
+<rect x="1240.1" y="894.8" width="39.0" height="30" rx="3" fill="#fbfaf7" stroke="#16171a" stroke-width="2"/>
+<text x="1259.6" y="917.3" font-size="20" font-weight="600" text-anchor="middle" fill="#16171a">15</text>
+<circle cx="360.8" cy="1076.2" r="50.4" fill="#fbfaf7" stroke="#16171a" stroke-width="2"/>
+<text x="360.8" y="1079.5" font-size="20" font-weight="600" text-anchor="middle" fill="#16171a" letter-spacing="1">BASS</text>
+<text x="360.8" y="1104.7" font-size="16" font-weight="500" text-anchor="middle" fill="#8a8c8e" letter-spacing="1">IEM</text>
+<circle cx="764.0" cy="1076.2" r="50.4" fill="#fbfaf7" stroke="#16171a" stroke-width="2"/>
+<text x="764.0" y="1079.5" font-size="20" font-weight="600" text-anchor="middle" fill="#16171a" letter-spacing="1">VOCALS</text>
+<text x="764.0" y="1104.7" font-size="16" font-weight="500" text-anchor="middle" fill="#8a8c8e" letter-spacing="1">IEM</text>
+<circle cx="1167.2" cy="1076.2" r="50.4" fill="#fbfaf7" stroke="#16171a" stroke-width="2"/>
+<text x="1167.2" y="1079.5" font-size="20" font-weight="600" text-anchor="middle" fill="#16171a" letter-spacing="1">GUITAR</text>
+<text x="1167.2" y="1104.7" font-size="16" font-weight="500" text-anchor="middle" fill="#8a8c8e" letter-spacing="1">IEM</text>
+<rect x="298.6" y="1136.6" width="124.3" height="40.3" rx="0" fill="#ecebe6" stroke="#16171a" stroke-width="1.8"/>
+<rect x="310.1" y="1141.8" width="101.5" height="30" rx="3" fill="#16171a" stroke="#16171a" stroke-width="2"/>
+<text x="360.8" y="1164.3" font-size="20" font-weight="600" text-anchor="middle" fill="#fbfaf7">11 · 12</text>
+<rect x="1105.0" y="1136.6" width="124.3" height="40.3" rx="0" fill="#ecebe6" stroke="#16171a" stroke-width="1.8"/>
+<rect x="1147.7" y="1141.8" width="39.0" height="30" rx="3" fill="#16171a" stroke="#16171a" stroke-width="2"/>
+<text x="1167.2" y="1164.3" font-size="20" font-weight="600" text-anchor="middle" fill="#fbfaf7">14</text>
+<circle cx="360.8" cy="1227.4" r="15" fill="#fbfaf7" stroke="#16171a" stroke-width="2.2"/><path d="M350.2,1216.8 L371.4,1238.0 M350.2,1238.0 L371.4,1216.8" stroke="#16171a" stroke-width="2"/>
+<rect x="386.7" y="1212.4" width="39.0" height="30" rx="3" fill="#16171a" stroke="#16171a" stroke-width="2"/>
+<text x="406.2" y="1234.9" font-size="20" font-weight="600" text-anchor="middle" fill="#fbfaf7">18</text>
+<circle cx="764.0" cy="1193.8" r="15" fill="#fbfaf7" stroke="#16171a" stroke-width="2.2"/><path d="M753.4,1183.2 L774.6,1204.4 M753.4,1204.4 L774.6,1183.2" stroke="#16171a" stroke-width="2"/>
+<rect x="789.9" y="1178.8" width="39.0" height="30" rx="3" fill="#16171a" stroke="#16171a" stroke-width="2"/>
+<text x="809.4" y="1201.3" font-size="20" font-weight="600" text-anchor="middle" fill="#fbfaf7">19</text>
+<circle cx="1167.2" cy="1227.4" r="15" fill="#fbfaf7" stroke="#16171a" stroke-width="2.2"/><path d="M1156.6,1216.8 L1177.8,1238.0 M1156.6,1238.0 L1177.8,1216.8" stroke="#16171a" stroke-width="2"/>
+<rect x="1193.1" y="1212.4" width="39.0" height="30" rx="3" fill="#16171a" stroke="#16171a" stroke-width="2"/>
+<text x="1212.6" y="1234.9" font-size="20" font-weight="600" text-anchor="middle" fill="#fbfaf7">20</text>
+<rect x="117.2" y="1051.0" width="50.4" height="50.4" rx="0" fill="#fbe6cf" stroke="#d0761c" stroke-width="2.4"/>
+<line x1="176.0" y1="1076.2" x2="290.2" y2="1076.2" stroke="#d0761c" stroke-width="2.4" stroke-linecap="round" marker-end="url(#aa)"/>
+<text x="142.4" y="1136.6" font-size="17" font-weight="500" text-anchor="middle" fill="#d0761c">side</text>
+<rect x="1360.4" y="1051.0" width="50.4" height="50.4" rx="0" fill="#fbe6cf" stroke="#d0761c" stroke-width="2.4"/>
+<line x1="1352.0" y1="1076.2" x2="1237.8" y2="1076.2" stroke="#d0761c" stroke-width="2.4" stroke-linecap="round" marker-end="url(#aa)"/>
+<text x="1385.6" y="1136.6" font-size="17" font-weight="500" text-anchor="middle" fill="#d0761c">side</text>
+<rect x="132.6" y="965.4" width="60" height="30" rx="15" fill="#fbfaf7" stroke="#16171a" stroke-width="2"/><path d="M144.6,980.4 l7,-9 l-2,7 h6 l-7,9 l2,-7 z" fill="#16171a"/>
+<text x="171.6" y="987.4" font-size="17" font-weight="600" text-anchor="middle" fill="#16171a">L1</text>
+<rect x="1335.4" y="965.4" width="60" height="30" rx="15" fill="#fbfaf7" stroke="#16171a" stroke-width="2"/><path d="M1347.4,980.4 l7,-9 l-2,7 h6 l-7,9 l2,-7 z" fill="#16171a"/>
+<text x="1374.4" y="987.4" font-size="17" font-weight="600" text-anchor="middle" fill="#16171a">L2</text>
+<rect x="540.8" y="557.2" width="60" height="30" rx="15" fill="#fbfaf7" stroke="#16171a" stroke-width="2"/><path d="M552.8,572.2 l7,-9 l-2,7 h6 l-7,9 l2,-7 z" fill="#16171a"/>
+<text x="579.8" y="579.2" font-size="17" font-weight="600" text-anchor="middle" fill="#16171a">L3</text>
+<rect x="132.6" y="747.0" width="60" height="30" rx="15" fill="#fbfaf7" stroke="#16171a" stroke-width="2"/><path d="M144.6,762.0 l7,-9 l-2,7 h6 l-7,9 l2,-7 z" fill="#16171a"/>
+<text x="171.6" y="769.0" font-size="17" font-weight="600" text-anchor="middle" fill="#16171a">S</text>
+<rect x="1322.0" y="574.0" width="60" height="30" rx="15" fill="#fbfaf7" stroke="#16171a" stroke-width="2"/><path d="M1334.0,589.0 l7,-9 l-2,7 h6 l-7,9 l2,-7 z" fill="#16171a"/>
+<text x="1361.0" y="596.0" font-size="17" font-weight="600" text-anchor="middle" fill="#16171a">S</text>
+<rect x="448.4" y="1141.8" width="60" height="30" rx="15" fill="#fbfaf7" stroke="#16171a" stroke-width="2"/><path d="M460.4,1156.8 l7,-9 l-2,7 h6 l-7,9 l2,-7 z" fill="#16171a"/>
+<text x="487.4" y="1163.8" font-size="17" font-weight="600" text-anchor="middle" fill="#16171a">S</text>
+<rect x="1019.6" y="1141.8" width="60" height="30" rx="15" fill="#fbfaf7" stroke="#16171a" stroke-width="2"/><path d="M1031.6,1156.8 l7,-9 l-2,7 h6 l-7,9 l2,-7 z" fill="#16171a"/>
+<text x="1058.6" y="1163.8" font-size="17" font-weight="600" text-anchor="middle" fill="#16171a">S</text>
+<text x="92.0" y="1348.0" font-size="19" font-weight="500" text-anchor="start" fill="#16171a" letter-spacing="2">STAGE RIGHT</text>
+<text x="1436.0" y="1348.0" font-size="19" font-weight="500" text-anchor="end" fill="#16171a" letter-spacing="2">STAGE LEFT</text>
+<text x="764.0" y="1352.0" font-size="22" font-weight="600" text-anchor="middle" fill="#16171a" letter-spacing="6">AUDIENCE  ·  FOH</text>
+<rect x="92" y="1390" width="30" height="22" fill="#fbe6cf" stroke="#d0761c" stroke-width="2.4"/>
+<text x="132.0" y="1408.0" font-size="19" font-weight="400" text-anchor="start" fill="#16171a">Band's lights, on the floor</text>
+<rect x="401.1" y="1390" width="30" height="22" fill="#ecebe6" stroke="#16171a" stroke-width="2"/>
+<text x="441.1" y="1408.0" font-size="19" font-weight="400" text-anchor="start" fill="#16171a">Flight case</text>
+<rect x="561.4000000000001" y="1386" width="60" height="30" rx="15" fill="#fbfaf7" stroke="#16171a" stroke-width="2"/><path d="M573.4000000000001,1401 l7,-9 l-2,7 h6 l-7,9 l2,-7 z" fill="#16171a"/>
+<text x="600.4" y="1408.0" font-size="17" font-weight="600" text-anchor="middle" fill="#16171a">S</text>
+<text x="631.4" y="1408.0" font-size="19" font-weight="400" text-anchor="start" fill="#16171a">230 V drop: L = light, S = sound</text>
+<rect x="947.0000000000001" y="1386" width="40" height="30" rx="3" fill="#16171a"/>
+<text x="967.0" y="1408.0" font-size="20" font-weight="600" text-anchor="middle" fill="#fbfaf7">18</text>
+<text x="997.0" y="1408.0" font-size="19" font-weight="400" text-anchor="start" fill="#16171a">FOH input</text>
+<rect x="1098.7" y="1390" width="30" height="22" fill="none" stroke="#16171a" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="1138.7" y="1408.0" font-size="19" font-weight="400" text-anchor="start" fill="#16171a">Optional</text>
+<text x="1500.0" y="270.0" font-size="24" font-weight="600" text-anchor="start" fill="#16171a" letter-spacing="3">INPUT LIST</text>
+<text x="2312.0" y="270.0" font-size="19" font-weight="400" text-anchor="end" fill="#8a8c8e">20 inputs + talkback</text>
+<line x1="1500" y1="286" x2="2312" y2="286" stroke="#16171a" stroke-width="3"/>
+<text x="1506.0" y="314.0" font-size="15" font-weight="600" text-anchor="start" fill="#8a8c8e" letter-spacing="1.5">#</text>
+<text x="1552.0" y="314.0" font-size="15" font-weight="600" text-anchor="start" fill="#8a8c8e" letter-spacing="1.5">SOURCE</text>
+<text x="1748.0" y="314.0" font-size="15" font-weight="600" text-anchor="start" fill="#8a8c8e" letter-spacing="1.5">MIC / DI</text>
+<text x="1994.0" y="314.0" font-size="15" font-weight="600" text-anchor="start" fill="#8a8c8e" letter-spacing="1.5">STAND</text>
+<text x="2182.0" y="314.0" font-size="15" font-weight="600" text-anchor="start" fill="#8a8c8e" letter-spacing="1.5">VIA</text>
+<text x="2282.0" y="314.0" font-size="15" font-weight="600" text-anchor="start" fill="#8a8c8e" letter-spacing="1.5">48V</text>
+<rect x="1502" y="333.0" width="34" height="28" rx="3" fill="#16171a"/>
+<text x="1519.0" y="354.0" font-size="17" font-weight="600" text-anchor="middle" fill="#fbfaf7">1</text>
+<text x="1552.0" y="355.0" font-size="18.5" font-weight="500" text-anchor="start" fill="#16171a">Kick in</text>
+<text x="1748.0" y="355.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#16171a">Beta 91</text>
+<text x="1994.0" y="355.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40">none, in kick</text>
+<rect x="2178" y="334.0" width="90" height="27" rx="13.5" fill="#ecebe6" stroke="#cfcdc6" stroke-width="1"/>
+<text x="2223.0" y="353.0" font-size="16.5" font-weight="400" text-anchor="middle" fill="#55575a">X32 split</text>
+<text x="2282.0" y="355.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40"></text>
+<line x1="1500" y1="368.0" x2="2312" y2="368.0" stroke="#cfcdc6" stroke-width="1"/>
+<rect x="1502" y="373.0" width="34" height="28" rx="3" fill="#16171a"/>
+<text x="1519.0" y="394.0" font-size="17" font-weight="600" text-anchor="middle" fill="#fbfaf7">2</text>
+<text x="1552.0" y="395.0" font-size="18.5" font-weight="500" text-anchor="start" fill="#16171a">Kick out</text>
+<text x="1748.0" y="395.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#16171a">D6 / Beta 52</text>
+<text x="1994.0" y="395.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40">short boom</text>
+<rect x="2178" y="374.0" width="90" height="27" rx="13.5" fill="#fbfaf7" stroke="#16171a" stroke-width="2"/>
+<text x="2223.0" y="393.0" font-size="16.5" font-weight="600" text-anchor="middle" fill="#16171a">direct</text>
+<text x="2282.0" y="395.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40"></text>
+<line x1="1500" y1="408.0" x2="2312" y2="408.0" stroke="#cfcdc6" stroke-width="1"/>
+<rect x="1502" y="413.0" width="34" height="28" rx="3" fill="#16171a"/>
+<text x="1519.0" y="434.0" font-size="17" font-weight="600" text-anchor="middle" fill="#fbfaf7">3</text>
+<text x="1552.0" y="435.0" font-size="18.5" font-weight="500" text-anchor="start" fill="#16171a">Snare top</text>
+<text x="1748.0" y="435.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#16171a">SM57</text>
+<text x="1994.0" y="435.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40">short boom or clamp</text>
+<rect x="2178" y="414.0" width="90" height="27" rx="13.5" fill="#ecebe6" stroke="#cfcdc6" stroke-width="1"/>
+<text x="2223.0" y="433.0" font-size="16.5" font-weight="400" text-anchor="middle" fill="#55575a">X32 split</text>
+<text x="2282.0" y="435.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40"></text>
+<line x1="1500" y1="448.0" x2="2312" y2="448.0" stroke="#cfcdc6" stroke-width="1"/>
+<rect x="1502" y="453.0" width="34" height="28" rx="3" fill="#16171a"/>
+<text x="1519.0" y="474.0" font-size="17" font-weight="600" text-anchor="middle" fill="#fbfaf7">4</text>
+<text x="1552.0" y="475.0" font-size="18.5" font-weight="500" text-anchor="start" fill="#16171a">Snare bottom</text>
+<text x="1748.0" y="475.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#16171a">Beta 57</text>
+<text x="1994.0" y="475.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40">clamp</text>
+<rect x="2178" y="454.0" width="90" height="27" rx="13.5" fill="#fbfaf7" stroke="#16171a" stroke-width="2"/>
+<text x="2223.0" y="473.0" font-size="16.5" font-weight="600" text-anchor="middle" fill="#16171a">direct</text>
+<text x="2282.0" y="475.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40"></text>
+<line x1="1500" y1="488.0" x2="2312" y2="488.0" stroke="#cfcdc6" stroke-width="1"/>
+<rect x="1502" y="493.0" width="34" height="28" rx="3" fill="#16171a"/>
+<text x="1519.0" y="514.0" font-size="17" font-weight="600" text-anchor="middle" fill="#fbfaf7">5</text>
+<text x="1552.0" y="515.0" font-size="18.5" font-weight="500" text-anchor="start" fill="#16171a">Hi-hat</text>
+<text x="1748.0" y="515.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#16171a">condenser</text>
+<text x="1994.0" y="515.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40">short boom</text>
+<rect x="2178" y="494.0" width="90" height="27" rx="13.5" fill="#fbfaf7" stroke="#16171a" stroke-width="2"/>
+<text x="2223.0" y="513.0" font-size="16.5" font-weight="600" text-anchor="middle" fill="#16171a">direct</text>
+<text x="2282.0" y="515.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40">●</text>
+<line x1="1500" y1="528.0" x2="2312" y2="528.0" stroke="#cfcdc6" stroke-width="1"/>
+<rect x="1502" y="533.0" width="34" height="28" rx="3" fill="#16171a"/>
+<text x="1519.0" y="554.0" font-size="17" font-weight="600" text-anchor="middle" fill="#fbfaf7">6</text>
+<text x="1552.0" y="555.0" font-size="18.5" font-weight="500" text-anchor="start" fill="#16171a">Tom 1</text>
+<text x="1748.0" y="555.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#16171a">e604</text>
+<text x="1994.0" y="555.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40">clip</text>
+<rect x="2178" y="534.0" width="90" height="27" rx="13.5" fill="#ecebe6" stroke="#cfcdc6" stroke-width="1"/>
+<text x="2223.0" y="553.0" font-size="16.5" font-weight="400" text-anchor="middle" fill="#55575a">X32 split</text>
+<text x="2282.0" y="555.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40"></text>
+<line x1="1500" y1="568.0" x2="2312" y2="568.0" stroke="#cfcdc6" stroke-width="1"/>
+<rect x="1502" y="573.0" width="34" height="28" rx="3" fill="#16171a"/>
+<text x="1519.0" y="594.0" font-size="17" font-weight="600" text-anchor="middle" fill="#fbfaf7">7</text>
+<text x="1552.0" y="595.0" font-size="18.5" font-weight="500" text-anchor="start" fill="#16171a">Tom 2</text>
+<text x="1748.0" y="595.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#16171a">e604</text>
+<text x="1994.0" y="595.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40">clip</text>
+<rect x="2178" y="574.0" width="90" height="27" rx="13.5" fill="#fbfaf7" stroke="#16171a" stroke-width="2"/>
+<text x="2223.0" y="593.0" font-size="16.5" font-weight="600" text-anchor="middle" fill="#16171a">direct</text>
+<text x="2282.0" y="595.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40"></text>
+<line x1="1500" y1="608.0" x2="2312" y2="608.0" stroke="#cfcdc6" stroke-width="1"/>
+<rect x="1502" y="613.0" width="34" height="28" rx="3" fill="#16171a"/>
+<text x="1519.0" y="634.0" font-size="17" font-weight="600" text-anchor="middle" fill="#fbfaf7">8</text>
+<text x="1552.0" y="635.0" font-size="18.5" font-weight="500" text-anchor="start" fill="#16171a">Floor tom</text>
+<text x="1748.0" y="635.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#16171a">e604</text>
+<text x="1994.0" y="635.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40">clip</text>
+<rect x="2178" y="614.0" width="90" height="27" rx="13.5" fill="#ecebe6" stroke="#cfcdc6" stroke-width="1"/>
+<text x="2223.0" y="633.0" font-size="16.5" font-weight="400" text-anchor="middle" fill="#55575a">X32 split</text>
+<text x="2282.0" y="635.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40"></text>
+<line x1="1500" y1="648.0" x2="2312" y2="648.0" stroke="#cfcdc6" stroke-width="1"/>
+<rect x="1502" y="653.0" width="34" height="28" rx="3" fill="#16171a"/>
+<text x="1519.0" y="674.0" font-size="17" font-weight="600" text-anchor="middle" fill="#fbfaf7">9</text>
+<text x="1552.0" y="675.0" font-size="18.5" font-weight="500" text-anchor="start" fill="#16171a">OH stage right</text>
+<text x="1748.0" y="675.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#16171a">condenser</text>
+<text x="1994.0" y="675.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40">tall boom</text>
+<rect x="2178" y="654.0" width="90" height="27" rx="13.5" fill="#ecebe6" stroke="#cfcdc6" stroke-width="1"/>
+<text x="2223.0" y="673.0" font-size="16.5" font-weight="400" text-anchor="middle" fill="#55575a">X32 split</text>
+<text x="2282.0" y="675.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40">●</text>
+<line x1="1500" y1="688.0" x2="2312" y2="688.0" stroke="#cfcdc6" stroke-width="1"/>
+<rect x="1502" y="693.0" width="34" height="28" rx="3" fill="#16171a"/>
+<text x="1519.0" y="714.0" font-size="17" font-weight="600" text-anchor="middle" fill="#fbfaf7">10</text>
+<text x="1552.0" y="715.0" font-size="18.5" font-weight="500" text-anchor="start" fill="#16171a">OH stage left</text>
+<text x="1748.0" y="715.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#16171a">condenser</text>
+<text x="1994.0" y="715.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40">tall boom</text>
+<rect x="2178" y="694.0" width="90" height="27" rx="13.5" fill="#ecebe6" stroke="#cfcdc6" stroke-width="1"/>
+<text x="2223.0" y="713.0" font-size="16.5" font-weight="400" text-anchor="middle" fill="#55575a">X32 split</text>
+<text x="2282.0" y="715.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40">●</text>
+<line x1="1500" y1="728.0" x2="2312" y2="728.0" stroke="#16171a" stroke-width="1.4"/>
+<rect x="1502" y="733.0" width="34" height="28" rx="3" fill="#16171a"/>
+<text x="1519.0" y="754.0" font-size="17" font-weight="600" text-anchor="middle" fill="#fbfaf7">11</text>
+<text x="1552.0" y="755.0" font-size="18.5" font-weight="500" text-anchor="start" fill="#16171a">Bass clean</text>
+<text x="1748.0" y="755.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#16171a">Darkglass, XLR out</text>
+<text x="1994.0" y="755.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40">none</text>
+<rect x="2178" y="734.0" width="90" height="27" rx="13.5" fill="#ecebe6" stroke="#cfcdc6" stroke-width="1"/>
+<text x="2223.0" y="753.0" font-size="16.5" font-weight="400" text-anchor="middle" fill="#55575a">X32 split</text>
+<text x="2282.0" y="755.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40"></text>
+<line x1="1500" y1="768.0" x2="2312" y2="768.0" stroke="#cfcdc6" stroke-width="1"/>
+<rect x="1502" y="773.0" width="34" height="28" rx="3" fill="#16171a"/>
+<text x="1519.0" y="794.0" font-size="17" font-weight="600" text-anchor="middle" fill="#fbfaf7">12</text>
+<text x="1552.0" y="795.0" font-size="18.5" font-weight="500" text-anchor="start" fill="#16171a">Bass dirty</text>
+<text x="1748.0" y="795.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#16171a">Darkglass, XLR out</text>
+<text x="1994.0" y="795.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40">none</text>
+<rect x="2178" y="774.0" width="90" height="27" rx="13.5" fill="#ecebe6" stroke="#cfcdc6" stroke-width="1"/>
+<text x="2223.0" y="793.0" font-size="16.5" font-weight="400" text-anchor="middle" fill="#55575a">X32 split</text>
+<text x="2282.0" y="795.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40"></text>
+<line x1="1500" y1="808.0" x2="2312" y2="808.0" stroke="#cfcdc6" stroke-width="1"/>
+<rect x="1502" y="813.0" width="34" height="28" rx="3" fill="#16171a"/>
+<text x="1519.0" y="834.0" font-size="17" font-weight="600" text-anchor="middle" fill="#fbfaf7">13</text>
+<text x="1552.0" y="835.0" font-size="18.5" font-weight="500" text-anchor="start" fill="#16171a">Bass, Orange amp</text>
+<text x="1748.0" y="835.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#16171a">M88</text>
+<text x="1994.0" y="835.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40">short boom</text>
+<rect x="2178" y="814.0" width="90" height="27" rx="13.5" fill="#ecebe6" stroke="#cfcdc6" stroke-width="1"/>
+<text x="2223.0" y="833.0" font-size="16.5" font-weight="400" text-anchor="middle" fill="#55575a">X32 split</text>
+<text x="2282.0" y="835.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40"></text>
+<line x1="1500" y1="848.0" x2="2312" y2="848.0" stroke="#16171a" stroke-width="1.4"/>
+<rect x="1502" y="853.0" width="34" height="28" rx="3" fill="#16171a"/>
+<text x="1519.0" y="874.0" font-size="17" font-weight="600" text-anchor="middle" fill="#fbfaf7">14</text>
+<text x="1552.0" y="875.0" font-size="18.5" font-weight="500" text-anchor="start" fill="#16171a">Guitar</text>
+<text x="1748.0" y="875.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#16171a">Quad Cortex, XLR out</text>
+<text x="1994.0" y="875.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40">none</text>
+<rect x="2178" y="854.0" width="90" height="27" rx="13.5" fill="#ecebe6" stroke="#cfcdc6" stroke-width="1"/>
+<text x="2223.0" y="873.0" font-size="16.5" font-weight="400" text-anchor="middle" fill="#55575a">X32 split</text>
+<text x="2282.0" y="875.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40"></text>
+<line x1="1500" y1="888.0" x2="2312" y2="888.0" stroke="#cfcdc6" stroke-width="1"/>
+<rect x="1502" y="893.0" width="34" height="28" rx="3" fill="#16171a"/>
+<text x="1519.0" y="914.0" font-size="17" font-weight="600" text-anchor="middle" fill="#fbfaf7">15</text>
+<text x="1552.0" y="915.0" font-size="18.5" font-weight="500" text-anchor="start" fill="#16171a">Guitar, Orange amp</text>
+<text x="1748.0" y="915.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#16171a">SM57</text>
+<text x="1994.0" y="915.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40">short boom</text>
+<rect x="2178" y="894.0" width="90" height="27" rx="13.5" fill="#ecebe6" stroke="#cfcdc6" stroke-width="1"/>
+<text x="2223.0" y="913.0" font-size="16.5" font-weight="400" text-anchor="middle" fill="#55575a">X32 split</text>
+<text x="2282.0" y="915.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40"></text>
+<line x1="1500" y1="928.0" x2="2312" y2="928.0" stroke="#16171a" stroke-width="1.4"/>
+<rect x="1502" y="933.0" width="34" height="28" rx="3" fill="#16171a"/>
+<text x="1519.0" y="954.0" font-size="17" font-weight="600" text-anchor="middle" fill="#fbfaf7">16</text>
+<text x="1552.0" y="955.0" font-size="18.5" font-weight="500" text-anchor="start" fill="#16171a">Samples L</text>
+<text x="1748.0" y="955.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#16171a">band's X32 rack, XLR</text>
+<text x="1994.0" y="955.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40">none</text>
+<rect x="2178" y="934.0" width="90" height="27" rx="13.5" fill="#ecebe6" stroke="#cfcdc6" stroke-width="1"/>
+<text x="2223.0" y="953.0" font-size="16.5" font-weight="400" text-anchor="middle" fill="#55575a">X32 split</text>
+<text x="2282.0" y="955.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40"></text>
+<line x1="1500" y1="968.0" x2="2312" y2="968.0" stroke="#cfcdc6" stroke-width="1"/>
+<rect x="1502" y="973.0" width="34" height="28" rx="3" fill="#16171a"/>
+<text x="1519.0" y="994.0" font-size="17" font-weight="600" text-anchor="middle" fill="#fbfaf7">17</text>
+<text x="1552.0" y="995.0" font-size="18.5" font-weight="500" text-anchor="start" fill="#16171a">Samples R</text>
+<text x="1748.0" y="995.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#16171a">band's X32 rack, XLR</text>
+<text x="1994.0" y="995.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40">none</text>
+<rect x="2178" y="974.0" width="90" height="27" rx="13.5" fill="#ecebe6" stroke="#cfcdc6" stroke-width="1"/>
+<text x="2223.0" y="993.0" font-size="16.5" font-weight="400" text-anchor="middle" fill="#55575a">X32 split</text>
+<text x="2282.0" y="995.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40"></text>
+<line x1="1500" y1="1008.0" x2="2312" y2="1008.0" stroke="#16171a" stroke-width="1.4"/>
+<rect x="1502" y="1013.0" width="34" height="28" rx="3" fill="#16171a"/>
+<text x="1519.0" y="1034.0" font-size="17" font-weight="600" text-anchor="middle" fill="#fbfaf7">18</text>
+<text x="1552.0" y="1035.0" font-size="18.5" font-weight="500" text-anchor="start" fill="#16171a">Vocals, bass</text>
+<text x="1748.0" y="1035.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#16171a">SM58</text>
+<text x="1994.0" y="1035.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40">tall boom</text>
+<rect x="2178" y="1014.0" width="90" height="27" rx="13.5" fill="#ecebe6" stroke="#cfcdc6" stroke-width="1"/>
+<text x="2223.0" y="1033.0" font-size="16.5" font-weight="400" text-anchor="middle" fill="#55575a">X32 split</text>
+<text x="2282.0" y="1035.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40"></text>
+<line x1="1500" y1="1048.0" x2="2312" y2="1048.0" stroke="#cfcdc6" stroke-width="1"/>
+<rect x="1502" y="1053.0" width="34" height="28" rx="3" fill="#16171a"/>
+<text x="1519.0" y="1074.0" font-size="17" font-weight="600" text-anchor="middle" fill="#fbfaf7">19</text>
+<text x="1552.0" y="1075.0" font-size="18.5" font-weight="500" text-anchor="start" fill="#16171a">Lead vocals</text>
+<text x="1748.0" y="1075.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#16171a">SM58</text>
+<text x="1994.0" y="1075.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40">tall boom</text>
+<rect x="2178" y="1054.0" width="90" height="27" rx="13.5" fill="#ecebe6" stroke="#cfcdc6" stroke-width="1"/>
+<text x="2223.0" y="1073.0" font-size="16.5" font-weight="400" text-anchor="middle" fill="#55575a">X32 split</text>
+<text x="2282.0" y="1075.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40"></text>
+<line x1="1500" y1="1088.0" x2="2312" y2="1088.0" stroke="#cfcdc6" stroke-width="1"/>
+<rect x="1502" y="1093.0" width="34" height="28" rx="3" fill="#16171a"/>
+<text x="1519.0" y="1114.0" font-size="17" font-weight="600" text-anchor="middle" fill="#fbfaf7">20</text>
+<text x="1552.0" y="1115.0" font-size="18.5" font-weight="500" text-anchor="start" fill="#16171a">Vocals, guitar</text>
+<text x="1748.0" y="1115.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#16171a">SM58</text>
+<text x="1994.0" y="1115.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40">tall boom</text>
+<rect x="2178" y="1094.0" width="90" height="27" rx="13.5" fill="#ecebe6" stroke="#cfcdc6" stroke-width="1"/>
+<text x="2223.0" y="1113.0" font-size="16.5" font-weight="400" text-anchor="middle" fill="#55575a">X32 split</text>
+<text x="2282.0" y="1115.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40"></text>
+<line x1="1500" y1="1128.0" x2="2312" y2="1128.0" stroke="#cfcdc6" stroke-width="1"/>
+<line x1="1500" y1="1128.0" x2="2312" y2="1128.0" stroke="#16171a" stroke-width="1.4"/>
+<rect x="1502" y="1133.0" width="38" height="28" rx="3" fill="#16171a"/>
+<text x="1521.0" y="1154.0" font-size="17" font-weight="600" text-anchor="middle" fill="#fbfaf7">TB</text>
+<text x="1552.0" y="1155.0" font-size="18.5" font-weight="500" text-anchor="start" fill="#16171a">Talkback</text>
+<text x="1748.0" y="1155.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#16171a">FOH → X32 rack</text>
+<text x="1994.0" y="1155.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40">—</text>
+<text x="2182.0" y="1155.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40"></text>
+<text x="2282.0" y="1155.0" font-size="18.5" font-weight="400" text-anchor="start" fill="#3b3d40"></text>
+<line x1="1500" y1="1168.0" x2="2312" y2="1168.0" stroke="#16171a" stroke-width="3"/>
+<text x="1500.0" y="1220.0" font-size="16" font-weight="600" text-anchor="start" fill="#16171a" letter-spacing="2">MONITORING</text>
+<text x="1670.0" y="1220.0" font-size="19.5" font-weight="400" text-anchor="start" fill="#16171a">In-ear only, from our X32 rack and split. No wedges, no</text>
+<text x="1670.0" y="1248.0" font-size="19.5" font-weight="400" text-anchor="start" fill="#16171a">monitor desk.</text>
+<text x="1500.0" y="1296.0" font-size="16" font-weight="600" text-anchor="start" fill="#16171a" letter-spacing="2">FOH</text>
+<text x="1670.0" y="1296.0" font-size="19.5" font-weight="400" text-anchor="start" fill="#16171a">Lines marked direct go straight to your stage box. The 16</text>
+<text x="1670.0" y="1324.0" font-size="19.5" font-weight="400" text-anchor="start" fill="#16171a">others leave our X32 split on our 16-ch XLR multicore (3</text>
+<text x="1670.0" y="1352.0" font-size="19.5" font-weight="400" text-anchor="start" fill="#16171a">m).</text>
+<text x="1500.0" y="1400.0" font-size="16" font-weight="600" text-anchor="start" fill="#16171a" letter-spacing="2">POWER</text>
+<text x="1670.0" y="1400.0" font-size="19.5" font-weight="400" text-anchor="start" fill="#16171a">230 V: 3 separate lighting circuits (L1–L3), sound on its</text>
+<text x="1670.0" y="1428.0" font-size="19.5" font-weight="400" text-anchor="start" fill="#16171a">own circuit (S).</text>
+<text x="1500.0" y="1476.0" font-size="16" font-weight="600" text-anchor="start" fill="#16171a" letter-spacing="2">SHOW CONTROL</text>
+<text x="1670.0" y="1476.0" font-size="19.5" font-weight="400" text-anchor="start" fill="#16171a">The drummer starts each song from a MIDI controller on the</text>
+<text x="1670.0" y="1504.0" font-size="19.5" font-weight="400" text-anchor="start" fill="#16171a">riser: click, samples and our light cues follow.</text>
+<text x="1500.0" y="1552.0" font-size="16" font-weight="600" text-anchor="start" fill="#16171a" letter-spacing="2">LIGHT</text>
+<text x="1670.0" y="1552.0" font-size="19.5" font-weight="400" text-anchor="start" fill="#16171a">Our rig, all on the floor, run from the rack over DMX.</text>
+<text x="1670.0" y="1580.0" font-size="19.5" font-weight="400" text-anchor="start" fill="#16171a">House keeps front and house lights.</text>
+<line x1="92" y1="1619" x2="2312" y2="1619" stroke="#16171a" stroke-width="1.4"/>
+<text x="92.0" y="1657.0" font-size="20" font-weight="400" text-anchor="start" fill="#16171a">Booking &amp; advance: booking@zwickyrecords.com  ·  zwickyrecords.com</text>
+<text x="2312.0" y="1657.0" font-size="20" font-weight="600" text-anchor="end" fill="#16171a" letter-spacing="2">THE CLIVE · the-clive.com</text>
+</svg>

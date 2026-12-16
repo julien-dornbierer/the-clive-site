@@ -1,6 +1,6 @@
-"""PROPOSAL (not published): one-page stage plot + input list, landscape A4, as touring riders do it.
+"""One-page stage plot + input list (landscape A4), as touring riders do it. Shown on the booking page.
 
-Run: python3 tools/booking/stageplan2.py -> /tmp/sp2/TheClive_stage-plot-2027.svg
+Run: python3 tools/booking/stageplot.py -> media/TheClive_stage-plot-2027.svg, then PNG and PDF (rsvg-convert, Jost installed)
 Stage coordinates in metres: x from stage right (0) to stage left (8), y from the back wall (0) to the edge (6).
 Sources: tech.py (patch), "Light Show - Matériel setup B3" (fixtures, cases), Julien's corrections of 16.12.2026.
 """
@@ -9,12 +9,10 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from tech import PATCH  # noqa: E402
-
-DIRECT = {2, 4, 5}   # fiche v1: kick out, snare bottom, hi-hat go straight to the venue stage box; 4th line still to confirm
+from tech import PATCH, DIRECT  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = Path("/tmp/sp2")
+OUT = ROOT / "site/booking/tc-4d81b7/media"
 
 CW, CH = 2400, 1697                 # landscape A4 ratio
 INK, PAPER, MUTE = "#16171a", "#fbfaf7", "#8a8c8e"
