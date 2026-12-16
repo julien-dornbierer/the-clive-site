@@ -43,6 +43,19 @@ ul.dl li .when{color:var(--muted)}
 .sub{margin:var(--s5) 0 0}
 .facts+.actions,.prose+.actions{margin-top:var(--s4)}
 .keyfacts{margin-top:var(--s5)}
+.cover{margin:var(--s4) 0 0}
+.cover img{display:block;width:100%;height:auto}
+.tracks{list-style:none;margin:var(--s4) 0 0;padding:0;counter-reset:t}
+.tracks .side{margin:var(--s4) 0 var(--s2);font-size:13px;letter-spacing:.14em}
+.tracks .side:first-child{margin-top:0}
+.tracks button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;gap:var(--s3);align-items:baseline;padding:var(--s2) 0;border-bottom:1px solid var(--line);font-size:15px;line-height:22px;color:var(--ink)}
+.tracks button .n,.tracks button .d{color:var(--muted);font-variant-numeric:tabular-nums}
+.tracks button:hover,.tracks button:focus-visible{color:var(--accent-hi)}
+.tracks button[aria-current="true"]{color:var(--accent-hi)}
+.tracks button[aria-current="true"] .n{color:var(--accent-hi)}
+.drive{position:relative;margin-top:var(--s4);height:200px;background:var(--surface);border:1px solid var(--line);overflow:hidden}
+.drive iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.drive .now{position:absolute;left:var(--s3);top:var(--s2);z-index:1;font-size:12px;letter-spacing:.14em;color:var(--muted);pointer-events:none}
 </style>
 </head>
 <body>
@@ -105,8 +118,27 @@ ul.dl li .when{color:var(--muted)}
 
   <section aria-labelledby="h-album">
     <h2 class="label" id="h-album">Das Album</h2>
-    <div class="prose"><p>Die 11 Songs des dritten Albums in der richtigen Reihenfolge. Nur Z19 und A02 sind erschienen: der Rest ist unveröffentlicht, bitte nicht weitergeben.</p></div>
-    <div class="actions"><a class="btn solid" href="https://drive.google.com/drive/folders/1RSZwZAYJ9-A8_ayADpTOGmBLB5Iwx690" target="_blank" rel="noopener">Album anhören</a><a class="btn" href="https://open.spotify.com/artist/47yrP8BFVfdiWrKkcgoHmh" target="_blank" rel="noopener">Spotify</a></div>
+    <div class="prose"><p>Das definitive Cover und die 11 Songs des dritten Albums in der richtigen Reihenfolge. Nur Z19 und A02 sind erschienen: der Rest ist unveröffentlicht, bitte nicht weitergeben.</p></div>
+    <figure class="cover"><img src="../media/album_mockup.jpg" alt="Cover des dritten Albums von The Clive, auf der Vinylhülle" width="1600" height="1040" loading="lazy"></figure>
+    <p class="caption muted">Song auswählen, dann im Player auf Play drücken.</p>
+    <div class="tracks" id="tracks">
+      <p class="label muted side">Seite A</p>
+      <button type="button" data-id="1racCgsQJK0_YThS-WMrUAtXVFHI-ctAp" aria-current="true"><span class="n">01</span><span class="caps">Z19 // DON'T PANIC</span><span class="d">3:44</span></button>
+      <button type="button" data-id="1Btvia9rRfF7T27SxS25iHGGTRmlFZOHq"><span class="n">02</span><span class="caps">A09</span><span class="d">3:17</span></button>
+      <button type="button" data-id="1SgsTLvR43_7p5bwoGuAhVF6SFhh5bMWy"><span class="n">03</span><span class="caps">Z14B</span><span class="d">3:10</span></button>
+      <button type="button" data-id="1JuDhfeJHgEFopEyJib48-177WHQqAkES"><span class="n">04</span><span class="caps">Z15</span><span class="d">2:50</span></button>
+      <button type="button" data-id="1GgSdVPZdo8lgbMaOtdH6-oN1WpKh5zNE"><span class="n">05</span><span class="caps">S01</span><span class="d">3:29</span></button>
+      <button type="button" data-id="1pF7OS6GM2_wSjHYv6bTJmY6DCNycS9KL"><span class="n">06</span><span class="caps">A01</span><span class="d">3:09</span></button>
+      <p class="label muted side">Seite B</p>
+      <button type="button" data-id="1CkQTJBpDhdcL7DGt6t0fBKLC1T2f29pT"><span class="n">07</span><span class="caps">A10</span><span class="d">2:58</span></button>
+      <button type="button" data-id="1t8hSsoUIeiDfsE7FQwUFgVCsGyRKayFb"><span class="n">08</span><span class="caps">JAS01</span><span class="d">2:55</span></button>
+      <button type="button" data-id="1n6L0lnun0kg7Jn1F23OXyvlX8rsZMzxP"><span class="n">09</span><span class="caps">Z08B</span><span class="d">6:08</span></button>
+      <button type="button" data-id="1JaJZhq385bGKaiKNuKvGCbHrjM4v8G-o"><span class="n">10</span><span class="caps">Z02</span><span class="d">2:42</span></button>
+      <button type="button" data-id="1AZ4lE3XtucMBqdTW3vx1pl7kNexYEl8H"><span class="n">11</span><span class="caps">A02 // LOST IN TIME</span><span class="d">4:08</span></button>
+    </div>
+    <div class="drive"><iframe id="drive" src="https://drive.google.com/file/d/1racCgsQJK0_YThS-WMrUAtXVFHI-ctAp/preview" title="Z19 // DON'T PANIC" loading="lazy" allow="autoplay"></iframe></div>
+    <script>(function(){var f=document.getElementById("drive"),b=document.querySelectorAll("#tracks button");b.forEach(function(x){x.addEventListener("click",function(){b.forEach(function(y){y.removeAttribute("aria-current")});x.setAttribute("aria-current","true");f.src="https://drive.google.com/file/d/"+x.getAttribute("data-id")+"/preview";f.title=x.querySelector(".caps").textContent})})})();</script>
+    <div class="actions"><a class="btn" href="https://open.spotify.com/artist/47yrP8BFVfdiWrKkcgoHmh" target="_blank" rel="noopener">Spotify</a></div>
   </section>
 
   <section aria-labelledby="h-live">
@@ -124,21 +156,22 @@ ul.dl li .when{color:var(--muted)}
     <h2 class="label" id="h-refs">Bereits auf der Bühne</h2>
     <div class="prose"><p>Über 100 Konzerte in der West- und Deutschschweiz, unter anderem:</p></div>
     <dl class="facts">
-      <dt>Festivals</dt><dd>Festi'neuch, Rock Altitude, Paillote Festival, Avalanche Festival, Festi'Cheyres, Morgins Festival, MTZ Festival, Sounds'Boz, Glucose Festival, Bout d'Brousse, Festipôle, sOnnenScène, Poprock Festival, Braderie Biel</dd>
-      <dt>Clubs</dt><dd>Bikini Test (La Chaux-de-Fonds), Case à Chocs (Neuchâtel), Ebullition (Bulle), Le Singe (Biel, ausverkaufte Plattentaufe), Coupole (Biel), Hacienda (Siders), Port Franc (Sitten), Grabenhalle (St. Gallen), Queen Kong Club (Neuchâtel), Le Royal (Tavannes)</dd>
+      <dt>Festivals</dt><dd>Festi'neuch, Rock Altitude, Paillote Festival, Avalanche Festival, Festi'Cheyres, Morgins Festival, MTZ Festival, Sounds'Boz, Glucose Festival, Bout d'Brousse, Festipôle, sOnnenScène, Poprock Festival, Braderie Biel und viele mehr</dd>
+      <dt>Clubs</dt><dd>Bikini Test (La Chaux-de-Fonds), Case à Chocs (Neuchâtel), Ebullition (Bulle), Le Singe (Biel, ausverkaufte Plattentaufe), Coupole (Biel), Hacienda (Siders), Port Franc (Sitten), Grabenhalle (St. Gallen), Queen Kong Club (Neuchâtel), Le Royal (Tavannes) und viele mehr</dd>
     </dl>
   </section>
 
   <section aria-labelledby="h-kit">
     <h2 class="label" id="h-kit">Für Ihre Kommunikation</h2>
-    <div class="prose"><p>Alles für Plakat, Programm und Social Media, zum direkten Download. Fotos von Pierre Daendliker, beim Dreh des Clips A02 auf dem Sanetschpass.</p></div>
+    <div class="prose"><p>Alles für Plakat, Programm und Social Media, zum direkten Download.</p><p>Im Moment sind das professionelle Fotos von Pierre Daendliker vom Dreh des ersten Videoclips (A02, auf dem Sanetschpass). Die offiziellen Fotos zum Album-Release und zur Tour 2027 sind noch nicht verfügbar, folgen aber in Kürze.</p></div>
     <div class="thumbs three">
       <figure><a href="../media/TheClive_photo-01_Pierre-Daendliker.jpg" download><img src="../media/thumb_p01.jpg" alt="The Clive, die vier Musiker" width="720" height="720" loading="lazy"></a><figcaption><span>Pressefoto 01</span><a href="../media/TheClive_photo-01_Pierre-Daendliker.jpg" download>Download</a></figcaption></figure>
       <figure><a href="../media/TheClive_photo-02_Pierre-Daendliker.jpg" download><img src="../media/thumb_p02.jpg" alt="The Clive, die vier Musiker" width="720" height="720" loading="lazy"></a><figcaption><span>Pressefoto 02</span><a href="../media/TheClive_photo-02_Pierre-Daendliker.jpg" download>Download</a></figcaption></figure>
       <figure><a href="../media/TheClive_photo-03_Pierre-Daendliker.jpg" download><img src="../media/thumb_p03.jpg" alt="The Clive, die vier Musiker" width="720" height="720" loading="lazy"></a><figcaption><span>Pressefoto 03</span><a href="../media/TheClive_photo-03_Pierre-Daendliker.jpg" download>Download</a></figcaption></figure>
     </div>
-    <p class="caption muted">Pierre Daendliker, Copyright-Angabe obligatorisch. Die offiziellen Fotos zum Album-Release und zur Tour 2027 sind noch nicht verfügbar: sie folgen in Kürze.</p>
+    <p class="caption muted">Pierre Daendliker, Copyright-Angabe obligatorisch.</p>
     <ul class="dl caps">
+      <li><a href="../media/TheClive_album-2027_pochette.jpg" download>Albumcover</a> <span class="when"><a href="../media/TheClive_album-2027_pochette.jpg" download>JPG</a></span></li>
       <li><a href="../media/TheClive_logo_blanc.png" download>Logo weiss (dunkler Hintergrund)</a> <span class="when"><a href="../media/TheClive_logo_blanc.png" download>PNG</a> · <a href="../media/TheClive_logo_blanc.svg" download>SVG</a></span></li>
       <li><a href="../media/TheClive_logo_noir.png" download>Logo schwarz (heller Hintergrund)</a> <span class="when"><a href="../media/TheClive_logo_noir.png" download>PNG</a> · <a href="../media/TheClive_logo_noir.svg" download>SVG</a></span></li>
     </ul>

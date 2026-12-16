@@ -2,7 +2,7 @@
 # Usage (from the repo root): python tools/booking/build.py
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from content import (LANGS, SLUG, Z19_VIDEO, A02_VIDEO, A10_VIDEO, ALBUM, SPOTIFY,
+from content import (LANGS, SLUG, Z19_VIDEO, A02_VIDEO, A10_VIDEO, TRACKS, SPOTIFY,
                      INSTAGRAM, YOUTUBE, MAIL, MEDIA, PRESS_PHOTOS, BIOS, LINEUP)
 
 OUT = os.path.join("site", "booking", SLUG)
@@ -54,6 +54,19 @@ ul.dl li .when{{color:var(--muted)}}
 .sub{{margin:var(--s5) 0 0}}
 .facts+.actions,.prose+.actions{{margin-top:var(--s4)}}
 .keyfacts{{margin-top:var(--s5)}}
+.cover{{margin:var(--s4) 0 0}}
+.cover img{{display:block;width:100%;height:auto}}
+.tracks{{list-style:none;margin:var(--s4) 0 0;padding:0;counter-reset:t}}
+.tracks .side{{margin:var(--s4) 0 var(--s2);font-size:13px;letter-spacing:.14em}}
+.tracks .side:first-child{{margin-top:0}}
+.tracks button{{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;gap:var(--s3);align-items:baseline;padding:var(--s2) 0;border-bottom:1px solid var(--line);font-size:15px;line-height:22px;color:var(--ink)}}
+.tracks button .n,.tracks button .d{{color:var(--muted);font-variant-numeric:tabular-nums}}
+.tracks button:hover,.tracks button:focus-visible{{color:var(--accent-hi)}}
+.tracks button[aria-current="true"]{{color:var(--accent-hi)}}
+.tracks button[aria-current="true"] .n{{color:var(--accent-hi)}}
+.drive{{position:relative;margin-top:var(--s4);height:200px;background:var(--surface);border:1px solid var(--line);overflow:hidden}}
+.drive iframe{{position:absolute;inset:0;width:100%;height:100%;border:0}}
+.drive .now{{position:absolute;left:var(--s3);top:var(--s2);z-index:1;font-size:12px;letter-spacing:.14em;color:var(--muted);pointer-events:none}}
 </style>
 </head>
 <body>
@@ -132,7 +145,20 @@ def page(code):
 
     o.append(f'  <section aria-labelledby="h-album">\n    <h2 class="label" id="h-album">{c["h_album"]}</h2>\n')
     o.append(f'    <div class="prose"><p>{c["album_text"]}</p></div>\n')
-    o.append(f'    <div class="actions">{ext(ALBUM, c["album_btn"], "btn solid")}{ext(SPOTIFY, c["spotify_btn"])}</div>\n  </section>\n\n')
+    o.append(f'    <figure class="cover"><img src="{MEDIA}album_mockup.jpg" alt="{c["cover_alt"]}" width="1600" height="1040" loading="lazy"></figure>\n')
+    o.append(f'    <p class="caption muted">{c["player_hint"]}</p>\n    <div class="tracks" id="tracks">\n')
+    for i, (name, fid, sec) in enumerate(TRACKS):
+        if i in (0, 6):
+            o.append(f'      <p class="label muted side">{c["side_a"] if i == 0 else c["side_b"]}</p>\n')
+        cur = ' aria-current="true"' if i == 0 else ''
+        o.append(f'      <button type="button" data-id="{fid}"{cur}><span class="n">{i + 1:02d}</span><span class="caps">{name}</span><span class="d">{sec // 60}:{sec % 60:02d}</span></button>\n')
+    o.append('    </div>\n')
+    o.append(f'    <div class="drive"><iframe id="drive" src="https://drive.google.com/file/d/{TRACKS[0][1]}/preview" title="{TRACKS[0][0]}" loading="lazy" allow="autoplay"></iframe></div>\n')
+    o.append('    <script>(function(){var f=document.getElementById("drive"),b=document.querySelectorAll("#tracks button");'
+             'b.forEach(function(x){x.addEventListener("click",function(){b.forEach(function(y){y.removeAttribute("aria-current")});'
+             'x.setAttribute("aria-current","true");f.src="https://drive.google.com/file/d/"+x.getAttribute("data-id")+"/preview";'
+             'f.title=x.querySelector(".caps").textContent})})})();</script>\n')
+    o.append(f'    <div class="actions">{ext(SPOTIFY, c["spotify_btn"])}</div>\n  </section>\n\n')
 
     o.append(f'  <section aria-labelledby="h-live">\n    <h2 class="label" id="h-live">{c["h_live"]}</h2>\n')
     o.append(facts(c["live"]))
@@ -140,15 +166,16 @@ def page(code):
 
     o.append(f'  <section aria-labelledby="h-refs">\n    <h2 class="label" id="h-refs">{c["h_refs"]}</h2>\n')
     o.append(f'    <div class="prose"><p>{c["refs_intro"]}</p></div>\n')
-    o.append(facts(c["refs"]) + '  </section>\n\n')
+    o.append(facts([(k, f'{v} {c["more"]}') for k, v in c["refs"]]) + '  </section>\n\n')
 
     o.append(f'  <section aria-labelledby="h-kit">\n    <h2 class="label" id="h-kit">{c["h_kit"]}</h2>\n')
-    o.append(f'    <div class="prose"><p>{c["kit_intro"]}</p></div>\n    <div class="thumbs three">\n')
+    o.append(f'    <div class="prose"><p>{c["kit_intro"]}</p><p>{c["photos_soon"]}</p></div>\n    <div class="thumbs three">\n')
     for n in PRESS_PHOTOS:
         full = f"TheClive_photo-{n}_Pierre-Daendliker.jpg"
         o.append(f'      <figure><a href="{MEDIA}{full}" download><img src="{MEDIA}thumb_p{n}.jpg" alt="{c["photo_alt"]}" width="720" height="720" loading="lazy"></a>'
                  f'<figcaption><span>{c["press_photo"]} {n}</span><a href="{MEDIA}{full}" download>{c["dl"]}</a></figcaption></figure>\n')
-    o.append(f'    </div>\n    <p class="caption muted">{c["press_credit"]}. {c["photos_soon"]}</p>\n    <ul class="dl caps">\n')
+    o.append(f'    </div>\n    <p class="caption muted">{c["press_credit"]}.</p>\n    <ul class="dl caps">\n')
+    o.append(f'      <li><a href="{MEDIA}TheClive_album-2027_pochette.jpg" download>{c["cover_dl"]}</a> <span class="when"><a href="{MEDIA}TheClive_album-2027_pochette.jpg" download>JPG</a></span></li>\n')
     o.append(f'      <li><a href="{MEDIA}TheClive_logo_blanc.png" download>{c["logo_w"]}</a> <span class="when"><a href="{MEDIA}TheClive_logo_blanc.png" download>PNG</a> · <a href="{MEDIA}TheClive_logo_blanc.svg" download>SVG</a></span></li>\n')
     o.append(f'      <li><a href="{MEDIA}TheClive_logo_noir.png" download>{c["logo_b"]}</a> <span class="when"><a href="{MEDIA}TheClive_logo_noir.png" download>PNG</a> · <a href="{MEDIA}TheClive_logo_noir.svg" download>SVG</a></span></li>\n')
     o.append('    </ul>\n')

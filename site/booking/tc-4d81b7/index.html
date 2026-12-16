@@ -43,6 +43,19 @@ ul.dl li .when{color:var(--muted)}
 .sub{margin:var(--s5) 0 0}
 .facts+.actions,.prose+.actions{margin-top:var(--s4)}
 .keyfacts{margin-top:var(--s5)}
+.cover{margin:var(--s4) 0 0}
+.cover img{display:block;width:100%;height:auto}
+.tracks{list-style:none;margin:var(--s4) 0 0;padding:0;counter-reset:t}
+.tracks .side{margin:var(--s4) 0 var(--s2);font-size:13px;letter-spacing:.14em}
+.tracks .side:first-child{margin-top:0}
+.tracks button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;gap:var(--s3);align-items:baseline;padding:var(--s2) 0;border-bottom:1px solid var(--line);font-size:15px;line-height:22px;color:var(--ink)}
+.tracks button .n,.tracks button .d{color:var(--muted);font-variant-numeric:tabular-nums}
+.tracks button:hover,.tracks button:focus-visible{color:var(--accent-hi)}
+.tracks button[aria-current="true"]{color:var(--accent-hi)}
+.tracks button[aria-current="true"] .n{color:var(--accent-hi)}
+.drive{position:relative;margin-top:var(--s4);height:200px;background:var(--surface);border:1px solid var(--line);overflow:hidden}
+.drive iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.drive .now{position:absolute;left:var(--s3);top:var(--s2);z-index:1;font-size:12px;letter-spacing:.14em;color:var(--muted);pointer-events:none}
 </style>
 </head>
 <body>
