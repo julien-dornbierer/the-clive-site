@@ -95,8 +95,9 @@ def build():
     # header
     text(X0, 56, "THE CLIVE", size=15, anchor="start", weight=500, spacing=4, px=True)
     text(X0, 96, "Stage plan 2027", size=32, anchor="start", weight=500, px=True)
-    text(X0 + W * S, 62, "Top view, to scale · stage 8 × 6 m", size=16, anchor="end", px=True)
-    text(X0 + W * S, 88, "In-ear only, no wedges · numbers = FOH inputs", size=16, anchor="end", px=True)
+    text(X0 + W * S, 50, "Indicative layout, adapted to each stage", size=16, anchor="end", weight=600, px=True)
+    text(X0 + W * S, 76, "Top view, to scale · drawn on 8 × 6 m", size=16, anchor="end", px=True)
+    text(X0 + W * S, 102, "In-ear only, no wedges · numbers = FOH inputs", size=16, anchor="end", px=True)
 
     # 1 m grid and stage outline
     for i in range(1, W):
@@ -122,7 +123,7 @@ def build():
     rect(4, 2.95, 3, 2, fill="url(#hatch)", sw=1.8)
     for x in (3.25, 4.75):
         rect(x, 2.12, 1.0, 0.15, fill=LGT_F, sw=1.5, c=LGT)
-    text(4, 2.43, "2 LED bars, 6 moving heads", size=9.5, weight=500, c=LGT)
+    text(4, 2.43, "2 LED bars · 12 moving heads", size=9.5, weight=500, c=LGT)
     circle(4, 2.62, 0.12, fill=PAPER, sw=1.1)                       # throne
     rect(4, 3.33, 0.5, 0.36, fill=PAPER, sw=1.5, rx=8)              # kick
     circle(4, 3.37, 0.05, fill=LGT, sw=0, c=LGT)                    # strobe in the kick
@@ -196,13 +197,15 @@ def build():
     socket(7.6, 4.25, "L2")
     socket(3.0, 1.55, "L3")
     socket(0.4, 2.85, "S")
+    socket(2.25, 5.1, "S")     # bass pedalboard
+    socket(5.75, 5.1, "S")     # guitar pedalboard
     socket(7.45, 1.75, "S")
 
     # stage edge, audience, sides
     by = Y0 + H * S
     text(X0 + W * S / 2, by + 40, "AUDIENCE", size=17, weight=500, spacing=6, px=True)
-    text(X0, by + 26, "JARDIN · stage right", size=15, anchor="start", px=True)
-    text(X0 + W * S, by + 26, "COUR · stage left", size=15, anchor="end", px=True)
+    text(X0, by + 26, "STAGE RIGHT", size=15, anchor="start", px=True)
+    text(X0 + W * S, by + 26, "STAGE LEFT", size=15, anchor="end", px=True)
 
     # legend and title block
     ly = by + 96

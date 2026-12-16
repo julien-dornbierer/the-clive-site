@@ -53,8 +53,9 @@ TECH = {
             "3 prises 230 V pour la lumière sur des circuits séparés, et le son sur un circuit à part",
         ],
         "h_plan": "Plan de scène",
-        "plan_alt": "Plan de scène de The Clive, vue de dessus à l'échelle, scène type 8 × 6 m",
+        "plan_alt": "Plan de scène de The Clive, vue de dessus à l'échelle, dessiné sur 8 × 6 m",
         "plan_dl": "Plan de scène",
+        "plan_note": "Plan indicatif : on l'adapte à chaque scène.",
         "h_patch": "Patch",
         "patch_head": ("N°", "Source", "Micro ou sortie", "48 V", "Pied", "Fourni par"),
         "venue_word": "le lieu",
@@ -85,8 +86,9 @@ TECH = {
             "3 separate 230-V-Stromkreise fürs Licht, Ton auf einem eigenen Kreis",
         ],
         "h_plan": "Bühnenplan",
-        "plan_alt": "Bühnenplan von The Clive, Draufsicht massstabsgetreu, typische Bühne 8 × 6 m",
+        "plan_alt": "Bühnenplan von The Clive, Draufsicht massstabsgetreu, gezeichnet auf 8 × 6 m",
         "plan_dl": "Bühnenplan",
+        "plan_note": "Richtplan: Wir passen ihn jeder Bühne an.",
         "h_patch": "Patch",
         "patch_head": ("Nr.", "Quelle", "Mikro oder Ausgang", "48 V", "Stativ", "Von"),
         "venue_word": "Veranstalter",
@@ -117,8 +119,9 @@ TECH = {
             "3 separate 230 V circuits for lighting, sound on its own circuit",
         ],
         "h_plan": "Stage plan",
-        "plan_alt": "The Clive stage plan, top view to scale, typical 8 × 6 m stage",
+        "plan_alt": "The Clive stage plan, top view to scale, drawn on an 8 × 6 m stage",
         "plan_dl": "Stage plan",
+        "plan_note": "Indicative layout: we adapt it to each stage.",
         "h_patch": "Patch",
         "patch_head": ("#", "Source", "Mic or output", "48 V", "Stand", "From"),
         "venue_word": "venue",
@@ -148,6 +151,7 @@ def section(lang, media, facts, mail_link):
     o.append(f'    <h3 class="label sub">{t["h_plan"]}</h3>\n')
     o.append(f'    <figure class="plan"><a href="{media}TheClive_stage-plan-2027.png" target="_blank" rel="noopener">'
              f'<img src="{media}TheClive_stage-plan-2027.png" alt="{t["plan_alt"]}" width="1840" height="2074" loading="lazy"></a></figure>\n')
+    o.append(f'    <p class="needs">{t["plan_note"]}</p>\n')
     o.append(f'    <ul class="dl caps">\n      <li><a href="{media}TheClive_stage-plan-2027.pdf" download>{t["plan_dl"]}</a> '
              f'<span class="when"><a href="{media}TheClive_stage-plan-2027.pdf" download>PDF</a> · '
              f'<a href="{media}TheClive_stage-plan-2027.png" download>PNG</a></span></li>\n    </ul>\n')
