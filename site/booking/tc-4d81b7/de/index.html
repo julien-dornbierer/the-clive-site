@@ -43,6 +43,16 @@ ul.dl li .when{color:var(--muted)}
 .sub{margin:var(--s5) 0 0}
 .facts+.actions,.prose+.actions{margin-top:var(--s4)}
 .keyfacts{margin-top:var(--s5)}
+h3.sub{margin:var(--s5) 0 var(--s3)}
+.needs{margin:0;padding-left:1.1em;font-size:15px;line-height:24px}
+.needs li{margin:0 0 var(--s1)}
+.plan{margin:0}
+.plan img{display:block;width:100%;height:auto}
+.patch-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.patch{width:100%;border-collapse:collapse;font-size:14px;line-height:20px;min-width:560px}
+.patch th{text-align:left;font-weight:500;color:var(--muted);font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:var(--s2) var(--s2) var(--s2) 0;border-bottom:1px solid var(--line)}
+.patch td{padding:var(--s2) var(--s2) var(--s2) 0;border-bottom:1px solid var(--line);vertical-align:top}
+.patch td:first-child,.patch td:nth-child(4){color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
 .cover{margin:var(--s4) 0 0}
 .cover img{display:block;width:100%;height:auto}
 .cover figcaption{margin-top:var(--s2)}
@@ -144,12 +154,66 @@ ul.dl li .when{color:var(--muted)}
   <section aria-labelledby="h-live">
     <h2 class="label" id="h-live">Live</h2>
     <dl class="facts">
-      <dt>Die Band bringt mit</dt><dd>Backline, In-Ear-Monitoring (IEM-Rack und Splitter), DIs, 16-Kanal-Multicore zum FOH</dd>
-      <dt>Light Show</dt><dd>Eigene Light Show, Song für Song programmiert: Moving-Head-Bars, Strobes, Washes, Spiegel, Nebelmaschine, Backdrop wenn es eine Aufhängung gibt. Sie passt sich der Bühne an und wirkt nach Einbruch der Dunkelheit am besten.</dd>
+      <dt>Light Show</dt><dd>Eigene Light Show, Song für Song programmiert und synchron zur Musik. Sie passt sich der Bühne an und wirkt nach Einbruch der Dunkelheit am besten.</dd>
       <dt>Slot</dt><dd>Am liebsten abends, wegen der Light Show, aber keine Bedingung</dd>
-      <dt>Vor Ort benötigt</dt><dd>PA, Phantomspeisung, Frontlicht, 230-V-Anschlüsse</dd>
-      <dt>Technical Rider</dt><dd>Technical Rider und Stageplot auf Anfrage an booking@zwickyrecords.com</dd>
     </dl>
+  </section>
+
+  <section aria-labelledby="h-tech">
+    <h2 class="label" id="h-tech">Technik</h2>
+    <div class="prose"><p>Arbeitsversion 2027, wird vor der Tour in der Residenz bestätigt. Das komplette Rider (DMX-Patch, Licht-Ablauf für die Hausregie) schicken wir auf Anfrage.</p></div>
+    <dl class="facts">
+      <dt>Team</dt><dd>4 Musiker und ein Tontechniker</dd>
+      <dt>Ton</dt><dd>In-Ear mit X32-Rack und Splitter der Band: keine Wedges, kein Monitorpult. 20 Kanäle zum FOH, Phantomspeisung vom FOH. Bass, Gitarre und Samples kommen per XLR, ohne DI.</dd>
+      <dt>Backline</dt><dd>Komplett von der Band mitgebracht</dd>
+      <dt>Licht</dt><dd>Eigenes Licht der Band, komplett am Boden, nichts im Rigg: 2 Bars mit je 6 Moving Heads, 2 bewegliche Strobe-Washes, Uplights auf den Backdrop, seitliche Washes, motorisierter Spiegel, Strobe in der Bassdrum. 1 DMX-Universum, automatisch vom Computer der Band gesteuert, synchron zur Musik. Frontlicht und Saal bleiben bei der Hausregie, mit unserem Licht-Ablauf.</dd>
+      <dt>Nebel</dt><dd>Hazer, kein dicker Nebel. Bitte vorher Bescheid geben, falls Rauchmelder deaktiviert werden müssen; die Show läuft auch ohne.</dd>
+      <dt>Aufbau</dt><dd>Ausladen 20 Min., Backline und Licht 45 Min., Licht einrichten 15 Min., Soundcheck 60 Min., Absprache mit der Lichtregie 15 Min. Rund 220 kg Licht in Flightcases: ebenerdiger Zugang erwünscht.</dd>
+    </dl>
+    <h3 class="label sub">Vom Veranstalter</h3>
+    <ul class="needs">
+      <li>PA und FOH-Pult (20 Kanäle, Phantomspeisung)</li>
+      <li>Stagebox höchstens 3 m vom In-Ear-Rack (hinten, Bühne links) und eine Talkback-Leitung vom FOH zum Rack</li>
+      <li>Mikrofone und Stative laut Patch: 5 grosse Galgenstative, 4 bis 5 kleine, 1 bis 2 Klemmen</li>
+      <li>Weisses, dimmbares Frontlicht in 4 Zonen: Gesang, Bass, Gitarre, Schlagzeug</li>
+      <li>Drum-Riser 3 × 2 m, Höhe 40 cm, schwarz abgehängt</li>
+      <li>Ein Aufhängepunkt auf etwa 4 m hinter dem Schlagzeug für den Backdrop 6 × 4 m (ohne Aufhängung spielt die Band ohne Backdrop)</li>
+      <li>3 separate 230-V-Stromkreise fürs Licht, Ton auf einem eigenen Kreis</li>
+    </ul>
+    <h3 class="label sub">Bühnenplan</h3>
+    <figure class="plan"><a href="../media/TheClive_stage-plan-2027.png" target="_blank" rel="noopener"><img src="../media/TheClive_stage-plan-2027.png" alt="Bühnenplan von The Clive, Draufsicht massstabsgetreu, typische Bühne 8 × 6 m" width="1800" height="1895" loading="lazy"></a></figure>
+    <ul class="dl caps">
+      <li><a href="../media/TheClive_stage-plan-2027.pdf" download>Bühnenplan</a> <span class="when"><a href="../media/TheClive_stage-plan-2027.pdf" download>PDF</a> · <a href="../media/TheClive_stage-plan-2027.png" download>PNG</a></span></li>
+    </ul>
+    <h3 class="label sub">Patch</h3>
+    <div class="patch-wrap"><table class="patch">
+      <thead><tr><th>Nr.</th><th>Quelle</th><th>Mikro oder Ausgang</th><th>48 V</th><th>Stativ</th><th>Von</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Kick in</td><td>Beta 91</td><td></td><td>keiner (in der Bassdrum)</td><td>Veranstalter</td></tr>
+        <tr><td>2</td><td>Kick out</td><td>D6 / Beta 52</td><td></td><td>kleines Galgenstativ</td><td>Veranstalter</td></tr>
+        <tr><td>3</td><td>Snare oben</td><td>SM57</td><td></td><td>kleines Galgenstativ oder Klemme</td><td>Veranstalter</td></tr>
+        <tr><td>4</td><td>Snare unten</td><td>Beta 57</td><td></td><td>Klemme</td><td>Veranstalter</td></tr>
+        <tr><td>5</td><td>Hi-Hat</td><td>Kondensator</td><td>✓</td><td>kleines Galgenstativ</td><td>Veranstalter</td></tr>
+        <tr><td>6</td><td>Tom 1</td><td>e604</td><td></td><td>keiner (Klemme)</td><td>Veranstalter</td></tr>
+        <tr><td>7</td><td>Tom 2</td><td>e604</td><td></td><td>keiner (Klemme)</td><td>Veranstalter</td></tr>
+        <tr><td>8</td><td>Floor Tom</td><td>e604</td><td></td><td>keiner (Klemme)</td><td>Veranstalter</td></tr>
+        <tr><td>9</td><td>OH links</td><td>Kondensator</td><td>✓</td><td>grosses Galgenstativ</td><td>Veranstalter</td></tr>
+        <tr><td>10</td><td>OH rechts</td><td>Kondensator</td><td>✓</td><td>grosses Galgenstativ</td><td>Veranstalter</td></tr>
+        <tr><td>11</td><td>Bass clean</td><td>Darkglass Anagram, XLR-Out</td><td></td><td>keiner</td><td>Band</td></tr>
+        <tr><td>12</td><td>Bass dirty</td><td>Darkglass Anagram, XLR-Out</td><td></td><td>keiner</td><td>Band</td></tr>
+        <tr><td>13</td><td>Bass, Orange-Amp</td><td>M88</td><td></td><td>kleines Galgenstativ</td><td>Veranstalter</td></tr>
+        <tr><td>14</td><td>Gitarre</td><td>Quad Cortex, XLR-Out</td><td></td><td>keiner</td><td>Band</td></tr>
+        <tr><td>15</td><td>Gitarre, Orange-Amp</td><td>SM57</td><td></td><td>kleines Galgenstativ</td><td>Veranstalter</td></tr>
+        <tr><td>16</td><td>Samples L</td><td>X32-Rack der Band, XLR</td><td></td><td>keiner</td><td>Band</td></tr>
+        <tr><td>17</td><td>Samples R</td><td>X32-Rack der Band, XLR</td><td></td><td>keiner</td><td>Band</td></tr>
+        <tr><td>18</td><td>Gesang Bass</td><td>SM58</td><td></td><td>grosses Galgenstativ</td><td>Veranstalter</td></tr>
+        <tr><td>19</td><td>Lead-Gesang</td><td>SM58</td><td></td><td>grosses Galgenstativ</td><td>Veranstalter</td></tr>
+        <tr><td>20</td><td>Gesang Gitarre</td><td>SM58</td><td></td><td>grosses Galgenstativ</td><td>Veranstalter</td></tr>
+        <tr><td>TB</td><td>Talkback</td><td>Leitung vom FOH zum In-Ear-Rack</td><td></td><td></td><td>Veranstalter</td></tr>
+      </tbody>
+    </table></div>
+    <p class="caption muted">Vier Schlagzeugkanäle gehen direkt in eure Stagebox; die übrigen 16 laufen über unseren Splitter und kommen über unser 16-Kanal-XLR-Multicore (3 m).</p>
+    <p class="caption muted">Komplettes Tech-Rider und Licht-Ablauf auf Anfrage an <a href="mailto:booking@zwickyrecords.com">booking@zwickyrecords.com</a>.</p>
   </section>
 
   <section aria-labelledby="h-refs">

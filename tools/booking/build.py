@@ -2,6 +2,7 @@
 # Usage (from the repo root): python tools/booking/build.py
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
+from tech import section as tech_section
 from content import (LANGS, SLUG, Z19_VIDEO, A02_VIDEO, A10_VIDEO, TRACKS, SPOTIFY,
                      INSTAGRAM, YOUTUBE, MAIL, MEDIA, PRESS_PHOTOS, BIOS, LINEUP)
 
@@ -54,6 +55,16 @@ ul.dl li .when{{color:var(--muted)}}
 .sub{{margin:var(--s5) 0 0}}
 .facts+.actions,.prose+.actions{{margin-top:var(--s4)}}
 .keyfacts{{margin-top:var(--s5)}}
+h3.sub{{margin:var(--s5) 0 var(--s3)}}
+.needs{{margin:0;padding-left:1.1em;font-size:15px;line-height:24px}}
+.needs li{{margin:0 0 var(--s1)}}
+.plan{{margin:0}}
+.plan img{{display:block;width:100%;height:auto}}
+.patch-wrap{{overflow-x:auto;-webkit-overflow-scrolling:touch}}
+.patch{{width:100%;border-collapse:collapse;font-size:14px;line-height:20px;min-width:560px}}
+.patch th{{text-align:left;font-weight:500;color:var(--muted);font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:var(--s2) var(--s2) var(--s2) 0;border-bottom:1px solid var(--line)}}
+.patch td{{padding:var(--s2) var(--s2) var(--s2) 0;border-bottom:1px solid var(--line);vertical-align:top}}
+.patch td:first-child,.patch td:nth-child(4){{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}}
 .cover{{margin:var(--s4) 0 0}}
 .cover img{{display:block;width:100%;height:auto}}
 .cover figcaption{{margin-top:var(--s2)}}
@@ -164,6 +175,7 @@ def page(code):
     o.append(f'  <section aria-labelledby="h-live">\n    <h2 class="label" id="h-live">{c["h_live"]}</h2>\n')
     o.append(facts(c["live"]))
     o.append('  </section>\n\n')
+    o.append(tech_section(code, MEDIA, facts, f'<a href="mailto:{MAIL}">{MAIL}</a>'))
 
     o.append(f'  <section aria-labelledby="h-refs">\n    <h2 class="label" id="h-refs">{c["h_refs"]}</h2>\n')
     o.append(f'    <div class="prose"><p>{c["refs_intro"]}</p></div>\n')

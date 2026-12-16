@@ -1,0 +1,165 @@
+"""Technical section of the booking page (FR / DE / EN).
+
+Source: "THE CLIVE - FICHE TECHNIQUE SON & LUMIÈRE 2027 (v1)" (Google Doc, 27.11.2026).
+Public repo: no private phone numbers or names of technicians here.
+"""
+
+MAIL = "booking@zwickyrecords.com"
+
+# (n, source, mic/output, 48V, stand, provided by venue?) ; source and stand in FR / DE / EN
+PATCH = [
+    (1, ("Kick in", "Kick in", "Kick in"), "Beta 91", False, ("aucun (dans la grosse caisse)", "keiner (in der Bassdrum)", "none (inside the kick)"), True),
+    (2, ("Kick out", "Kick out", "Kick out"), "D6 / Beta 52", False, ("petit pied perche", "kleines Galgenstativ", "short boom"), True),
+    (3, ("Caisse claire dessus", "Snare oben", "Snare top"), "SM57", False, ("petit pied perche ou pince", "kleines Galgenstativ oder Klemme", "short boom or clamp"), True),
+    (4, ("Caisse claire dessous", "Snare unten", "Snare bottom"), "Beta 57", False, ("pince", "Klemme", "clamp"), True),
+    (5, ("Charleston", "Hi-Hat", "Hi-hat"), ("statique", "Kondensator", "condenser"), True, ("petit pied perche", "kleines Galgenstativ", "short boom"), True),
+    (6, ("Tom 1", "Tom 1", "Tom 1"), "e604", False, ("aucun (pince intégrée)", "keiner (Klemme)", "none (clip)"), True),
+    (7, ("Tom 2", "Tom 2", "Tom 2"), "e604", False, ("aucun (pince intégrée)", "keiner (Klemme)", "none (clip)"), True),
+    (8, ("Tom basse", "Floor Tom", "Floor tom"), "e604", False, ("aucun (pince intégrée)", "keiner (Klemme)", "none (clip)"), True),
+    (9, ("OH jardin", "OH links", "OH stage right"), ("statique", "Kondensator", "condenser"), True, ("grand pied perche", "grosses Galgenstativ", "tall boom"), True),
+    (10, ("OH cour", "OH rechts", "OH stage left"), ("statique", "Kondensator", "condenser"), True, ("grand pied perche", "grosses Galgenstativ", "tall boom"), True),
+    (11, ("Basse clean", "Bass clean", "Bass clean"), ("Darkglass Anagram, sortie XLR", "Darkglass Anagram, XLR-Out", "Darkglass Anagram, XLR out"), False, ("aucun", "keiner", "none"), False),
+    (12, ("Basse dirty", "Bass dirty", "Bass dirty"), ("Darkglass Anagram, sortie XLR", "Darkglass Anagram, XLR-Out", "Darkglass Anagram, XLR out"), False, ("aucun", "keiner", "none"), False),
+    (13, ("Basse, ampli Orange", "Bass, Orange-Amp", "Bass, Orange amp"), "M88", False, ("petit pied perche", "kleines Galgenstativ", "short boom"), True),
+    (14, ("Guitare", "Gitarre", "Guitar"), ("Quad Cortex, sortie XLR", "Quad Cortex, XLR-Out", "Quad Cortex, XLR out"), False, ("aucun", "keiner", "none"), False),
+    (15, ("Guitare, ampli Orange", "Gitarre, Orange-Amp", "Guitar, Orange amp"), "SM57", False, ("petit pied perche", "kleines Galgenstativ", "short boom"), True),
+    (16, ("Samples L", "Samples L", "Samples L"), ("rack X32 du groupe, XLR", "X32-Rack der Band, XLR", "band's X32 rack, XLR"), False, ("aucun", "keiner", "none"), False),
+    (17, ("Samples R", "Samples R", "Samples R"), ("rack X32 du groupe, XLR", "X32-Rack der Band, XLR", "band's X32 rack, XLR"), False, ("aucun", "keiner", "none"), False),
+    (18, ("Chant basse", "Gesang Bass", "Vocals, bass"), "SM58", False, ("grand pied perche", "grosses Galgenstativ", "tall boom"), True),
+    (19, ("Chant lead", "Lead-Gesang", "Lead vocals"), "SM58", False, ("grand pied perche", "grosses Galgenstativ", "tall boom"), True),
+    (20, ("Chant guitare", "Gesang Gitarre", "Vocals, guitar"), "SM58", False, ("grand pied perche", "grosses Galgenstativ", "tall boom"), True),
+]
+
+TECH = {
+    "fr": {
+        "h_tech": "Technique",
+        "intro": "Version de travail 2027, à valider en résidence avant la tournée. La fiche complète (patch DMX, feuille de route lumière pour la régie) est envoyée sur demande.",
+        "facts": [
+            ("Équipe", "4 musiciens et un technicien son"),
+            ("Son", "In-ear avec le rack X32 et le split du groupe : aucun retour wedge, aucune console retours. 20 lignes à la face, 48 V depuis la face. Basse, guitare et samples sortent en XLR, sans DI."),
+            ("Backline", "Entièrement amené par le groupe"),
+            ("Lumière", "Kit du groupe entièrement au sol, rien au grill : 2 barres de 6 lyres, 2 strobes-washes motorisés, uplights sur la toile, washes latéraux, miroir motorisé, strobe dans la grosse caisse. 1 univers DMX, piloté automatiquement par l'ordinateur du groupe, calé sur la musique. La régie du lieu garde la face et la salle, avec notre feuille de route."),
+            ("Brouillard", "Machine à brouillard (hazer), pas de fumée épaisse. Merci de nous dire avant la date si les détecteurs doivent être neutralisés ; le show tourne aussi sans."),
+            ("Installation", "Déchargement 20 min, backline et lumière 45 min, réglage lumière 15 min, balances 60 min, calage avec la régie lumière 15 min. Environ 220 kg de lumière en flight cases : accès de plain-pied souhaité."),
+        ],
+        "h_venue": "À fournir par le lieu",
+        "venue": [
+            "Façade et console (20 entrées, 48 V)",
+            "Boîte de scène à moins de 3 m du rack in-ear (fond de scène, côté cour) et une ligne talkback de la régie vers le rack",
+            "Micros et pieds selon le patch : 5 grands pieds perche, 4 à 5 petits, 1 à 2 pinces",
+            "Face blanche réglable en 4 zones : chant, basse, guitare, batterie",
+            "Praticable batterie 3 × 2 m, hauteur 40 cm, jupé noir",
+            "Un point d'accroche à environ 4 m derrière la batterie pour la toile 6 × 4 m (sans accroche, le groupe joue sans toile)",
+            "3 prises 230 V pour la lumière sur des circuits séparés, et le son sur un circuit à part",
+        ],
+        "h_plan": "Plan de scène",
+        "plan_alt": "Plan de scène de The Clive, vue de dessus à l'échelle, scène type 8 × 6 m",
+        "plan_dl": "Plan de scène",
+        "h_patch": "Patch",
+        "patch_head": ("N°", "Source", "Micro ou sortie", "48 V", "Pied", "Fourni par"),
+        "venue_word": "le lieu",
+        "band_word": "le groupe",
+        "talkback": ("Talkback", "ligne de la régie vers le rack in-ear"),
+        "patch_note": "Quatre lignes de batterie vont en direct sur votre boîte de scène ; les 16 autres passent par notre split et arrivent par notre multipaire 16 XLR de 3 m.",
+        "more": "Fiche technique complète et feuille de route lumière sur demande à ",
+    },
+    "de": {
+        "h_tech": "Technik",
+        "intro": "Arbeitsversion 2027, wird vor der Tour in der Residenz bestätigt. Das komplette Rider (DMX-Patch, Licht-Ablauf für die Hausregie) schicken wir auf Anfrage.",
+        "facts": [
+            ("Team", "4 Musiker und ein Tontechniker"),
+            ("Ton", "In-Ear mit X32-Rack und Splitter der Band: keine Wedges, kein Monitorpult. 20 Kanäle zum FOH, Phantomspeisung vom FOH. Bass, Gitarre und Samples kommen per XLR, ohne DI."),
+            ("Backline", "Komplett von der Band mitgebracht"),
+            ("Licht", "Eigenes Licht der Band, komplett am Boden, nichts im Rigg: 2 Bars mit je 6 Moving Heads, 2 bewegliche Strobe-Washes, Uplights auf den Backdrop, seitliche Washes, motorisierter Spiegel, Strobe in der Bassdrum. 1 DMX-Universum, automatisch vom Computer der Band gesteuert, synchron zur Musik. Frontlicht und Saal bleiben bei der Hausregie, mit unserem Licht-Ablauf."),
+            ("Nebel", "Hazer, kein dicker Nebel. Bitte vorher Bescheid geben, falls Rauchmelder deaktiviert werden müssen; die Show läuft auch ohne."),
+            ("Aufbau", "Ausladen 20 Min., Backline und Licht 45 Min., Licht einrichten 15 Min., Soundcheck 60 Min., Absprache mit der Lichtregie 15 Min. Rund 220 kg Licht in Flightcases: ebenerdiger Zugang erwünscht."),
+        ],
+        "h_venue": "Vom Veranstalter",
+        "venue": [
+            "PA und FOH-Pult (20 Kanäle, Phantomspeisung)",
+            "Stagebox höchstens 3 m vom In-Ear-Rack (hinten, Bühne links) und eine Talkback-Leitung vom FOH zum Rack",
+            "Mikrofone und Stative laut Patch: 5 grosse Galgenstative, 4 bis 5 kleine, 1 bis 2 Klemmen",
+            "Weisses, dimmbares Frontlicht in 4 Zonen: Gesang, Bass, Gitarre, Schlagzeug",
+            "Drum-Riser 3 × 2 m, Höhe 40 cm, schwarz abgehängt",
+            "Ein Aufhängepunkt auf etwa 4 m hinter dem Schlagzeug für den Backdrop 6 × 4 m (ohne Aufhängung spielt die Band ohne Backdrop)",
+            "3 separate 230-V-Stromkreise fürs Licht, Ton auf einem eigenen Kreis",
+        ],
+        "h_plan": "Bühnenplan",
+        "plan_alt": "Bühnenplan von The Clive, Draufsicht massstabsgetreu, typische Bühne 8 × 6 m",
+        "plan_dl": "Bühnenplan",
+        "h_patch": "Patch",
+        "patch_head": ("Nr.", "Quelle", "Mikro oder Ausgang", "48 V", "Stativ", "Von"),
+        "venue_word": "Veranstalter",
+        "band_word": "Band",
+        "talkback": ("Talkback", "Leitung vom FOH zum In-Ear-Rack"),
+        "patch_note": "Vier Schlagzeugkanäle gehen direkt in eure Stagebox; die übrigen 16 laufen über unseren Splitter und kommen über unser 16-Kanal-XLR-Multicore (3 m).",
+        "more": "Komplettes Tech-Rider und Licht-Ablauf auf Anfrage an ",
+    },
+    "en": {
+        "h_tech": "Technical",
+        "intro": "Working version for 2027, to be confirmed in a residency before the tour. The full rider (DMX patch, lighting run sheet for the house LD) is sent on request.",
+        "facts": [
+            ("Crew", "4 musicians and a sound engineer"),
+            ("Sound", "In-ears with the band's own X32 rack and split: no wedges, no monitor desk. 20 inputs to FOH, phantom power from FOH. Bass, guitar and samples come out on XLR, no DIs."),
+            ("Backline", "All brought by the band"),
+            ("Lighting", "The band's own rig, all on the floor, nothing on the grid: 2 bars of 6 moving heads, 2 moving strobe-washes, uplights on the backdrop, side washes, a moving mirror, a strobe inside the kick. 1 DMX universe, run automatically by the band's computer in sync with the music. Front light and house lights stay with the venue's LD, following our run sheet."),
+            ("Haze", "Hazer, no thick smoke. Please tell us beforehand if detectors need to be isolated; the show also runs without it."),
+            ("Setup", "Load-in 20 min, backline and lighting 45 min, light focus 15 min, soundcheck 60 min, briefing with the venue LD 15 min. About 220 kg of lighting in flight cases: step-free access appreciated."),
+        ],
+        "h_venue": "Provided by the venue",
+        "venue": [
+            "PA and FOH desk (20 inputs, phantom power)",
+            "Stage box within 3 m of the IEM rack (upstage, stage left) and a talkback line from FOH to the rack",
+            "Mics and stands as per the patch: 5 tall booms, 4 to 5 short booms, 1 to 2 clamps",
+            "Dimmable white front light in 4 zones: vocals, bass, guitar, drums",
+            "Drum riser 3 × 2 m, 40 cm high, black skirt",
+            "A hanging point at about 4 m behind the drums for the 6 × 4 m backdrop (without one, the band plays without it)",
+            "3 separate 230 V circuits for lighting, sound on its own circuit",
+        ],
+        "h_plan": "Stage plan",
+        "plan_alt": "The Clive stage plan, top view to scale, typical 8 × 6 m stage",
+        "plan_dl": "Stage plan",
+        "h_patch": "Patch",
+        "patch_head": ("#", "Source", "Mic or output", "48 V", "Stand", "From"),
+        "venue_word": "venue",
+        "band_word": "band",
+        "talkback": ("Talkback", "line from FOH to the IEM rack"),
+        "patch_note": "Four drum lines go straight to your stage box; the other 16 run through our split and arrive on our 16-channel XLR multicore (3 m).",
+        "more": "Full tech rider and lighting run sheet on request at ",
+    },
+}
+
+IDX = {"fr": 0, "de": 1, "en": 2}
+
+
+def cell(v, i):
+    return v[i] if isinstance(v, tuple) else v
+
+
+def section(lang, media, facts, mail_link):
+    t = TECH[lang]
+    i = IDX[lang]
+    o = [f'  <section aria-labelledby="h-tech">\n    <h2 class="label" id="h-tech">{t["h_tech"]}</h2>\n']
+    o.append(f'    <div class="prose"><p>{t["intro"]}</p></div>\n')
+    o.append(facts(t["facts"]))
+    o.append(f'    <h3 class="label sub">{t["h_venue"]}</h3>\n    <ul class="needs">\n')
+    o += [f'      <li>{v}</li>\n' for v in t["venue"]]
+    o.append('    </ul>\n')
+    o.append(f'    <h3 class="label sub">{t["h_plan"]}</h3>\n')
+    o.append(f'    <figure class="plan"><a href="{media}TheClive_stage-plan-2027.png" target="_blank" rel="noopener">'
+             f'<img src="{media}TheClive_stage-plan-2027.png" alt="{t["plan_alt"]}" width="1800" height="1895" loading="lazy"></a></figure>\n')
+    o.append(f'    <ul class="dl caps">\n      <li><a href="{media}TheClive_stage-plan-2027.pdf" download>{t["plan_dl"]}</a> '
+             f'<span class="when"><a href="{media}TheClive_stage-plan-2027.pdf" download>PDF</a> · '
+             f'<a href="{media}TheClive_stage-plan-2027.png" download>PNG</a></span></li>\n    </ul>\n')
+    o.append(f'    <h3 class="label sub">{t["h_patch"]}</h3>\n    <div class="patch-wrap"><table class="patch">\n      <thead><tr>')
+    o += [f'<th>{h}</th>' for h in t["patch_head"]]
+    o.append('</tr></thead>\n      <tbody>\n')
+    for n, src, mic, p48, stand, venue in PATCH:
+        o.append(f'        <tr><td>{n}</td><td>{src[i]}</td><td>{cell(mic, i)}</td><td>{"✓" if p48 else ""}</td>'
+                 f'<td>{stand[i]}</td><td>{t["venue_word"] if venue else t["band_word"]}</td></tr>\n')
+    tb = t["talkback"]
+    o.append(f'        <tr><td>TB</td><td>{tb[0]}</td><td>{tb[1]}</td><td></td><td></td><td>{t["venue_word"]}</td></tr>\n')
+    o.append('      </tbody>\n    </table></div>\n')
+    o.append(f'    <p class="caption muted">{t["patch_note"]}</p>\n')
+    o.append(f'    <p class="caption muted">{t["more"]}{mail_link}.</p>\n  </section>\n\n')
+    return "".join(o)

@@ -43,6 +43,16 @@ ul.dl li .when{color:var(--muted)}
 .sub{margin:var(--s5) 0 0}
 .facts+.actions,.prose+.actions{margin-top:var(--s4)}
 .keyfacts{margin-top:var(--s5)}
+h3.sub{margin:var(--s5) 0 var(--s3)}
+.needs{margin:0;padding-left:1.1em;font-size:15px;line-height:24px}
+.needs li{margin:0 0 var(--s1)}
+.plan{margin:0}
+.plan img{display:block;width:100%;height:auto}
+.patch-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.patch{width:100%;border-collapse:collapse;font-size:14px;line-height:20px;min-width:560px}
+.patch th{text-align:left;font-weight:500;color:var(--muted);font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:var(--s2) var(--s2) var(--s2) 0;border-bottom:1px solid var(--line)}
+.patch td{padding:var(--s2) var(--s2) var(--s2) 0;border-bottom:1px solid var(--line);vertical-align:top}
+.patch td:first-child,.patch td:nth-child(4){color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
 .cover{margin:var(--s4) 0 0}
 .cover img{display:block;width:100%;height:auto}
 .cover figcaption{margin-top:var(--s2)}
@@ -144,12 +154,66 @@ ul.dl li .when{color:var(--muted)}
   <section aria-labelledby="h-live">
     <h2 class="label" id="h-live">Live</h2>
     <dl class="facts">
-      <dt>Ce que le groupe amène</dt><dd>Backline, retours in-ear (rack IEM et splitter), DI, multipaire 16 voies vers la régie</dd>
-      <dt>Light show</dt><dd>Light show propre au groupe, programmé morceau par morceau : barres à têtes mobiles, strobes, washes, miroir, machine à brouillard, toile de fond s'il y a de quoi l'accrocher. Il s'adapte à la scène et rend encore mieux à la nuit tombée.</dd>
+      <dt>Light show</dt><dd>Light show propre au groupe, programmé morceau par morceau et calé sur la musique. Il s'adapte à la scène et rend encore mieux à la nuit tombée.</dd>
       <dt>Créneau</dt><dd>Le soir de préférence, pour le light show, mais ce n'est pas une condition</dd>
-      <dt>Ce qu'il faut sur place</dt><dd>Façade, alimentation fantôme, éclairage de face, prises 230 V</dd>
-      <dt>Fiche technique</dt><dd>Fiche technique et plan de scène sur demande à booking@zwickyrecords.com</dd>
     </dl>
+  </section>
+
+  <section aria-labelledby="h-tech">
+    <h2 class="label" id="h-tech">Technique</h2>
+    <div class="prose"><p>Version de travail 2027, à valider en résidence avant la tournée. La fiche complète (patch DMX, feuille de route lumière pour la régie) est envoyée sur demande.</p></div>
+    <dl class="facts">
+      <dt>Équipe</dt><dd>4 musiciens et un technicien son</dd>
+      <dt>Son</dt><dd>In-ear avec le rack X32 et le split du groupe : aucun retour wedge, aucune console retours. 20 lignes à la face, 48 V depuis la face. Basse, guitare et samples sortent en XLR, sans DI.</dd>
+      <dt>Backline</dt><dd>Entièrement amené par le groupe</dd>
+      <dt>Lumière</dt><dd>Kit du groupe entièrement au sol, rien au grill : 2 barres de 6 lyres, 2 strobes-washes motorisés, uplights sur la toile, washes latéraux, miroir motorisé, strobe dans la grosse caisse. 1 univers DMX, piloté automatiquement par l'ordinateur du groupe, calé sur la musique. La régie du lieu garde la face et la salle, avec notre feuille de route.</dd>
+      <dt>Brouillard</dt><dd>Machine à brouillard (hazer), pas de fumée épaisse. Merci de nous dire avant la date si les détecteurs doivent être neutralisés ; le show tourne aussi sans.</dd>
+      <dt>Installation</dt><dd>Déchargement 20 min, backline et lumière 45 min, réglage lumière 15 min, balances 60 min, calage avec la régie lumière 15 min. Environ 220 kg de lumière en flight cases : accès de plain-pied souhaité.</dd>
+    </dl>
+    <h3 class="label sub">À fournir par le lieu</h3>
+    <ul class="needs">
+      <li>Façade et console (20 entrées, 48 V)</li>
+      <li>Boîte de scène à moins de 3 m du rack in-ear (fond de scène, côté cour) et une ligne talkback de la régie vers le rack</li>
+      <li>Micros et pieds selon le patch : 5 grands pieds perche, 4 à 5 petits, 1 à 2 pinces</li>
+      <li>Face blanche réglable en 4 zones : chant, basse, guitare, batterie</li>
+      <li>Praticable batterie 3 × 2 m, hauteur 40 cm, jupé noir</li>
+      <li>Un point d'accroche à environ 4 m derrière la batterie pour la toile 6 × 4 m (sans accroche, le groupe joue sans toile)</li>
+      <li>3 prises 230 V pour la lumière sur des circuits séparés, et le son sur un circuit à part</li>
+    </ul>
+    <h3 class="label sub">Plan de scène</h3>
+    <figure class="plan"><a href="../media/TheClive_stage-plan-2027.png" target="_blank" rel="noopener"><img src="../media/TheClive_stage-plan-2027.png" alt="Plan de scène de The Clive, vue de dessus à l'échelle, scène type 8 × 6 m" width="1800" height="1895" loading="lazy"></a></figure>
+    <ul class="dl caps">
+      <li><a href="../media/TheClive_stage-plan-2027.pdf" download>Plan de scène</a> <span class="when"><a href="../media/TheClive_stage-plan-2027.pdf" download>PDF</a> · <a href="../media/TheClive_stage-plan-2027.png" download>PNG</a></span></li>
+    </ul>
+    <h3 class="label sub">Patch</h3>
+    <div class="patch-wrap"><table class="patch">
+      <thead><tr><th>N°</th><th>Source</th><th>Micro ou sortie</th><th>48 V</th><th>Pied</th><th>Fourni par</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Kick in</td><td>Beta 91</td><td></td><td>aucun (dans la grosse caisse)</td><td>le lieu</td></tr>
+        <tr><td>2</td><td>Kick out</td><td>D6 / Beta 52</td><td></td><td>petit pied perche</td><td>le lieu</td></tr>
+        <tr><td>3</td><td>Caisse claire dessus</td><td>SM57</td><td></td><td>petit pied perche ou pince</td><td>le lieu</td></tr>
+        <tr><td>4</td><td>Caisse claire dessous</td><td>Beta 57</td><td></td><td>pince</td><td>le lieu</td></tr>
+        <tr><td>5</td><td>Charleston</td><td>statique</td><td>✓</td><td>petit pied perche</td><td>le lieu</td></tr>
+        <tr><td>6</td><td>Tom 1</td><td>e604</td><td></td><td>aucun (pince intégrée)</td><td>le lieu</td></tr>
+        <tr><td>7</td><td>Tom 2</td><td>e604</td><td></td><td>aucun (pince intégrée)</td><td>le lieu</td></tr>
+        <tr><td>8</td><td>Tom basse</td><td>e604</td><td></td><td>aucun (pince intégrée)</td><td>le lieu</td></tr>
+        <tr><td>9</td><td>OH jardin</td><td>statique</td><td>✓</td><td>grand pied perche</td><td>le lieu</td></tr>
+        <tr><td>10</td><td>OH cour</td><td>statique</td><td>✓</td><td>grand pied perche</td><td>le lieu</td></tr>
+        <tr><td>11</td><td>Basse clean</td><td>Darkglass Anagram, sortie XLR</td><td></td><td>aucun</td><td>le groupe</td></tr>
+        <tr><td>12</td><td>Basse dirty</td><td>Darkglass Anagram, sortie XLR</td><td></td><td>aucun</td><td>le groupe</td></tr>
+        <tr><td>13</td><td>Basse, ampli Orange</td><td>M88</td><td></td><td>petit pied perche</td><td>le lieu</td></tr>
+        <tr><td>14</td><td>Guitare</td><td>Quad Cortex, sortie XLR</td><td></td><td>aucun</td><td>le groupe</td></tr>
+        <tr><td>15</td><td>Guitare, ampli Orange</td><td>SM57</td><td></td><td>petit pied perche</td><td>le lieu</td></tr>
+        <tr><td>16</td><td>Samples L</td><td>rack X32 du groupe, XLR</td><td></td><td>aucun</td><td>le groupe</td></tr>
+        <tr><td>17</td><td>Samples R</td><td>rack X32 du groupe, XLR</td><td></td><td>aucun</td><td>le groupe</td></tr>
+        <tr><td>18</td><td>Chant basse</td><td>SM58</td><td></td><td>grand pied perche</td><td>le lieu</td></tr>
+        <tr><td>19</td><td>Chant lead</td><td>SM58</td><td></td><td>grand pied perche</td><td>le lieu</td></tr>
+        <tr><td>20</td><td>Chant guitare</td><td>SM58</td><td></td><td>grand pied perche</td><td>le lieu</td></tr>
+        <tr><td>TB</td><td>Talkback</td><td>ligne de la régie vers le rack in-ear</td><td></td><td></td><td>le lieu</td></tr>
+      </tbody>
+    </table></div>
+    <p class="caption muted">Quatre lignes de batterie vont en direct sur votre boîte de scène ; les 16 autres passent par notre split et arrivent par notre multipaire 16 XLR de 3 m.</p>
+    <p class="caption muted">Fiche technique complète et feuille de route lumière sur demande à <a href="mailto:booking@zwickyrecords.com">booking@zwickyrecords.com</a>.</p>
   </section>
 
   <section aria-labelledby="h-refs">

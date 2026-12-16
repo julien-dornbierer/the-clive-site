@@ -37,7 +37,12 @@ n'y mets jamais de stratégie interne, de budget, de contacts privés ni le titr
   maquette pochette + vinyle (`media/album_mockup.jpg`, face avant seule, sans texte ni repères d'impression ; crédit : Demian Conrad, Automatico Studio, Bienne) et lecteur intégré :
   liste des 11 titres par codes (titre seulement pour Z19 et A02), chaque clic charge le lecteur Drive (`drive.google.com/file/d/<id>/preview`)
   du MP3 correspondant. Les MP3 restent sur Drive (dossier partagé par lien, fichiers nommés par codes, tags ID3 nettoyés) : jamais dans ce dépôt.
-  Lecture directe par `<audio>` depuis Drive impossible (testé). Pour un vrai lecteur maison, il faudrait servir les MP3 depuis R2 via le Worker. Infos live (plan de scène retiré le 16.12.2026 : design jugé trop « IA » par Julien, sur demande seulement), références,
+  Lecture directe par `<audio>` depuis Drive impossible (testé). Pour un vrai lecteur maison, il faudrait servir les MP3 depuis R2 via le Worker. Infos live (light show, créneau), puis section **Technique** (16.12.2026, `tools/booking/tech.py`, source : Google Doc
+  « THE CLIVE - FICHE TECHNIQUE SON & LUMIÈRE 2027 (v1) » du 27.11.2026) : faits son / backline / lumière / brouillard / installation,
+  liste « à fournir par le lieu », plan de scène redessiné en style plan technique (papier clair, trait noir, grille 1 m, hachures,
+  cartouche ; l'ancien design faisait trop « IA » selon Julien) généré par `tools/booking/stageplan.py` (SVG → PNG et PDF via
+  rsvg-convert avec la police Jost), et patch de 20 lignes + talkback. Pas de numéro de téléphone ni de nom de technicien (dépôt public).
+  Références,
   Ordre des clips : A10, Z19, A02. « Déjà sur scène » : plus de 100 concerts, listes Festivals et Salles (source : BOOKING/CAMPAGNE 2027/
   04_reseau-et-historique.md + ajouts de Julien du 16.12.2026 : Hacienda, La Coupole, Morgins, Les Hivernales, Champex-Lac, Magic Masses). Section « Pour votre communication » :
   photos presse 01-03 de Pierre Daendliker (tournage A02) en premier, logos officiels PNG/SVG (catalogue LOGO), aucun visuel Z19 (décision du 16.12.2026),
