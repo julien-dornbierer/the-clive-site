@@ -40,7 +40,8 @@ n'y mets jamais de stratégie interne, de budget, de contacts privés ni le titr
   Lecture directe par `<audio>` depuis Drive impossible (testé). Pour un vrai lecteur maison, il faudrait servir les MP3 depuis R2 via le Worker. Infos live (light show, créneau), puis section **Technique** (16.12.2026, `tools/booking/tech.py`, source : Google Doc
   « THE CLIVE - FICHE TECHNIQUE SON & LUMIÈRE 2027 (v1) » du 27.11.2026) : faits son / backline / lumière / brouillard / installation,
   liste « à fournir par le lieu », plan de scène redessiné en style plan technique (papier clair, trait noir, grille 1 m, hachures,
-  cartouche ; l'ancien design faisait trop « IA » selon Julien) généré par `tools/booking/stageplan.py` (SVG → PNG et PDF via
+  cartouche ; l'ancien design faisait trop « IA » selon Julien ; textes agrandis pour rester lisibles à 720 px ; plus de miroir ni de pinspot,
+  retirés du concept lumière le 16.12.2026 ; uplights derrière la toile comme dans la fiche ; washes appelés « front-side », à 45° depuis les coins de face ; praticable à 1 m de la toile) généré par `tools/booking/stageplan.py` (SVG → PNG et PDF via
   rsvg-convert avec la police Jost), et patch de 20 lignes + talkback. Pas de numéro de téléphone ni de nom de technicien (dépôt public).
   Références,
   Ordre des clips : A10, Z19, A02. « Déjà sur scène » : plus de 100 concerts, listes Festivals et Salles (source : BOOKING/CAMPAGNE 2027/
