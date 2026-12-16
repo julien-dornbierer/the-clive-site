@@ -48,7 +48,7 @@ LANGS = {
         "Troisième album en juin 2027 chez Zwicky Records, enregistré à Liverpool au Kempston Street Studios avec James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets) et masterisé par Kevin Tuffy. Le groupe est 100 % indépendant, autoproduit et autofinancé, et a réalisé lui-même les clips de Z19 et d'A10.",
     ],
     "keyfacts": [
-        ("Formation", "4 musiciens (chant, guitare, basse, batterie) et 1 technicien son · uniquement des compositions"),
+        ("Formation", "4 musiciens (chant, guitare, basse, batterie) et 1 technicien son"),
         ("Set", "Flexible, de 30 à 75 minutes (60 en standard)"),
         ("Disponibles", "Dès mai 2027"),
         ("Booking", "Zwicky Records · " + MAIL),
@@ -111,7 +111,7 @@ LANGS = {
         "Das dritte Album erscheint im Juni 2027 bei Zwicky Records, aufgenommen in Liverpool in den Kempston Street Studios mit James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets), gemastert von Kevin Tuffy. Die Band ist zu 100 % unabhängig, selbst produziert und selbst finanziert und hat die Videoclips zu Z19 und A10 selbst gemacht.",
     ],
     "keyfacts": [
-        ("Besetzung", "4 Musiker (Gesang, Gitarre, Bass, Schlagzeug) und 1 Tontechniker · ausschliesslich eigene Songs"),
+        ("Besetzung", "4 Musiker (Gesang, Gitarre, Bass, Schlagzeug) und 1 Tontechniker"),
         ("Set", "Flexibel, 30 bis 75 Minuten (Standard 60)"),
         ("Verfügbar", "Ab Mai 2027"),
         ("Booking", "Zwicky Records · " + MAIL),
@@ -174,7 +174,7 @@ LANGS = {
         "Third album out in June 2027 on Zwicky Records, recorded in Liverpool at Kempston Street Studios with James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets) and mastered by Kevin Tuffy. The band are 100% independent, self-released and self-funded, and made the Z19 and A10 videos themselves.",
     ],
     "keyfacts": [
-        ("Line-up", "4 musicians (vocals, guitar, bass, drums) and 1 sound engineer · original songs only"),
+        ("Line-up", "4 musicians (vocals, guitar, bass, drums) and 1 sound engineer"),
         ("Set", "Flexible, 30 to 75 minutes (60 as standard)"),
         ("Available", "From May 2027"),
         ("Booking", "Zwicky Records · " + MAIL),

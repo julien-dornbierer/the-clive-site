@@ -165,37 +165,35 @@ def plot():
     # riser and kit
     r(4, 2.95, 3, 2, fill="url(#hatch)", sw=2.4)
     t(4, 4.13, "RISER ~3 × 2 m (2 × 2 m OK) · h 40 cm", size=17, weight=500, fill=MUTE, ls=1)
-    # throne
-    ci(4.0, 2.42, 0.17, fill=GREY, sw=1.6)
-    ci(4.0, 2.42, 0.09, fill=GREY_L, sw=1.2)
-    # kick, seen from above: shell between two hoops, front head towards the audience; strobe inside
-    r(4.0, 3.2, 0.56, 0.42, fill=PAPER, sw=2.2, rx=6)
+    # kit, moved towards stage right to leave room for the rack on the riser (drummer is right-handed)
+    k = -0.4
+    ci(4.0 + k, 2.42, 0.17, fill=GREY, sw=1.6)                      # throne
+    ci(4.0 + k, 2.42, 0.09, fill=GREY_L, sw=1.2)
+    r(4.0 + k, 3.2, 0.56, 0.42, fill=PAPER, sw=2.2, rx=6)           # kick, strobe inside
     for yy in (3.03, 3.37):
-        ln(3.75, yy, 4.25, yy, sw=1.4)
-    ci(4.0, 3.2, 0.05, fill=ACC, stroke=ACC, sw=0)
-    # shells: floor tom (drummer's right = stage right), toms on the kick, snare and hi-hat on his left
+        ln(3.75 + k, yy, 4.25 + k, yy, sw=1.4)
+    ci(4.0 + k, 3.2, 0.05, fill=ACC, stroke=ACC, sw=0)
     for (x, y, rad) in ((3.48, 2.78, 0.2), (3.83, 2.93, 0.15), (4.17, 2.93, 0.16), (4.44, 2.68, 0.18)):
-        drum(x, y, rad)
-    cym(4.8, 2.6, 0.18)                  # hi-hat
-    cym(4.66, 3.22, 0.23)                # crash
-    cym(3.26, 3.2, 0.27)                 # ride
-    # drummer's MIDI controller: starts songs, samples and light cues; cable to the computer in the rack
-    r(4.47, 2.3, 0.3, 0.2, fill=PAPER, sw=2.2, rx=4)      # above the snare, within the drummer's reach
-    t(4.47, 2.345, "MIDI", size=14, weight=600)
-    ln(4.62, 2.3, 5.85, 2.3, sw=1.8, dash="4 4")
-    t(4, 3.72, "DRUMS", size=21, weight=600, ls=1)
-    chip(4, 2.13, "1–10")
+        drum(x + k, y, rad)
+    cym(4.8 + k, 2.6, 0.18)              # hi-hat
+    cym(4.66 + k, 3.22, 0.23)            # crash
+    cym(3.26 + k, 3.2, 0.27)             # ride
+    t(4 + k, 3.72, "DRUMS", size=21, weight=600, ls=1)
+    chip(4 + k, 2.13, "1–10")
 
-    # X32 rack and stage box
-    r(6.35, 2.45, 1.0, 0.62, fill=PAPER, sw=2.6)
-    t(6.35, 2.33, "X32 RACK", size=20, weight=600, ls=1)
-    t(6.35, 2.52, "IEM · split · DMX", size=16, fill=MUTE)
-    chip(6.35, 2.66, "16 · 17")
-    r(7.45, 2.45, 0.6, 0.42, fill=PAPER, sw=2, dash="7 5")
-    t(7.45, 2.42, "STAGE", size=15, weight=600)
-    t(7.45, 2.58, "BOX", size=15, weight=600)
-    ln(6.86, 2.45, 7.14, 2.45, sw=2, dash="7 5")
-    t(7.45, 2.9, "venue · ≤ 3 m", size=15, fill=MUTE)
+    # X32 rack on the riser, at the drummer's left (about the size of a Nuke case), MIDI controller on top of it
+    r(5.1, 2.42, 0.62, 0.62, fill=PAPER, sw=2.6)
+    r(4.96, 2.24, 0.3, 0.2, fill=PAPER, sw=2.2, rx=4)
+    t(4.96, 2.285, "MIDI", size=14, weight=600)
+    t(5.1, 2.6, "X32 RACK", size=16, weight=600, ls=1)
+    chip(5.1, 2.92, "16 · 17")
+
+    # venue stage box, within 3 m of the rack
+    r(6.4, 2.45, 0.6, 0.42, fill=PAPER, sw=2, dash="7 5")
+    t(6.4, 2.42, "STAGE", size=15, weight=600)
+    t(6.4, 2.58, "BOX", size=15, weight=600)
+    ln(5.42, 2.45, 6.09, 2.45, sw=2, dash="7 5")
+    t(6.4, 2.9, "venue · ≤ 3 m", size=15, fill=MUTE)
 
     # Nukes on their cases
     for x in (2.15, 5.85):
@@ -228,7 +226,7 @@ def plot():
 
     # 230 V drops
     for x, y, lab in ((0.42, 4.05, "L1"), (7.58, 4.05, "L2"), (2.85, 1.62, "L3"),
-                      (0.42, 2.75, "S"), (7.5, 1.72, "S"), (2.3, 5.1, "S"), (5.7, 5.1, "S")):
+                      (0.42, 2.75, "S"), (5.88, 2.1, "S"), (2.3, 5.1, "S"), (5.7, 5.1, "S")):
         power(x, y, lab)
 
     # edges
