@@ -182,17 +182,15 @@ def build():
     text(4, 4.68, "VOCALS", size=10, weight=600)
     mic(4, 5.3, "19")
 
-    # front-side washes on the floor, downstage corners, at 45 degrees towards the band
-    for x in (0.32, 7.68):
-        rect(x, 5.68, 0.3, 0.3, fill=LGT_F, sw=1.5, c=LGT)
-    line(0.55, 5.45, 1.15, 4.95, sw=1.4, arrow=True, c=LGT)
-    line(7.45, 5.45, 6.85, 4.95, sw=1.4, arrow=True, c=LGT)
-    text(0.32, 5.25, "front-side", size=9.5, weight=500, c=LGT)
-    text(7.68, 5.25, "front-side", size=9.5, weight=500, c=LGT)
+    # side washes on the floor in the wings, level with the band, straight across (the venue does the front)
+    for x in (0.3, 7.7):
+        rect(x, 4.62, 0.3, 0.3, fill=LGT_F, sw=1.5, c=LGT)
+        line(x + (0.2 if x < 4 else -0.2), 4.62, x + (0.88 if x < 4 else -0.88), 4.62, sw=1.4, arrow=True, c=LGT)
+        text(x, 5.0, "side", size=9.5, weight=500, c=LGT)
 
     # 230 V: 3 separate lighting circuits (L1-L3), sound on its own (S)
-    socket(0.4, 4.25, "L1")
-    socket(7.6, 4.25, "L2")
+    socket(0.4, 3.95, "L1")
+    socket(7.6, 3.95, "L2")
     socket(2.9, 1.65, "L3")
     socket(0.4, 2.85, "S")
     socket(2.25, 5.1, "S")     # bass pedalboard

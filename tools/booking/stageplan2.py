@@ -218,15 +218,14 @@ def plot():
     vmic(4.0, 5.32, "19")
     vmic(6.4, 5.52, "20")
 
-    # front-side washes
-    for x, x2 in ((0.33, 1.08), (7.67, 6.92)):
-        r(x, 5.66, 0.3, 0.3, fill=ACC_L, stroke=ACC, sw=2.4)
-        ln(x + (0.22 if x < 4 else -0.22), 5.46, x2, 5.0, stroke=ACC, sw=2.4, arrow="aa")
-    t(0.33, 5.3, "front-side", size=17, fill=ACC, weight=500)
-    t(7.67, 5.3, "front-side", size=17, fill=ACC, weight=500)
+    # side washes: on the floor in the wings, level with the band, firing straight across (house does the front)
+    for x in (0.3, 7.7):
+        r(x, 4.62, 0.3, 0.3, fill=ACC_L, stroke=ACC, sw=2.4)
+        ln(x + (0.2 if x < 4 else -0.2), 4.62, x + (0.88 if x < 4 else -0.88), 4.62, stroke=ACC, sw=2.4, arrow="aa")
+        t(x, 4.98, "side", size=17, fill=ACC, weight=500)
 
     # 230 V drops
-    for x, y, lab in ((0.42, 4.25, "L1"), (7.58, 4.25, "L2"), (2.85, 1.62, "L3"),
+    for x, y, lab in ((0.42, 4.05, "L1"), (7.58, 4.05, "L2"), (2.85, 1.62, "L3"),
                       (0.42, 2.75, "S"), (7.5, 1.72, "S"), (2.3, 5.1, "S"), (5.7, 5.1, "S")):
         power(x, y, lab)
 
