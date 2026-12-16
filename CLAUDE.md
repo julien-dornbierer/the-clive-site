@@ -32,7 +32,7 @@ n'y mets jamais de stratégie interne, de budget, de contacts privés ni le titr
 - `site/booking/tc-4d81b7/` : page booking **non répertoriée** pour les programmateurs (noindex, hors sitemap et navigation, ne jamais
   la lier depuis une page publique), FR, DE et EN (choix de langue à la racine), demandée par Julien le 16.12.2026. Générée par
   `tools/booking/build.py` à partir de `tools/booking/content.py` : présentation, clips Z19 (YouTube, à passer à l'ID final après le
-  20.12) et A02 intégrés, version provisoire du clip A10 (YouTube non répertorié 8G1Rrra3Thw, inédit, titre jamais affiché ;
+  20.12) et A02 intégrés, version provisoire du clip A10 // TRACED & REPLACED (YouTube non répertorié 8G1Rrra3Thw, inédit, titre complet affiché depuis le 16.12.2026 ;
   « light show » dans toutes les langues, concert de salon, pas exactement le matériel du live). Section album (16.12.2026) :
   maquette pochette + vinyle (`media/album_mockup.jpg`, face avant seule, sans texte ni repères d'impression) et lecteur intégré :
   liste des 11 titres par codes (titre seulement pour Z19 et A02), chaque clic charge le lecteur Drive (`drive.google.com/file/d/<id>/preview`)
