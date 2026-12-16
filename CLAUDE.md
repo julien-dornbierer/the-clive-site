@@ -37,7 +37,7 @@ n'y mets jamais de stratégie interne, de budget, de contacts privés ni le titr
   maquette pochette + vinyle (`media/album_mockup.jpg`, face avant seule, sans texte ni repères d'impression ; crédit : Demian Conrad, Automatico Studio, Bienne) et lecteur intégré :
   liste des 11 titres par codes (titre seulement pour Z19 et A02), chaque clic charge le lecteur Drive (`drive.google.com/file/d/<id>/preview`)
   du MP3 correspondant. Les MP3 restent sur Drive (dossier partagé par lien, fichiers nommés par codes, tags ID3 nettoyés) : jamais dans ce dépôt.
-  Lecture directe par `<audio>` depuis Drive impossible (testé). Pour un vrai lecteur maison, il faudrait servir les MP3 depuis R2 via le Worker. Infos live (light show, créneau), puis section **Technique** (16.12.2026, `tools/booking/tech.py`, source : Google Doc
+  Lecture directe par `<audio>` depuis Drive impossible (testé). Pour un vrai lecteur maison, il faudrait servir les MP3 depuis R2 via le Worker. Infos live (light show, créneau), puis section **Technique** (liste « À fournir par le lieu » retirée le 16.12.2026 : Julien ne veut rien d'évident ni de non validé sur la page) (16.12.2026, `tools/booking/tech.py`, source : Google Doc
   « THE CLIVE - FICHE TECHNIQUE SON & LUMIÈRE 2027 (v1) » du 27.11.2026) : faits son / backline / lumière / brouillard / installation,
   liste « à fournir par le lieu », plan de scène redessiné en style plan technique (papier clair, trait noir, grille 1 m, hachures,
   cartouche ; l'ancien design faisait trop « IA » selon Julien ; textes agrandis pour rester lisibles à 720 px ; plus de miroir ni de pinspot,

@@ -149,9 +149,6 @@ def section(lang, media, facts, mail_link):
     o = [f'  <section aria-labelledby="h-tech">\n    <h2 class="label" id="h-tech">{t["h_tech"]}</h2>\n']
     o.append(f'    <div class="prose"><p>{t["intro"]}</p></div>\n')
     o.append(facts(t["facts"]))
-    o.append(f'    <h3 class="label sub">{t["h_venue"]}</h3>\n    <ul class="needs">\n')
-    o += [f'      <li>{v}</li>\n' for v in t["venue"]]
-    o.append('    </ul>\n')
     o.append(f'    <h3 class="label sub">{t["h_plan"]}</h3>\n')
     o.append(f'    <figure class="plan"><a href="{media}TheClive_stage-plot-2027.png" target="_blank" rel="noopener">'
              f'<img src="{media}TheClive_stage-plot-2027.png" alt="{t["plan_alt"]}" width="2400" height="1697" loading="lazy"></a></figure>\n')
