@@ -142,7 +142,7 @@
 <rect x="58" y="859" width="20" height="14" fill="#dde8f1" stroke="#2b6496" stroke-width="1.5"/>
 <text x="92.0" y="870.0" font-size="15" font-weight="400" text-anchor="start" fill="#1d1d1b">Sound: X32 rack (in-ear, samples), mics, stage box</text>
 <rect x="58" y="889" width="20" height="14" fill="#f7e4cc" stroke="#c8741e" stroke-width="1.5"/>
-<text x="92.0" y="900.0" font-size="15" font-weight="400" text-anchor="start" fill="#1d1d1b">Light: band's rig on the floor, DMX from the rack</text>
+<text x="92.0" y="900.0" font-size="15" font-weight="400" text-anchor="start" fill="#1d1d1b">Light: band's rig on its own flight cases, DMX from the rack</text>
 <rect x="58" y="919" width="20" height="14" fill="#e7e4dc" stroke="#1d1d1b" stroke-width="1.5"/>
 <text x="92.0" y="930.0" font-size="15" font-weight="400" text-anchor="start" fill="#1d1d1b">Backline</text>
 <circle cx="68" cy="956" r="9" fill="#dde8f1" stroke="#2b6496" stroke-width="1.2"/><text x="68" y="959.5" font-size="9" text-anchor="middle" font-weight="600" fill="#2b6496">18</text>

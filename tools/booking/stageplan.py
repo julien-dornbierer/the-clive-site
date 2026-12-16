@@ -213,7 +213,7 @@ def build():
     add(f'<line x1="{lx}" y1="{ly - 22}" x2="{X0 + W * S}" y2="{ly - 22}" stroke="{INK}" stroke-width="0.8"/>')
     items = [
         ("sw", SND, SND_F, "Sound: X32 rack (in-ear, samples), mics, stage box"),
-        ("sw", LGT, LGT_F, "Light: band's rig on the floor, DMX from the rack"),
+        ("sw", LGT, LGT_F, "Light: band's rig on its own flight cases, DMX from the rack"),
         ("sw", INK, GEAR_F, "Backline"),
         ("mic", None, None, "Vocal mic + FOH input"),
         ("sock", None, None, "230 V · L1–L3 lighting (separate) · S sound"),
