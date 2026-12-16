@@ -49,7 +49,6 @@ LANGS = {
     ],
     "keyfacts": [
         ("Formation", "4 musiciens, uniquement des compositions"),
-        ("Sets", "45 ou 60 minutes"),
         ("Disponibles", "Dès mai 2027 · Suisse romande et alémanique"),
         ("Booking", "Zwicky Records · " + MAIL),
     ],
@@ -115,7 +114,6 @@ LANGS = {
     ],
     "keyfacts": [
         ("Besetzung", "4 Musiker, ausschliesslich eigene Songs"),
-        ("Sets", "45 oder 60 Minuten"),
         ("Verfügbar", "Ab Mai 2027 · Deutsch- und Westschweiz"),
         ("Booking", "Zwicky Records · " + MAIL),
     ],
@@ -181,7 +179,6 @@ LANGS = {
     ],
     "keyfacts": [
         ("Line-up", "4 musicians, original songs only"),
-        ("Sets", "45 or 60 minutes"),
         ("Available", "From May 2027 · Switzerland and abroad"),
         ("Booking", "Zwicky Records · " + MAIL),
     ],
