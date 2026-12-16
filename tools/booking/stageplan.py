@@ -116,8 +116,8 @@ def build():
         text(x, 1.8, "uplight", size=10, weight=500, c=LGT)
 
     # hazer, behind the drums
-    rect(5.0, 1.72, 0.32, 0.39, fill=LGT_F, sw=1.5, c=LGT)        # behind the drums, next to the bar case
-    text(5.22, 1.77, "hazer", size=9.5, weight=500, anchor="start", c=LGT)
+    rect(5.0, 1.72, 0.32, 0.39, fill=LGT_F, sw=1.5, dash="5 3", c=LGT)        # behind the drums, next to the bar case
+    text(5.22, 1.77, "hazer (optional)", size=9.5, weight=500, anchor="start", c=LGT)
 
     # drum riser 3 x 2 m (1 m clear in front of the backdrop), the two LED bars on it, the kit
     rect(4, 2.95, 3, 2, fill="url(#hatch)", sw=1.8)
@@ -136,8 +136,7 @@ def build():
     circle(3.38, 3.25, 0.2, sw=1, dash="3 2")                       # crash
     circle(4.72, 3.27, 0.22, sw=1, dash="3 2")                      # ride
     text(4, 3.72, "DRUMS · 1–10", size=10.5, weight=600, c=SND)
-    text(4, 4.14, "riser 3 × 2 m · h 40 cm", size=9.5)
-    bulb(3.0, 3.7)
+    text(4, 4.14, "riser ~3 × 2 m (2 × 2 m OK) · h 40 cm", size=9.5)
 
     # band's X32 rack back cour: in-ear mixes, samples (16-17) and DMX from the band's computer; stage box, multicore
     rect(6.35, 2.45, 1.0, 0.62, fill=SND_F, sw=1.6, c=SND)
@@ -163,7 +162,6 @@ def build():
     # bass, jardin
     rect(1.05, 3.45, 0.95, 0.46, fill=GEAR_F, sw=1.5)
     text(1.05, 3.51, "AMP · 13", size=9, weight=500)
-    bulb(1.05, 3.0)
     circle(1.6, 4.62, 0.32, sw=1.1, dash="3 3")
     text(1.6, 4.68, "BASS", size=10, weight=600)
     rect(1.6, 5.05, 0.7, 0.24, fill=SND_F, sw=1.3, c=SND)
@@ -173,7 +171,6 @@ def build():
     # guitar, cour
     rect(6.95, 3.45, 0.95, 0.46, fill=GEAR_F, sw=1.5)
     text(6.95, 3.51, "AMP · 15", size=9, weight=500)
-    bulb(6.95, 3.0)
     circle(6.4, 4.62, 0.32, sw=1.1, dash="3 3")
     text(6.4, 4.68, "GUITAR", size=10, weight=600)
     rect(6.4, 5.05, 0.7, 0.24, fill=SND_F, sw=1.3, c=SND)
@@ -184,7 +181,6 @@ def build():
     circle(4, 4.62, 0.32, sw=1.1, dash="3 3")
     text(4, 4.68, "VOCALS", size=10, weight=600)
     mic(4, 5.3, "19")
-    bulb(4.6, 4.95)
 
     # front-side washes on the floor, downstage corners, at 45 degrees towards the band
     for x in (0.32, 7.68):
@@ -220,7 +216,6 @@ def build():
         ("case", None, None, "Flight case, to scale: Nukes and LED bars stand on them"),
         ("mic", None, None, "Vocal mic + FOH input"),
         ("sock", None, None, "230 V · L1–L3 lighting (separate) · S sound"),
-        ("bulb", None, None, "Vintage bulb, one per musician"),
     ]
     for i, (kind, c1, c2, label) in enumerate(items):
         y = ly + i * 30
