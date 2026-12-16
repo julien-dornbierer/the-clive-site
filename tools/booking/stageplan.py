@@ -96,7 +96,7 @@ def build():
     text(X0, 56, "THE CLIVE", size=15, anchor="start", weight=500, spacing=4, px=True)
     text(X0, 96, "Stage plan 2027", size=32, anchor="start", weight=500, px=True)
     text(X0 + W * S, 62, "Top view, to scale · stage 8 × 6 m", size=16, anchor="end", px=True)
-    text(X0 + W * S, 88, "Numbers = FOH inputs (patch list)", size=16, anchor="end", px=True)
+    text(X0 + W * S, 88, "In-ear only, no wedges · numbers = FOH inputs", size=16, anchor="end", px=True)
 
     # 1 m grid and stage outline
     for i in range(1, W):
@@ -105,7 +105,7 @@ def build():
         add(f'<line x1="{P(0,j)[0]:.1f}" y1="{P(0,j)[1]:.1f}" x2="{P(W,j)[0]:.1f}" y2="{P(W,j)[1]:.1f}" stroke="{INK}" stroke-width="0.5" opacity="0.18"/>')
     rect(0, 0, W, H, sw=2, center=False)
 
-    # backdrop, uplights on the floor in front of it aiming at it, LED tubes on its edges
+    # backdrop, uplights on the floor in front of it aiming at it
     line(1, 1.0, 7, 1.0, sw=3.2)
     text(4, 0.45, "white backdrop 6 × 4 m", size=10.5, weight=500)
     text(4, 0.72, "needs a pipe or truss at ~4 m", size=10)
@@ -113,9 +113,6 @@ def build():
         rect(x, 1.5, 0.34, 0.24, fill=LGT_F, sw=1.5, c=LGT)
         line(x, 1.37, x, 1.1, sw=1.4, arrow=True, c=LGT)
         text(x, 1.8, "uplight", size=10, weight=500, c=LGT)
-    for x in (0.8, 7.2):
-        circle(x, 1.0, 0.08, fill=LGT, sw=1, c=LGT)
-        text(x, 1.36, "LED tube", size=10, weight=500, c=LGT)
 
     # hazer, jardin
     rect(1.0, 2.2, 0.6, 0.36, fill=LGT_F, sw=1.5, c=LGT)
@@ -137,6 +134,7 @@ def build():
     circle(3.38, 3.25, 0.2, sw=1, dash="3 2")                       # crash
     circle(4.72, 3.27, 0.22, sw=1, dash="3 2")                      # ride
     text(4, 3.72, "DRUMS · 1–10", size=10.5, weight=600, c=SND)
+    text(4, 4.14, "riser 3 × 2 m · h 40 cm", size=9.5)
     bulb(3.0, 3.7)
 
     # band's X32 rack back cour: in-ear mixes, samples (16-17) and DMX from the band's computer; stage box, multicore
@@ -154,7 +152,7 @@ def build():
     text(5.72, 2.2, "DMX", size=8, weight=600, c=LGT)
 
     # Nuke 2 on their cases, facing the audience
-    for x in (2.0, 6.0):
+    for x in (2.25, 5.75):
         rect(x, 3.55, 0.48, 0.48, fill=LGT_F, sw=1.5, c=LGT)
         text(x, 3.61, "NUKE", size=8.5, weight=600, c=LGT)
         line(x, 3.84, x, 4.3, sw=1.4, arrow=True, c=LGT)
@@ -165,9 +163,9 @@ def build():
     bulb(1.05, 3.0)
     circle(1.6, 4.62, 0.32, sw=1.1, dash="3 3")
     text(1.6, 4.68, "BASS", size=10, weight=600)
-    rect(1.6, 5.12, 0.7, 0.24, fill=SND_F, sw=1.3, c=SND)
-    text(1.6, 5.17, "11 · 12", size=9, weight=600, c=SND)
-    mic(1.6, 5.62, "18")
+    rect(1.6, 5.05, 0.7, 0.24, fill=SND_F, sw=1.3, c=SND)
+    text(1.6, 5.1, "11 · 12", size=9, weight=600, c=SND)
+    mic(1.6, 5.5, "18")
 
     # guitar, cour
     rect(6.95, 3.45, 0.95, 0.46, fill=GEAR_F, sw=1.5)
@@ -175,14 +173,14 @@ def build():
     bulb(6.95, 3.0)
     circle(6.4, 4.62, 0.32, sw=1.1, dash="3 3")
     text(6.4, 4.68, "GUITAR", size=10, weight=600)
-    rect(6.4, 5.12, 0.7, 0.24, fill=SND_F, sw=1.3, c=SND)
-    text(6.4, 5.17, "14", size=9, weight=600, c=SND)
-    mic(6.4, 5.62, "20")
+    rect(6.4, 5.05, 0.7, 0.24, fill=SND_F, sw=1.3, c=SND)
+    text(6.4, 5.1, "14", size=9, weight=600, c=SND)
+    mic(6.4, 5.5, "20")
 
     # lead vocals, centre
     circle(4, 4.62, 0.32, sw=1.1, dash="3 3")
     text(4, 4.68, "VOCALS", size=10, weight=600)
-    mic(4, 5.4, "19")
+    mic(4, 5.3, "19")
     bulb(4.6, 4.95)
 
     # front-side washes on the floor, downstage corners, at 45 degrees towards the band
