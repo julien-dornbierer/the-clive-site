@@ -155,7 +155,7 @@ def build():
 
     # Nuke 2 on their cases, facing the audience
     for x in (2.15, 5.85):
-        rect(x, 3.55, 0.625, 0.625, fill=GEAR_F, sw=1.3)        # Thon case 62.5 x 62.5 cm
+        rect(x, 3.55, 0.62, 0.62, fill=GEAR_F, sw=1.3)          # Thon case 62 x 62 cm (Thomann)
         rect(x, 3.62, 0.42, 0.17, fill=LGT_F, sw=1.5, c=LGT)     # Nuke 2, 42 x 17 cm, facing the audience
         text(x, 3.47, "NUKE", size=8.5, weight=600, c=LGT)
         line(x, 3.9, x, 4.3, sw=1.4, arrow=True, c=LGT)
