@@ -56,6 +56,7 @@ ul.dl li .when{{color:var(--muted)}}
 .keyfacts{{margin-top:var(--s5)}}
 .cover{{margin:var(--s4) 0 0}}
 .cover img{{display:block;width:100%;height:auto}}
+.cover figcaption{{margin-top:var(--s2)}}
 .tracks{{list-style:none;margin:var(--s4) 0 0;padding:0;counter-reset:t}}
 .tracks .side{{margin:var(--s4) 0 var(--s2);font-size:13px;letter-spacing:.14em}}
 .tracks .side:first-child{{margin-top:0}}
@@ -145,7 +146,7 @@ def page(code):
 
     o.append(f'  <section aria-labelledby="h-album">\n    <h2 class="label" id="h-album">{c["h_album"]}</h2>\n')
     o.append(f'    <div class="prose"><p>{c["album_text"]}</p></div>\n')
-    o.append(f'    <figure class="cover"><img src="{MEDIA}album_mockup.jpg" alt="{c["cover_alt"]}" width="1600" height="1040" loading="lazy"></figure>\n')
+    o.append(f'    <figure class="cover"><img src="{MEDIA}album_mockup.jpg" alt="{c["cover_alt"]}" width="1600" height="1040" loading="lazy"><figcaption class="caption muted">{c["cover_credit"]}</figcaption></figure>\n')
     o.append(f'    <p class="caption muted">{c["player_hint"]}</p>\n    <div class="tracks" id="tracks">\n')
     for i, (name, fid, sec) in enumerate(TRACKS):
         if i in (0, 6):

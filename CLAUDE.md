@@ -34,7 +34,7 @@ n'y mets jamais de stratégie interne, de budget, de contacts privés ni le titr
   `tools/booking/build.py` à partir de `tools/booking/content.py` : présentation, clips Z19 (YouTube, à passer à l'ID final après le
   20.12) et A02 intégrés, version provisoire du clip A10 // TRACED & REPLACED (YouTube non répertorié 8G1Rrra3Thw, inédit, titre complet affiché depuis le 16.12.2026 ;
   « light show » dans toutes les langues, concert de salon, pas exactement le matériel du live). Section album (16.12.2026) :
-  maquette pochette + vinyle (`media/album_mockup.jpg`, face avant seule, sans texte ni repères d'impression) et lecteur intégré :
+  maquette pochette + vinyle (`media/album_mockup.jpg`, face avant seule, sans texte ni repères d'impression ; crédit : Demian Conrad, Automatico Studio, Bienne) et lecteur intégré :
   liste des 11 titres par codes (titre seulement pour Z19 et A02), chaque clic charge le lecteur Drive (`drive.google.com/file/d/<id>/preview`)
   du MP3 correspondant. Les MP3 restent sur Drive (dossier partagé par lien, fichiers nommés par codes, tags ID3 nettoyés) : jamais dans ce dépôt.
   Lecture directe par `<audio>` depuis Drive impossible (testé). Pour un vrai lecteur maison, il faudrait servir les MP3 depuis R2 via le Worker. Infos live (plan de scène retiré le 16.12.2026 : design jugé trop « IA » par Julien, sur demande seulement), références,
