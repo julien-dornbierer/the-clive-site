@@ -115,9 +115,9 @@ def build():
         line(x, 1.36, x, 1.1, sw=1.4, arrow=True, c=LGT)
         text(x, 1.8, "uplight", size=10, weight=500, c=LGT)
 
-    # hazer, jardin
-    rect(1.0, 2.2, 0.32, 0.39, fill=LGT_F, sw=1.5, c=LGT)
-    text(1.0, 2.62, "hazer", size=9.5, weight=500, c=LGT)
+    # hazer, behind the drums
+    rect(5.0, 1.72, 0.32, 0.39, fill=LGT_F, sw=1.5, c=LGT)        # behind the drums, next to the bar case
+    text(5.22, 1.77, "hazer", size=9.5, weight=500, anchor="start", c=LGT)
 
     # drum riser 3 x 2 m (1 m clear in front of the backdrop), the two LED bars on it, the kit
     rect(4, 2.95, 3, 2, fill="url(#hatch)", sw=1.8)
