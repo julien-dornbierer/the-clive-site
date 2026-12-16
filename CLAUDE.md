@@ -39,7 +39,7 @@ n'y mets jamais de stratégie interne, de budget, de contacts privés ni le titr
   du MP3 correspondant. Les MP3 restent sur Drive (dossier partagé par lien, fichiers nommés par codes, tags ID3 nettoyés) : jamais dans ce dépôt.
   Lecture directe par `<audio>` depuis Drive impossible (testé). Pour un vrai lecteur maison, il faudrait servir les MP3 depuis R2 via le Worker. Infos live (plan de scène retiré le 16.12.2026 : design jugé trop « IA » par Julien, sur demande seulement), références,
   Ordre des clips : A10, Z19, A02. « Déjà sur scène » : plus de 100 concerts, listes Festivals et Salles (source : BOOKING/CAMPAGNE 2027/
-  04_reseau-et-historique.md + ajouts de Julien du 16.12.2026 : Hacienda, La Coupole, Morgins). Section « Pour votre communication » :
+  04_reseau-et-historique.md + ajouts de Julien du 16.12.2026 : Hacienda, La Coupole, Morgins, Les Hivernales, Champex-Lac, Magic Masses). Section « Pour votre communication » :
   photos presse 01-03 de Pierre Daendliker (tournage A02) en premier, logos officiels PNG/SVG (catalogue LOGO), aucun visuel Z19 (décision du 16.12.2026),
   pochette de l'album en JPG, mention « pour l'instant photos du tournage du premier clip, photos officielles de l'album et de la tournée bientôt disponibles »,
   listes de références suivies de « et bien d'autres » / « und viele mehr » / « and many more », tout dans `site/booking/tc-4d81b7/media/` ; bios courtes FR/DE/EN avec bouton Copier ; plus de lien vers le dossier EPK. Contact booking. Pas de durée d'existence
