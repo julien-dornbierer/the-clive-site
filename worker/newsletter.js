@@ -266,6 +266,15 @@ const GO_LINKS = {
     tidal: 'https://tidal.com/album/569879763',
     all: 'https://lnk.site/the-clive-a02-lost-in-time',
   },
+  z19: {
+    title: "Z19 // DON'T PANIC",
+    spotify: 'https://open.spotify.com/track/2uSXhBiQm1rLsewkLpfpmE',
+    apple: 'https://geo.music.apple.com/album/z19-dont-panic-single/6835936297?ls=1&app=music',
+    deezer: 'https://lnk.site/deezer/on2baIWopQ',
+    amazon: 'https://lnk.site/amazon-streaming/on2bZ4aoqw',
+    tidal: 'https://lnk.site/tidal/on2baIqkow',
+    all: 'https://lnk.site/the-clive-z19-dont-panic',
+  },
 };
 const GO_FALLBACK = 'https://open.spotify.com/artist/47yrP8BFVfdiWrKkcgoHmh';
 const BOT_RE = /bot|crawl|spider|facebookexternalhit|facebookcatalog|meta-externalagent|preview|slurp|curl|wget|python|headless/i;
