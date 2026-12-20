@@ -63,7 +63,16 @@ n'y mets jamais de stratégie interne, de budget, de contacts privés ni le titr
 - `site/press/index.html` depuis le 09.12.2026 : Z19 en premier (« New single · 18.12.2026 », pochette, extrait, Pre-save), A02 ensuite ;
   téléchargements Z19 (pochette ; WAV et MP3 cachés jusqu'au 18.12.2026 par `data-from`). Avant :
 - `site/press/index.html` depuis le 20.11.2026 : une section par single (« Single · Out now » pour A02 avec Listen + clip, « Next single · 18.12.2026 » pour Z19 avec extrait seul et « More information soon »). Le script du lecteur gère plusieurs `.player` (un seul joue à la fois). Downloads en accès direct (choix de Julien du 20.11.2026 : « si c est sorti, on le met à dispo ») : titre complet WAV/MP3, pochette, communiqués EN/FR/DE, fact sheet, photos presse 01-03 (la 04 du Drive est un doublon exact de la pochette), bio, dossier EPK Drive. Plus de « request files ».
-- Site en anglais uniquement.
+- Langues (depuis le 20.12.2026, demande de Julien) : l'anglais reste la source éditée à la main (`site/index.html`, `press/`, `privacy/`,
+  `unsubscribe/`) ; les versions françaises et allemandes `site/fr/...` et `site/de/...` sont GÉNÉRÉES par `python tools/i18n/build.py`
+  à partir des traductions de `tools/i18n/strings.py` (FR au vouvoiement, DE suisse sans ß, au Sie ; noms, titres, codes et citations
+  de curateurs restent tels quels). Relancer le build après TOUTE modification d'une page anglaise : il échoue en listant les phrases
+  sans traduction. Ne jamais éditer `site/fr/` ou `site/de/` à la main. Le build ajoute aussi, entre marqueurs `<!--i18n:...-->`,
+  les liens hreflang, le sélecteur de langue du pied de page (choix mémorisé dans localStorage `tc-lang`) et, dans les pages
+  anglaises seulement, la redirection automatique vers /fr/ ou /de/ (choix mémorisé, sinon 1re langue du navigateur).
+  `assets/newsletter.js` affiche ses messages dans la langue de la page. La page booking publique a sa propre version de la
+  même logique dans `tools/booking/build.py` (la racine /booking/ redirige vers /booking/<langue>/). Les pages non répertoriées
+  (`press/a02-*`, `press/z19-*`, `a02/`, `lightshow/`) restent hors de ce système.
 - `site/privacy/index.html` : déclaration de confidentialité (lien dans le pied de page de chaque page).
 - Newsletter : formulaire dans le pied de page (`site/assets/newsletter.js`, styles `.nl` dans `style.css`),
   page `site/unsubscribe/`. Les inscriptions vont à `/api/*`, servi par un Worker Cloudflare (`worker/newsletter.js`,

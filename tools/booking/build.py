@@ -91,8 +91,8 @@ h3.sub{{margin:var(--s5) 0 var(--s3)}}
 <header>
   <a class="wordmark" href="/" aria-label="The Clive, home"><img src="/assets/logo.svg" alt="The Clive" width="175" height="15"></a>
   <nav class="label" aria-label="Main">
-    <a href="/">Home</a>
-    <a href="/press/">Press <span class="sl">/</span>/ EPK</a>
+    <a href="{home}">{home_l}</a>
+    <a href="{press}">{press_l} <span class="sl">/</span>/ EPK</a>
     <a href="/booking/"{nav_cur}>Booking</a>
   </nav>
 </header>
@@ -100,14 +100,29 @@ h3.sub{{margin:var(--s5) 0 var(--s3)}}
 """
 
 
+NAV = {"en": ("/", "Home", "/press/", "Press"), "fr": ("/fr/", "Accueil", "/fr/press/", "Presse"),
+       "de": ("/de/", "Home", "/de/press/", "Presse")}
+# Public chooser /booking/: a saved choice (localStorage tc-lang) wins, otherwise the browser's first language, default English
+CHOOSE = ("<script>(function(){try{var s=localStorage.getItem('tc-lang'),l=s||((navigator.languages&&navigator.languages[0])||navigator.language||'').slice(0,2).toLowerCase();"
+          "if(['fr','de','en'].indexOf(l)<0)l='en';location.replace(l+'/'+location.search+location.hash)}catch(e){}})();</script>\n")
+REMEMBER = ("<script>document.querySelectorAll('[data-lang]').forEach(function(a){a.addEventListener('click',function(){"
+            "try{localStorage.setItem('tc-lang',a.getAttribute('data-lang'))}catch(e){}})});</script>\n")
+
+
 def head(lang, title, path):
+    home, home_l, press, press_l = NAV[lang]
     if IS_PUBLIC:
         robots = '<meta name="description" content="Booking The Clive: rock band from Biel/Bienne with its own light show. Videos, live facts, stage plot, press photos and contact.">'
         canonical = f'<link rel="canonical" href="https://www.the-clive.com/booking/{path}">\n'
+        canonical += ''.join(f'<link rel="alternate" hreflang="{l}" href="https://www.the-clive.com/booking/{l}/">\n' for l in ORDER)
+        canonical += '<link rel="alternate" hreflang="x-default" href="https://www.the-clive.com/booking/">\n'
+        if path == "":
+            canonical += CHOOSE
         nav_cur = ' aria-current="page"'
     else:
         robots, canonical, nav_cur = '<meta name="robots" content="noindex,nofollow">', '', ''
-    return HEAD.format(lang=lang, title=title, robots=robots, canonical=canonical, nav_cur=nav_cur)
+    return HEAD.format(lang=lang, title=title, robots=robots, canonical=canonical, nav_cur=nav_cur,
+                       home=home, home_l=home_l, press=press, press_l=press_l)
 
 FOOT = """</main>
 <footer>
@@ -153,8 +168,11 @@ def page(code):
     o.append(f'    <nav class="lang label" aria-label="{c["lang_aria"]}">\n')
     for l in ORDER:
         cur = ' aria-current="page"' if l == code else ''
-        o.append(f'      <a href="../{l}/" hreflang="{l}" lang="{l}"{cur}>{NAMES[l]}</a>\n')
+        dl = f' data-lang="{l}"' if IS_PUBLIC else ''
+        o.append(f'      <a href="../{l}/" hreflang="{l}" lang="{l}"{dl}{cur}>{NAMES[l]}</a>\n')
     o.append('    </nav>\n')
+    if IS_PUBLIC:
+        o.append('    ' + REMEMBER)
     o.append(f'    <p class="label muted" style="margin:0 0 var(--s2)">{c["top_label"]}</p>\n')
     o.append('    <h1 class="album" id="h-top" style="margin-bottom:var(--s5)">The Clive</h1>\n')
     o.append('    <div class="prose">\n' + ''.join(f'      <p>{p}</p>\n' for p in c["intro"]) + '    </div>\n')
@@ -227,11 +245,14 @@ def page(code):
 
 
 def chooser():
-    o = [head("fr", "Booking — The Clive", "")]
+    o = [head("en" if IS_PUBLIC else "fr", "Booking — The Clive", "")]
     o.append('  <section aria-labelledby="h-top" style="padding-top:var(--s5)">\n')
     o.append('    <p class="label muted" style="margin:0 0 var(--s2)">Booking</p>\n')
     o.append('    <h1 class="album" id="h-top" style="margin-bottom:var(--s5)">The Clive</h1>\n    <div class="actions">\n')
-    o.extend(f'      <a class="btn solid" href="{l}/" hreflang="{l}" lang="{l}">{NAMES[l]}</a>\n' for l in ORDER)
+    dl = (lambda l: f' data-lang="{l}"' if IS_PUBLIC else '')
+    o.extend(f'      <a class="btn solid" href="{l}/" hreflang="{l}" lang="{l}"{dl(l)}>{NAMES[l]}</a>\n' for l in ORDER)
+    if IS_PUBLIC:
+        o.append('    ' + REMEMBER)
     o.append('    </div>\n  </section>\n')
     o.append(FOOT)
     return ''.join(o)

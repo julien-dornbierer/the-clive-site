@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.the-clive.com/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://www.the-clive.com/press/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.the-clive.com/fr/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.the-clive.com/de/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.the-clive.com/fr/press/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.the-clive.com/de/press/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://www.the-clive.com/booking/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://www.the-clive.com/booking/fr/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://www.the-clive.com/booking/de/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://www.the-clive.com/booking/en/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://www.the-clive.com/privacy/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://www.the-clive.com/privacy/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.the-clive.com/fr/privacy/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://www.the-clive.com/de/privacy/</loc><lastmod>2026-12-20</lastmod></url>
 </urlset>

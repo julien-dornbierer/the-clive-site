@@ -45,6 +45,13 @@ ul.dl li a{text-decoration:none;color:var(--ink)}
 ul.dl li a:hover{color:var(--accent-hi)}
 ul.dl li .when{color:var(--muted);font-weight:400;letter-spacing:.04em;text-transform:none}
 </style>
+<!--i18n:head-->
+<link rel="alternate" hreflang="en" href="https://www.the-clive.com/press/">
+<link rel="alternate" hreflang="fr" href="https://www.the-clive.com/fr/press/">
+<link rel="alternate" hreflang="de" href="https://www.the-clive.com/de/press/">
+<link rel="alternate" hreflang="x-default" href="https://www.the-clive.com/press/">
+<script>/* Language: a saved choice wins, otherwise the browser's first language (fr, de) */(function(){try{var s=localStorage.getItem('tc-lang'),l=s||((navigator.languages&&navigator.languages[0])||navigator.language||'').slice(0,2).toLowerCase();if(l==='fr'||l==='de')location.replace('/'+l+location.pathname+location.search+location.hash)}catch(e){}})();</script>
+<!--/i18n:head-->
 </head>
 <body>
 <div class="wrap">
@@ -212,6 +219,14 @@ ul.dl li .when{color:var(--muted);font-weight:400;letter-spacing:.04em;text-tran
     <a href="https://www.youtube.com/@TheCliveMusic" target="_blank" rel="noopener">YouTube</a>
     <a href="https://www.instagram.com/theclivemusic/" target="_blank" rel="noopener">Instagram</a>
   </div>
+  <!--i18n:switch-->
+  <nav class="links label" aria-label="Language">
+    <a href="/press/" hreflang="en" lang="en" data-lang="en" aria-current="true" style="color:var(--ink)">English</a>
+    <a href="/fr/press/" hreflang="fr" lang="fr" data-lang="fr">Français</a>
+    <a href="/de/press/" hreflang="de" lang="de" data-lang="de">Deutsch</a>
+  </nav>
+  <script>document.querySelectorAll('[data-lang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('tc-lang',a.getAttribute('data-lang'))}catch(e){}})});</script>
+  <!--/i18n:switch-->
   <p class="muted" style="margin:0">© 2026 The Clive · <a href="/privacy/">Privacy</a> · Released on <a href="https://www.zwickyrecords.com" target="_blank" rel="noopener">Zwicky Records</a></p>
 </footer>
 </div>
@@ -238,6 +253,6 @@ var players=[].slice.call(document.querySelectorAll('.player')).map(function(r){
     bar.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){au.currentTime=Math.min((au.duration||60),au.currentTime+5);sync()}if(e.key==='ArrowLeft'){au.currentTime=Math.max(0,au.currentTime-5);sync()}});
   });
 </script>
-<script src="/assets/newsletter.js?v=1" defer></script>
+<script src="/assets/newsletter.js?v=2" defer></script>
 </body>
 </html>
