@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Booking — The Clive</title>
+<meta name="description" content="Booking The Clive: rock band from Biel/Bienne with its own light show. Videos, live facts, stage plot, press photos and contact.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0b0d10">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/jost-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=7">
+<link rel="canonical" href="https://www.the-clive.com/booking/">
+<style>
+/* Booking pages: video embeds, language switch, live facts, stage plot */
+.video{position:relative;width:100%;aspect-ratio:16/9;background:var(--surface);border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.lang{display:flex;gap:var(--s3);margin:0 0 var(--s4)}
+.lang a{text-decoration:none;color:var(--muted);border-bottom:1px solid transparent;padding-bottom:2px}
+.lang a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--accent-hi)}
+.lang a:hover{color:var(--accent-hi)}
+.clip+.clip{margin-top:var(--s6)}
+.clip .caps{margin:var(--s4) 0 0;font-size:15px}
+.clip .caps:first-child{margin-top:0}
+.thumbs{display:grid;grid-template-columns:1fr 1fr;gap:var(--s4);margin-top:var(--s4)}
+.thumbs.three{grid-template-columns:repeat(3,1fr)}
+@media (max-width:560px){.thumbs,.thumbs.three{grid-template-columns:1fr}}
+.thumbs figure{margin:0}
+.thumbs img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.thumbs figcaption{margin-top:var(--s2);font-size:14px;line-height:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 var(--s3)}
+.thumbs figcaption a{color:var(--ink)}
+.thumbs figcaption a:hover{color:var(--accent-hi)}
+ul.dl{list-style:none;margin:var(--s4) 0 0;padding:0}
+ul.dl li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 var(--s4);padding-block:var(--s2);font-size:14px;line-height:20px;border-bottom:1px solid var(--line)}
+ul.dl li a{text-decoration:none;color:var(--ink)}
+ul.dl li a:hover{color:var(--accent-hi)}
+ul.dl li .when{color:var(--muted)}
+.bio{margin-top:var(--s4);padding:var(--s4);background:var(--surface);border:1px solid var(--line)}
+.bio p{margin:0}
+.bio .head{display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--s2)}
+.bio-text{font-size:15px;line-height:24px}
+.sub{margin:var(--s5) 0 0}
+.facts+.actions,.prose+.actions{margin-top:var(--s4)}
+.keyfacts{margin-top:var(--s5)}
+h3.sub{margin:var(--s5) 0 var(--s3)}
+.needs{margin:0;padding-left:1.1em;font-size:15px;line-height:24px}
+.needs li{margin:0 0 var(--s1)}
+.plan{margin:0}
+.plan img{display:block;width:100%;height:auto}
+.patch-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.patch{width:100%;border-collapse:collapse;font-size:14px;line-height:20px;min-width:560px}
+.patch th{text-align:left;font-weight:500;color:var(--muted);font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:var(--s2) var(--s2) var(--s2) 0;border-bottom:1px solid var(--line)}
+.patch td{padding:var(--s2) var(--s2) var(--s2) 0;border-bottom:1px solid var(--line);vertical-align:top}
+.patch td:first-child,.patch td:nth-child(4){color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.cover{margin:var(--s4) 0 0}
+.cover img{display:block;width:100%;height:auto}
+.cover figcaption{margin-top:var(--s2)}
+.tracks{list-style:none;margin:var(--s4) 0 0;padding:0;counter-reset:t}
+.tracks .side{margin:var(--s4) 0 var(--s2);font-size:13px;letter-spacing:.14em}
+.tracks .side:first-child{margin-top:0}
+.tracks button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;gap:var(--s3);align-items:baseline;padding:var(--s2) 0;border-bottom:1px solid var(--line);font-size:15px;line-height:22px;color:var(--ink)}
+.tracks button .n,.tracks button .d{color:var(--muted);font-variant-numeric:tabular-nums}
+.tracks button:hover,.tracks button:focus-visible{color:var(--accent-hi)}
+.tracks button[aria-current="true"]{color:var(--accent-hi)}
+.tracks button[aria-current="true"] .n{color:var(--accent-hi)}
+.drive{position:relative;margin-top:var(--s4);height:200px;background:var(--surface);border:1px solid var(--line);overflow:hidden}
+.drive iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.drive .now{position:absolute;left:var(--s3);top:var(--s2);z-index:1;font-size:12px;letter-spacing:.14em;color:var(--muted);pointer-events:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="wordmark" href="/" aria-label="The Clive, home"><img src="/assets/logo.svg" alt="The Clive" width="175" height="15"></a>
+  <nav class="label" aria-label="Main">
+    <a href="/">Home</a>
+    <a href="/press/">Press <span class="sl">/</span>/ EPK</a>
+    <a href="/booking/" aria-current="page">Booking</a>
+  </nav>
+</header>
+<main>
+  <section aria-labelledby="h-top" style="padding-top:var(--s5)">
+    <p class="label muted" style="margin:0 0 var(--s2)">Booking</p>
+    <h1 class="album" id="h-top" style="margin-bottom:var(--s5)">The Clive</h1>
+    <div class="actions">
+      <a class="btn solid" href="fr/" hreflang="fr" lang="fr">Français</a>
+      <a class="btn solid" href="de/" hreflang="de" lang="de">Deutsch</a>
+      <a class="btn solid" href="en/" hreflang="en" lang="en">English</a>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="links label">
+    <a href="https://open.spotify.com/artist/47yrP8BFVfdiWrKkcgoHmh" target="_blank" rel="noopener">Spotify</a>
+    <a href="https://music.apple.com/us/artist/the-clive/514469053" target="_blank" rel="noopener">Apple Music</a>
+    <a href="https://theclivemusic.bandcamp.com/" target="_blank" rel="noopener">Bandcamp</a>
+    <a href="https://www.youtube.com/@TheCliveMusic" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://www.instagram.com/theclivemusic/" target="_blank" rel="noopener">Instagram</a>
+  </div>
+  <p class="muted" style="margin:0">© 2026 The Clive · <a href="/privacy/">Privacy</a> · Zwicky Records</p>
+</footer>
+</div>
+<script>
+document.querySelectorAll('.copy').forEach(function(b){var lab=b.textContent;b.addEventListener('click',function(){var t=b.getAttribute('data-copy')||document.getElementById(b.getAttribute('data-target')).innerText;function sel(){var c=b.getAttribute('data-target')?document.getElementById(b.getAttribute('data-target')):b.previousElementSibling,r=document.createRange();r.selectNodeContents(c);var g=getSelection();g.removeAllRanges();g.addRange(r)}function done(){b.textContent=b.getAttribute('data-done');setTimeout(function(){b.textContent=lab},1600)}try{navigator.clipboard.writeText(t).then(done,sel)}catch(e){sel()}})});
+</script>
+</body>
+</html>

@@ -28,7 +28,8 @@ INSTAGRAM = "https://www.instagram.com/theclivemusic/"
 YOUTUBE = "https://www.youtube.com/@TheCliveMusic"
 MAIL = "booking@zwickyrecords.com"
 FESTIVALS = "Festi'neuch, Rock Altitude, Paillote Festival, Avalanche Festival, Festi'Cheyres, Morgins Festival, MTZ Festival, Sounds'Boz, Glucose Festival, Bout d'Brousse, Festipôle, sOnnenScène, Poprock Festival, Les Hivernales, Champex-Lac, Magic Masses, {brad}"
-MEDIA = "../media/"
+MEDIA = "/booking/media/"          # shared media (photos, logos, stage plot), used by both pages
+MEDIA_PRIVATE = "../media/"        # unlisted page only (album artwork, never on the public page)
 PRESS_PHOTOS = ["01", "02", "03"]   # Pierre Daendliker, A02 video shoot (media/TheClive_photo-NN_Pierre-Daendliker.jpg)
 LINEUP = "Malik Nashash · Bastien Jeandrevin · Julien Dornbierer · Jason Zihlmann"
 # Short bios, same on every language page (the booker copies the one they need)
@@ -229,3 +230,35 @@ LANGS = {
     "video_word": "music video",
 },
 }
+
+
+# Public booking page (site/booking/{fr,de,en}): same validated texts, minus everything unreleased
+# (no A10 video, no album section or artwork, no full title of an unreleased track).
+PUBLIC = {
+"fr": {
+    "top_label": "Booking",
+    "intro": [
+        LANGS["fr"]["intro"][0],
+        "Troisième album en juin 2027 chez Zwicky Records, enregistré à Liverpool au Kempston Street Studios avec James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets) et masterisé par Kevin Tuffy. Le groupe est 100 % indépendant, autoproduit et autofinancé, et a réalisé lui-même le clip de Z19.",
+    ],
+},
+"de": {
+    "top_label": "Booking",
+    "intro": [
+        LANGS["de"]["intro"][0],
+        "Das dritte Album erscheint im Juni 2027 bei Zwicky Records, aufgenommen in Liverpool in den Kempston Street Studios mit James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets), gemastert von Kevin Tuffy. Die Band ist zu 100 % unabhängig, selbst produziert und selbst finanziert und hat das Video zu Z19 selbst gemacht.",
+    ],
+},
+"en": {
+    "top_label": "Booking",
+    "intro": [
+        LANGS["en"]["intro"][0],
+        "Third album out in June 2027 on Zwicky Records, recorded in Liverpool at Kempston Street Studios with James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets) and mastered by Kevin Tuffy. The band are 100% independent, self-released and self-funded, and made the Z19 video themselves.",
+    ],
+},
+}
+BIOS_PUBLIC = [
+    (BIOS[0][0], BIOS[0][1].replace("a réalisé lui-même les clips de Z19 et d'A10", "a réalisé lui-même le clip de Z19")),
+    (BIOS[1][0], BIOS[1][1].replace("hat die Videoclips zu Z19 und A10 selbst gemacht", "hat das Video zu Z19 selbst gemacht")),
+    (BIOS[2][0], BIOS[2][1].replace("made the Z19 and A10 videos themselves", "made the Z19 video themselves")),
+]

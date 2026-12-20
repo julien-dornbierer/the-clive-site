@@ -12,7 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from tech import PATCH, DIRECT  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "site/booking/tc-4d81b7/media"
+OUT = ROOT / "site/booking/media"  # shared by the public and the unlisted booking pages
 
 CW, CH = 2400, 1697                 # landscape A4 ratio
 INK, PAPER, MUTE = "#16171a", "#fbfaf7", "#8a8c8e"

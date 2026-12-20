@@ -1,12 +1,17 @@
-# Builds the unlisted booking page site/booking/<SLUG>/{index,fr,de,en} from content.py.
-# Usage (from the repo root): python tools/booking/build.py
+# Builds the booking pages from content.py.
+# Usage (from the repo root):
+#   python tools/booking/build.py          -> unlisted page site/booking/<SLUG>/{index,fr,de,en}
+#   python tools/booking/build.py public   -> public page site/booking/{index,fr,de,en}
+#     (same validated texts, without the A10 video, the album section and the album artwork)
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from tech import section as tech_section
 from content import (LANGS, SLUG, Z19_VIDEO, A02_VIDEO, A10_VIDEO, TRACKS, SPOTIFY,
-                     INSTAGRAM, YOUTUBE, MAIL, MEDIA, PRESS_PHOTOS, BIOS, LINEUP)
+                     INSTAGRAM, YOUTUBE, MAIL, MEDIA, MEDIA_PRIVATE, PRESS_PHOTOS, BIOS, LINEUP,
+                     PUBLIC, BIOS_PUBLIC)
 
-OUT = os.path.join("site", "booking", SLUG)
+IS_PUBLIC = len(sys.argv) > 1 and sys.argv[1] == "public"
+OUT = os.path.join("site", "booking") if IS_PUBLIC else os.path.join("site", "booking", SLUG)
 ORDER = ["fr", "de", "en"]
 NAMES = {"fr": "Français", "de": "Deutsch", "en": "English"}
 
@@ -16,7 +21,7 @@ HEAD = """<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{title}</title>
-<meta name="robots" content="noindex,nofollow">
+{robots}
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#0b0d10">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -24,8 +29,8 @@ HEAD = """<!doctype html>
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/jost-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css?v=7">
-<style>
-/* Unlisted booking page: video embeds, language switch, live facts, stage plot */
+{canonical}<style>
+/* Booking pages: video embeds, language switch, live facts, stage plot */
 .video{{position:relative;width:100%;aspect-ratio:16/9;background:var(--surface);border:1px solid var(--line)}}
 .video iframe{{position:absolute;inset:0;width:100%;height:100%;border:0}}
 .lang{{display:flex;gap:var(--s3);margin:0 0 var(--s4)}}
@@ -88,11 +93,21 @@ h3.sub{{margin:var(--s5) 0 var(--s3)}}
   <nav class="label" aria-label="Main">
     <a href="/">Home</a>
     <a href="/press/">Press <span class="sl">/</span>/ EPK</a>
-    <a href="/#booking">Booking</a>
+    <a href="/booking/"{nav_cur}>Booking</a>
   </nav>
 </header>
 <main>
 """
+
+
+def head(lang, title, path):
+    if IS_PUBLIC:
+        robots = '<meta name="description" content="Booking The Clive: rock band from Biel/Bienne with its own light show. Videos, live facts, stage plot, press photos and contact.">'
+        canonical = f'<link rel="canonical" href="https://www.the-clive.com/booking/{path}">\n'
+        nav_cur = ' aria-current="page"'
+    else:
+        robots, canonical, nav_cur = '<meta name="robots" content="noindex,nofollow">', '', ''
+    return HEAD.format(lang=lang, title=title, robots=robots, canonical=canonical, nav_cur=nav_cur)
 
 FOOT = """</main>
 <footer>
@@ -130,8 +145,9 @@ def facts(rows):
 
 
 def page(code):
-    c = LANGS[code]
-    o = [HEAD.format(lang=c["html_lang"], title=c["page_title"])]
+    c = dict(LANGS[code], **(PUBLIC[code] if IS_PUBLIC else {}))
+    bios = BIOS_PUBLIC if IS_PUBLIC else BIOS
+    o = [head(c["html_lang"], c["page_title"], f"{code}/")]
 
     o.append('  <section aria-labelledby="h-top" style="padding-top:var(--s5)">\n')
     o.append(f'    <nav class="lang label" aria-label="{c["lang_aria"]}">\n')
@@ -145,9 +161,10 @@ def page(code):
     o.append('    <div class="keyfacts">\n' + facts(c["keyfacts"]) + '    </div>\n  </section>\n\n')
 
     o.append(f'  <section aria-labelledby="h-videos">\n    <h2 class="label" id="h-videos">{c["h_videos"]}</h2>\n')
-    o.append('    <div class="clip">\n')
-    o.append(yt(A10_VIDEO, f'The Clive, {c["a10_title"]}, {c["video_word"]}'))
-    o.append(f'    <p class="caps">{c["a10_title"]}</p>\n    <p class="caption muted">{c["a10_caption"]}</p>\n    </div>\n')
+    if not IS_PUBLIC:
+      o.append('    <div class="clip">\n')
+      o.append(yt(A10_VIDEO, f'The Clive, {c["a10_title"]}, {c["video_word"]}'))
+      o.append(f'    <p class="caps">{c["a10_title"]}</p>\n    <p class="caption muted">{c["a10_caption"]}</p>\n    </div>\n')
     o.append('    <div class="clip">\n')
     o.append(yt(Z19_VIDEO, f'The Clive, {c["z19_title"]}, {c["video_word"]}'))
     o.append(f'    <p class="caps">{c["z19_title"]}</p>\n    <p class="caption muted">{c["z19_caption"]}</p>\n    </div>\n')
@@ -155,22 +172,23 @@ def page(code):
     o.append(yt(A02_VIDEO, f'The Clive, {c["a02_title"]}, {c["video_word"]}'))
     o.append(f'    <p class="caps">{c["a02_title"]}</p>\n    <p class="caption muted">{c["a02_caption"]}</p>\n    </div>\n  </section>\n\n')
 
-    o.append(f'  <section aria-labelledby="h-album">\n    <h2 class="label" id="h-album">{c["h_album"]}</h2>\n')
-    o.append(f'    <div class="prose"><p>{c["album_text"]}</p></div>\n')
-    o.append(f'    <figure class="cover"><img src="{MEDIA}album_mockup.jpg" alt="{c["cover_alt"]}" width="1600" height="1040" loading="lazy"><figcaption class="caption muted">{c["cover_credit"]}</figcaption></figure>\n')
-    o.append(f'    <p class="caption muted">{c["player_hint"]}</p>\n    <div class="tracks" id="tracks">\n')
-    for i, (name, fid, sec) in enumerate(TRACKS):
-        if i in (0, 6):
-            o.append(f'      <p class="label muted side">{c["side_a"] if i == 0 else c["side_b"]}</p>\n')
-        cur = ' aria-current="true"' if i == 0 else ''
-        o.append(f'      <button type="button" data-id="{fid}"{cur}><span class="n">{i + 1:02d}</span><span class="caps">{name}</span><span class="d">{sec // 60}:{sec % 60:02d}</span></button>\n')
-    o.append('    </div>\n')
-    o.append(f'    <div class="drive"><iframe id="drive" src="https://drive.google.com/file/d/{TRACKS[0][1]}/preview" title="{TRACKS[0][0]}" loading="lazy" allow="autoplay"></iframe></div>\n')
-    o.append('    <script>(function(){var f=document.getElementById("drive"),b=document.querySelectorAll("#tracks button");'
-             'b.forEach(function(x){x.addEventListener("click",function(){b.forEach(function(y){y.removeAttribute("aria-current")});'
-             'x.setAttribute("aria-current","true");f.src="https://drive.google.com/file/d/"+x.getAttribute("data-id")+"/preview";'
-             'f.title=x.querySelector(".caps").textContent})})})();</script>\n')
-    o.append(f'    <div class="actions">{ext(SPOTIFY, c["spotify_btn"])}</div>\n  </section>\n\n')
+    if not IS_PUBLIC:
+        o.append(f'  <section aria-labelledby="h-album">\n    <h2 class="label" id="h-album">{c["h_album"]}</h2>\n')
+        o.append(f'    <div class="prose"><p>{c["album_text"]}</p></div>\n')
+        o.append(f'    <figure class="cover"><img src="{MEDIA_PRIVATE}album_mockup.jpg" alt="{c["cover_alt"]}" width="1600" height="1040" loading="lazy"><figcaption class="caption muted">{c["cover_credit"]}</figcaption></figure>\n')
+        o.append(f'    <p class="caption muted">{c["player_hint"]}</p>\n    <div class="tracks" id="tracks">\n')
+        for i, (name, fid, sec) in enumerate(TRACKS):
+            if i in (0, 6):
+                o.append(f'      <p class="label muted side">{c["side_a"] if i == 0 else c["side_b"]}</p>\n')
+            cur = ' aria-current="true"' if i == 0 else ''
+            o.append(f'      <button type="button" data-id="{fid}"{cur}><span class="n">{i + 1:02d}</span><span class="caps">{name}</span><span class="d">{sec // 60}:{sec % 60:02d}</span></button>\n')
+        o.append('    </div>\n')
+        o.append(f'    <div class="drive"><iframe id="drive" src="https://drive.google.com/file/d/{TRACKS[0][1]}/preview" title="{TRACKS[0][0]}" loading="lazy" allow="autoplay"></iframe></div>\n')
+        o.append('    <script>(function(){var f=document.getElementById("drive"),b=document.querySelectorAll("#tracks button");'
+                 'b.forEach(function(x){x.addEventListener("click",function(){b.forEach(function(y){y.removeAttribute("aria-current")});'
+                 'x.setAttribute("aria-current","true");f.src="https://drive.google.com/file/d/"+x.getAttribute("data-id")+"/preview";'
+                 'f.title=x.querySelector(".caps").textContent})})})();</script>\n')
+        o.append(f'    <div class="actions">{ext(SPOTIFY, c["spotify_btn"])}</div>\n  </section>\n\n')
 
     o.append(f'  <section aria-labelledby="h-live">\n    <h2 class="label" id="h-live">{c["h_live"]}</h2>\n')
     o.append(facts(c["live"]))
@@ -188,12 +206,13 @@ def page(code):
         o.append(f'      <figure><a href="{MEDIA}{full}" download><img src="{MEDIA}thumb_p{n}.jpg" alt="{c["photo_alt"]}" width="720" height="720" loading="lazy"></a>'
                  f'<figcaption><span>{c["press_photo"]} {n}</span><a href="{MEDIA}{full}" download>{c["dl"]}</a></figcaption></figure>\n')
     o.append(f'    </div>\n    <p class="caption muted">{c["press_credit"]}.</p>\n    <ul class="dl caps">\n')
-    o.append(f'      <li><a href="{MEDIA}TheClive_album-2027_pochette.jpg" download>{c["cover_dl"]}</a> <span class="when"><a href="{MEDIA}TheClive_album-2027_pochette.jpg" download>JPG</a></span></li>\n')
+    if not IS_PUBLIC:
+        o.append(f'      <li><a href="{MEDIA_PRIVATE}TheClive_album-2027_pochette.jpg" download>{c["cover_dl"]}</a> <span class="when"><a href="{MEDIA_PRIVATE}TheClive_album-2027_pochette.jpg" download>JPG</a></span></li>\n')
     o.append(f'      <li><a href="{MEDIA}TheClive_logo_blanc.png" download>{c["logo_w"]}</a> <span class="when"><a href="{MEDIA}TheClive_logo_blanc.png" download>PNG</a> · <a href="{MEDIA}TheClive_logo_blanc.svg" download>SVG</a></span></li>\n')
     o.append(f'      <li><a href="{MEDIA}TheClive_logo_noir.png" download>{c["logo_b"]}</a> <span class="when"><a href="{MEDIA}TheClive_logo_noir.png" download>PNG</a> · <a href="{MEDIA}TheClive_logo_noir.svg" download>SVG</a></span></li>\n')
     o.append('    </ul>\n')
     o.append(f'    <p class="label muted sub">{c["h_bio"]}</p>\n')
-    for i, (lname, text) in enumerate(BIOS):
+    for i, (lname, text) in enumerate(bios):
         o.append(f'    <div class="bio"><div class="head"><span class="label muted">{lname}</span>'
                  f'<button class="copy" type="button" data-target="bio-{i}" data-done="{c["copied"]}">{c["copy"]}</button></div>'
                  f'<p class="bio-text" id="bio-{i}">{text}</p></div>\n')
@@ -208,7 +227,7 @@ def page(code):
 
 
 def chooser():
-    o = [HEAD.format(lang="fr", title="Booking — The Clive")]
+    o = [head("fr", "Booking — The Clive", "")]
     o.append('  <section aria-labelledby="h-top" style="padding-top:var(--s5)">\n')
     o.append('    <p class="label muted" style="margin:0 0 var(--s2)">Booking</p>\n')
     o.append('    <h1 class="album" id="h-top" style="margin-bottom:var(--s5)">The Clive</h1>\n    <div class="actions">\n')

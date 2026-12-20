@@ -29,6 +29,12 @@ n'y mets jamais de stratégie interne, de budget, de contacts privés ni le titr
   téléchargements (dossier EPK, WAV, MP3, communiqué, pochette, photos 01-03, bio). Depuis le 09.12.2026 : version provisoire du clip intégrée (YouTube non répertorié, ID `VIDEO_ID` = pX2OHMzeDq8 dans
   `content.py`), légende « fait maison » ; depuis le 20.12.2026 : clip final Ap48Vq1q2V8, « version provisoire » retirée. ATTENTION : `content.py` est en retard sur les pages en ligne (textes corrigés à la main après coup) : ne pas relancer `build.py` sans comparer, sinon on réintroduit d'anciens textes.
 - `site/press/a02-0b6f62f4/` : choix de langue ; `fr/` et `de/` = page presse **non répertoriée** en français et en allemand (exception à la règle « site en anglais », demandée par Julien le 06.11.2026 ; pages générées par un script, garder les deux versions identiques en contenu) (noindex, hors sitemap et navigation) envoyée aux médias pour A02 : reprend tout le contenu du mail presse : texte, bouton vers le titre complet sur Google Drive (l aperçu Drive intégré restait vide), clip YouTube intégré (youtube-nocookie, ID final tvCrLse6IT0 depuis le 06.11.2026), liens Drive (dossier EPK, WAV, MP3), communiqué, bio, fact sheet, pochette. Choix de Julien (06.11.2026) : les liens Drive sont acceptés ici bien que le dépôt soit public ; le MP3/WAV ne va jamais dans le dépôt lui-même. L'EPK public `/press/` ne pointe plus vers ce dossier non plus.
+- `site/booking/{index,fr,de,en}` : page booking **publique** (depuis le 20.12.2026, demande de Julien), dans le menu (« Booking » → /booking/) et le sitemap.
+  Générée par `python tools/booking/build.py public` : mêmes textes validés que la page non répertoriée, SANS le clip A10, SANS la section album
+  (pochette, lecteur des 11 titres) et SANS le téléchargement de la pochette ; « clips de Z19 et d'A10 » devient « le clip de Z19 » (PUBLIC et BIOS_PUBLIC
+  dans `content.py`). Médias partagés (photos, logos, stage plot) dans `site/booking/media/` ; les médias de l'album restent dans
+  `site/booking/tc-4d81b7/media/`. Après toute modification de `content.py`, `tech.py` ou du stage plot : relancer les DEUX commandes
+  (`build.py` puis `build.py public`). Les boutons Booking de l'accueil et de l'EPK mènent à /booking/.
 - `site/booking/tc-4d81b7/` : page booking **non répertoriée** pour les programmateurs (noindex, hors sitemap et navigation, ne jamais
   la lier depuis une page publique), FR, DE et EN (choix de langue à la racine), demandée par Julien le 16.12.2026. Générée par
   `tools/booking/build.py` à partir de `tools/booking/content.py` : présentation, clips Z19 (YouTube, à passer à l'ID final après le
@@ -48,7 +54,7 @@ n'y mets jamais de stratégie interne, de budget, de contacts privés ni le titr
   04_reseau-et-historique.md + ajouts de Julien du 16.12.2026 : Hacienda, La Coupole, Morgins, Les Hivernales, Champex-Lac, Magic Masses). Section « Pour votre communication » :
   photos presse 01-03 de Pierre Daendliker (tournage A02) en premier, logos officiels PNG/SVG (catalogue LOGO), aucun visuel Z19 (décision du 16.12.2026),
   pochette de l'album en JPG, mention « pour l'instant photos du tournage du premier clip, photos officielles de l'album et de la tournée bientôt disponibles »,
-  listes de références suivies de « et bien d'autres » / « und viele mehr » / « and many more », tout dans `site/booking/tc-4d81b7/media/` ; bios courtes FR/DE/EN avec bouton Copier ; plus de lien vers le dossier EPK. Faits clés (16.12.2026) : formation 4 musiciens avec instruments + 1 technicien son (sans nom, sans « uniquement des compositions »), set flexible 30 à 75 min (60 en standard), disponibles dès mai 2027 sans limite de région. Contact booking. Pas de durée d'existence
+  listes de références suivies de « et bien d'autres » / « und viele mehr » / « and many more », médias partagés dans `site/booking/media/` (album : `site/booking/tc-4d81b7/media/`) ; bios courtes FR/DE/EN avec bouton Copier ; plus de lien vers le dossier EPK. Faits clés (16.12.2026) : formation 4 musiciens avec instruments + 1 technicien son (sans nom, sans « uniquement des compositions »), set flexible 30 à 75 min (60 en standard), disponibles dès mai 2027 sans limite de région. Contact booking. Pas de durée d'existence
   du groupe ni de titre d'album.
 - `site/assets/style.css` : styles partagés (lien versionné `?v=N` dans les pages : incrémenter N à chaque changement du CSS, sinon les navigateurs gardent l'ancien), couleurs en variables CSS (`--void`, `--surface`, `--line`, `--ink`, `--muted`, `--accent` = rouge du clip A02 #990001 depuis le 06.11.2026, `--accent-hi` = rouge clair pour texte et contours sur fond noir).
 - `site/assets/fonts/` : Jost 400/500/600 auto-hébergée (aucun appel à Google Fonts).
@@ -129,7 +135,7 @@ n'y mets jamais de stratégie interne, de budget, de contacts privés ni le titr
 - Discographie (source Apple Music) : Stray Hares Run Out Of Mojo et Two Wrongs Don't Make A Clive 2016,
   Spinning Minds et Washed Out 2019, A Blessing In This Clive 10.01.2020, Turn It Up et Renegades 2023.
 - Contacts : presse contact@the-clive.com ; booking Zwicky Records, booking@zwickyrecords.com (ne plus citer de nom de personne : décision de Julien, 20.11.2026)
-  (lien Booking vers https://www.zwickyrecords.com/booking, nouvel onglet).
+  (depuis le 20.12.2026, le menu et les boutons Booking mènent à la page publique /booking/ ; avant : https://www.zwickyrecords.com/booking).
 - EPK public (Drive) : https://drive.google.com/drive/folders/19b0hrpm29Hma1S8oz8RO3ntGw73y_liC
 - Titre de l'album : ne pas le publier tant que le groupe ne l'a pas annoncé.
 

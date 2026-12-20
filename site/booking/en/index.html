@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Booking — The Clive</title>
+<meta name="description" content="Booking The Clive: rock band from Biel/Bienne with its own light show. Videos, live facts, stage plot, press photos and contact.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0b0d10">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/jost-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=7">
+<link rel="canonical" href="https://www.the-clive.com/booking/en/">
+<style>
+/* Booking pages: video embeds, language switch, live facts, stage plot */
+.video{position:relative;width:100%;aspect-ratio:16/9;background:var(--surface);border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.lang{display:flex;gap:var(--s3);margin:0 0 var(--s4)}
+.lang a{text-decoration:none;color:var(--muted);border-bottom:1px solid transparent;padding-bottom:2px}
+.lang a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--accent-hi)}
+.lang a:hover{color:var(--accent-hi)}
+.clip+.clip{margin-top:var(--s6)}
+.clip .caps{margin:var(--s4) 0 0;font-size:15px}
+.clip .caps:first-child{margin-top:0}
+.thumbs{display:grid;grid-template-columns:1fr 1fr;gap:var(--s4);margin-top:var(--s4)}
+.thumbs.three{grid-template-columns:repeat(3,1fr)}
+@media (max-width:560px){.thumbs,.thumbs.three{grid-template-columns:1fr}}
+.thumbs figure{margin:0}
+.thumbs img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.thumbs figcaption{margin-top:var(--s2);font-size:14px;line-height:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 var(--s3)}
+.thumbs figcaption a{color:var(--ink)}
+.thumbs figcaption a:hover{color:var(--accent-hi)}
+ul.dl{list-style:none;margin:var(--s4) 0 0;padding:0}
+ul.dl li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 var(--s4);padding-block:var(--s2);font-size:14px;line-height:20px;border-bottom:1px solid var(--line)}
+ul.dl li a{text-decoration:none;color:var(--ink)}
+ul.dl li a:hover{color:var(--accent-hi)}
+ul.dl li .when{color:var(--muted)}
+.bio{margin-top:var(--s4);padding:var(--s4);background:var(--surface);border:1px solid var(--line)}
+.bio p{margin:0}
+.bio .head{display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--s2)}
+.bio-text{font-size:15px;line-height:24px}
+.sub{margin:var(--s5) 0 0}
+.facts+.actions,.prose+.actions{margin-top:var(--s4)}
+.keyfacts{margin-top:var(--s5)}
+h3.sub{margin:var(--s5) 0 var(--s3)}
+.needs{margin:0;padding-left:1.1em;font-size:15px;line-height:24px}
+.needs li{margin:0 0 var(--s1)}
+.plan{margin:0}
+.plan img{display:block;width:100%;height:auto}
+.patch-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.patch{width:100%;border-collapse:collapse;font-size:14px;line-height:20px;min-width:560px}
+.patch th{text-align:left;font-weight:500;color:var(--muted);font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:var(--s2) var(--s2) var(--s2) 0;border-bottom:1px solid var(--line)}
+.patch td{padding:var(--s2) var(--s2) var(--s2) 0;border-bottom:1px solid var(--line);vertical-align:top}
+.patch td:first-child,.patch td:nth-child(4){color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.cover{margin:var(--s4) 0 0}
+.cover img{display:block;width:100%;height:auto}
+.cover figcaption{margin-top:var(--s2)}
+.tracks{list-style:none;margin:var(--s4) 0 0;padding:0;counter-reset:t}
+.tracks .side{margin:var(--s4) 0 var(--s2);font-size:13px;letter-spacing:.14em}
+.tracks .side:first-child{margin-top:0}
+.tracks button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;gap:var(--s3);align-items:baseline;padding:var(--s2) 0;border-bottom:1px solid var(--line);font-size:15px;line-height:22px;color:var(--ink)}
+.tracks button .n,.tracks button .d{color:var(--muted);font-variant-numeric:tabular-nums}
+.tracks button:hover,.tracks button:focus-visible{color:var(--accent-hi)}
+.tracks button[aria-current="true"]{color:var(--accent-hi)}
+.tracks button[aria-current="true"] .n{color:var(--accent-hi)}
+.drive{position:relative;margin-top:var(--s4);height:200px;background:var(--surface);border:1px solid var(--line);overflow:hidden}
+.drive iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.drive .now{position:absolute;left:var(--s3);top:var(--s2);z-index:1;font-size:12px;letter-spacing:.14em;color:var(--muted);pointer-events:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="wordmark" href="/" aria-label="The Clive, home"><img src="/assets/logo.svg" alt="The Clive" width="175" height="15"></a>
+  <nav class="label" aria-label="Main">
+    <a href="/">Home</a>
+    <a href="/press/">Press <span class="sl">/</span>/ EPK</a>
+    <a href="/booking/" aria-current="page">Booking</a>
+  </nav>
+</header>
+<main>
+  <section aria-labelledby="h-top" style="padding-top:var(--s5)">
+    <nav class="lang label" aria-label="Langue / Sprache / Language">
+      <a href="../fr/" hreflang="fr" lang="fr">Français</a>
+      <a href="../de/" hreflang="de" lang="de">Deutsch</a>
+      <a href="../en/" hreflang="en" lang="en" aria-current="page">English</a>
+    </nav>
+    <p class="label muted" style="margin:0 0 var(--s2)">Booking</p>
+    <h1 class="album" id="h-top" style="margin-bottom:var(--s5)">The Clive</h1>
+    <div class="prose">
+      <p>The Clive, a rock four-piece from Biel/Bienne, Switzerland. Straight-ahead “intergalactic rock” steeped in science fiction, and a live set built as a show, with its own light show.</p>
+      <p>Third album out in June 2027 on Zwicky Records, recorded in Liverpool at Kempston Street Studios with James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets) and mastered by Kevin Tuffy. The band are 100% independent, self-released and self-funded, and made the Z19 video themselves.</p>
+    </div>
+    <div class="keyfacts">
+    <dl class="facts">
+      <dt>Line-up</dt><dd>4 musicians (vocals, guitar, bass, drums) and 1 sound engineer</dd>
+      <dt>Set</dt><dd>Flexible, 30 to 75 minutes (60 as standard)</dd>
+      <dt>Available</dt><dd>From May 2027</dd>
+      <dt>Booking</dt><dd>Zwicky Records · booking@zwickyrecords.com</dd>
+    </dl>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-videos">
+    <h2 class="label" id="h-videos">Music videos</h2>
+    <div class="clip">
+    <div class="video">
+      <iframe src="https://www.youtube-nocookie.com/embed/Ap48Vq1q2V8" title="The Clive, Z19 // DON'T PANIC, music video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <p class="caps">Z19 // DON'T PANIC</p>
+    <p class="caption muted">Second single, out 18.12.2026. Homemade video, shot against a green screen by the band and their friends.</p>
+    </div>
+    <div class="clip">
+    <div class="video">
+      <iframe src="https://www.youtube-nocookie.com/embed/tvCrLse6IT0" title="The Clive, A02 // LOST IN TIME, music video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <p class="caps">A02 // LOST IN TIME</p>
+    <p class="caption muted">First single, out 13.11.2026. Directed by Pierre Daendliker, filmed at the Sanetsch Pass.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-live">
+    <h2 class="label" id="h-live">Live</h2>
+    <dl class="facts">
+      <dt>Light show</dt><dd>The band's own light show, programmed song by song in sync with the music. It adapts to the stage and looks even better after dark.</dd>
+      <dt>Slot</dt><dd>Evening preferred, for the light show, but not a requirement</dd>
+    </dl>
+  </section>
+
+  <section aria-labelledby="h-tech">
+    <h2 class="label" id="h-tech">Technical</h2>
+    <div class="prose"><p>Working version for 2027, to be confirmed in a residency before the tour. The full rider (DMX patch, lighting run sheet for the house LD) is sent on request.</p></div>
+    <dl class="facts">
+      <dt>Crew</dt><dd>4 musicians and a sound engineer</dd>
+      <dt>Sound</dt><dd>In-ears with the band's own X32 rack and split: no wedges, no monitor desk. 20 inputs to FOH, phantom power from FOH. Bass, guitar and samples come out on XLR, no DIs.</dd>
+      <dt>Backline</dt><dd>All brought by the band. The drummer starts each song from a MIDI controller on the riser: click, samples and lights follow.</dd>
+      <dt>Lighting</dt><dd>The band's own rig on the floor (Nukes and LED bars on their flight cases), nothing on the grid: 2 bars of 6 moving heads, 2 moving strobe-washes, floor uplights in front of the backdrop, 2 side washes on the floor in the wings, level with the band, a strobe inside the kick. 1 DMX universe sent from the band's X32 rack, automated and in sync with the music. Front light and house lights stay with the venue's LD, following our run sheet.</dd>
+      <dt>Haze</dt><dd>Hazer, no thick smoke. Please tell us beforehand if detectors need to be isolated; the show also runs without it.</dd>
+      <dt>Setup</dt><dd>Load-in 20 min, backline and lighting 45 min, light focus 15 min, soundcheck 60 min, briefing with the venue LD 15 min. About 220 kg of lighting in flight cases: step-free access appreciated.</dd>
+    </dl>
+    <h3 class="label sub">Stage plot &amp; input list</h3>
+    <figure class="plan"><a href="/booking/media/TheClive_stage-plot-2027.png" target="_blank" rel="noopener"><img src="/booking/media/TheClive_stage-plot-2027.png" alt="The Clive stage plot and input list on one page: top view to scale and the 20 inputs" width="2400" height="1697" loading="lazy"></a></figure>
+    <p class="needs">Indicative layout: we adapt it to each stage. Click the image to enlarge it.</p>
+    <p><a class="btn solid" href="/booking/media/TheClive_stage-plot-2027.pdf" download>Download the stage plot (PDF)</a></p>
+    <h3 class="label sub">Patch</h3>
+    <div class="patch-wrap"><table class="patch">
+      <thead><tr><th>#</th><th>Source</th><th>Mic or output</th><th>48 V</th><th>Stand</th><th>From</th><th>Via</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Kick in</td><td>Beta 91</td><td></td><td>none (inside the kick)</td><td>venue</td><td>X32 split</td></tr>
+        <tr><td>2</td><td>Kick out</td><td>D6 / Beta 52</td><td></td><td>short boom</td><td>venue</td><td>direct</td></tr>
+        <tr><td>3</td><td>Snare top</td><td>SM57</td><td></td><td>short boom or clamp</td><td>venue</td><td>X32 split</td></tr>
+        <tr><td>4</td><td>Snare bottom</td><td>Beta 57</td><td></td><td>clamp</td><td>venue</td><td>direct</td></tr>
+        <tr><td>5</td><td>Hi-hat</td><td>condenser</td><td>✓</td><td>short boom</td><td>venue</td><td>direct</td></tr>
+        <tr><td>6</td><td>Tom 1</td><td>e604</td><td></td><td>none (clip)</td><td>venue</td><td>X32 split</td></tr>
+        <tr><td>7</td><td>Tom 2</td><td>e604</td><td></td><td>none (clip)</td><td>venue</td><td>direct</td></tr>
+        <tr><td>8</td><td>Floor tom</td><td>e604</td><td></td><td>none (clip)</td><td>venue</td><td>X32 split</td></tr>
+        <tr><td>9</td><td>OH stage right</td><td>condenser</td><td>✓</td><td>tall boom</td><td>venue</td><td>X32 split</td></tr>
+        <tr><td>10</td><td>OH stage left</td><td>condenser</td><td>✓</td><td>tall boom</td><td>venue</td><td>X32 split</td></tr>
+        <tr><td>11</td><td>Bass clean</td><td>Darkglass Anagram, XLR out</td><td></td><td>none</td><td>band</td><td>X32 split</td></tr>
+        <tr><td>12</td><td>Bass dirty</td><td>Darkglass Anagram, XLR out</td><td></td><td>none</td><td>band</td><td>X32 split</td></tr>
+        <tr><td>13</td><td>Bass, Orange amp</td><td>M88</td><td></td><td>short boom</td><td>venue</td><td>X32 split</td></tr>
+        <tr><td>14</td><td>Guitar</td><td>Quad Cortex, XLR out</td><td></td><td>none</td><td>band</td><td>X32 split</td></tr>
+        <tr><td>15</td><td>Guitar, Orange amp</td><td>SM57</td><td></td><td>short boom</td><td>venue</td><td>X32 split</td></tr>
+        <tr><td>16</td><td>Samples L</td><td>band's X32 rack, XLR</td><td></td><td>none</td><td>band</td><td>X32 split</td></tr>
+        <tr><td>17</td><td>Samples R</td><td>band's X32 rack, XLR</td><td></td><td>none</td><td>band</td><td>X32 split</td></tr>
+        <tr><td>18</td><td>Vocals, bass</td><td>SM58</td><td></td><td>tall boom</td><td>venue</td><td>X32 split</td></tr>
+        <tr><td>19</td><td>Lead vocals</td><td>SM58</td><td></td><td>tall boom</td><td>venue</td><td>X32 split</td></tr>
+        <tr><td>20</td><td>Vocals, guitar</td><td>SM58</td><td></td><td>tall boom</td><td>venue</td><td>X32 split</td></tr>
+        <tr><td>TB</td><td>Talkback</td><td>line from FOH to the IEM rack</td><td></td><td></td><td>venue</td><td></td></tr>
+      </tbody>
+    </table></div>
+    <p class="caption muted">Four drum lines go straight to your stage box; the other 16 run through our split and arrive on our 16-channel XLR multicore (3 m).</p>
+    <p class="caption muted">Full tech rider and lighting run sheet on request at <a href="mailto:booking@zwickyrecords.com">booking@zwickyrecords.com</a>.</p>
+  </section>
+
+  <section aria-labelledby="h-refs">
+    <h2 class="label" id="h-refs">Played at</h2>
+    <div class="prose"><p>Over 100 shows across French- and German-speaking Switzerland, including:</p></div>
+    <dl class="facts">
+      <dt>Festivals</dt><dd>Festi'neuch, Rock Altitude, Paillote Festival, Avalanche Festival, Festi'Cheyres, Morgins Festival, MTZ Festival, Sounds'Boz, Glucose Festival, Bout d'Brousse, Festipôle, sOnnenScène, Poprock Festival, Les Hivernales, Champex-Lac, Magic Masses, Braderie Biel/Bienne and many more</dd>
+      <dt>Venues</dt><dd>Bikini Test (La Chaux-de-Fonds), Case à Chocs (Neuchâtel), Ebullition (Bulle), Le Singe (Biel/Bienne, sold-out album release), La Coupole (Biel/Bienne), Hacienda (Sierre), Port Franc (Sion), Grabenhalle (St. Gallen), Queen Kong Club (Neuchâtel), Le Royal (Tavannes) and many more</dd>
+    </dl>
+  </section>
+
+  <section aria-labelledby="h-kit">
+    <h2 class="label" id="h-kit">For your promotion</h2>
+    <div class="prose"><p>Everything you need for the poster, the programme and social media, as direct downloads.</p><p>For now, these are professional photos by Pierre Daendliker from the shoot of the first music video (A02, at the Sanetsch Pass). The official photos for the album release and the 2027 tour are not available yet, but they are coming soon.</p></div>
+    <div class="thumbs three">
+      <figure><a href="/booking/media/TheClive_photo-01_Pierre-Daendliker.jpg" download><img src="/booking/media/thumb_p01.jpg" alt="The Clive, the four musicians" width="720" height="720" loading="lazy"></a><figcaption><span>Press photo 01</span><a href="/booking/media/TheClive_photo-01_Pierre-Daendliker.jpg" download>Download</a></figcaption></figure>
+      <figure><a href="/booking/media/TheClive_photo-02_Pierre-Daendliker.jpg" download><img src="/booking/media/thumb_p02.jpg" alt="The Clive, the four musicians" width="720" height="720" loading="lazy"></a><figcaption><span>Press photo 02</span><a href="/booking/media/TheClive_photo-02_Pierre-Daendliker.jpg" download>Download</a></figcaption></figure>
+      <figure><a href="/booking/media/TheClive_photo-03_Pierre-Daendliker.jpg" download><img src="/booking/media/thumb_p03.jpg" alt="The Clive, the four musicians" width="720" height="720" loading="lazy"></a><figcaption><span>Press photo 03</span><a href="/booking/media/TheClive_photo-03_Pierre-Daendliker.jpg" download>Download</a></figcaption></figure>
+    </div>
+    <p class="caption muted">Pierre Daendliker, credit required.</p>
+    <ul class="dl caps">
+      <li><a href="/booking/media/TheClive_logo_blanc.png" download>White logo (dark background)</a> <span class="when"><a href="/booking/media/TheClive_logo_blanc.png" download>PNG</a> · <a href="/booking/media/TheClive_logo_blanc.svg" download>SVG</a></span></li>
+      <li><a href="/booking/media/TheClive_logo_noir.png" download>Black logo (light background)</a> <span class="when"><a href="/booking/media/TheClive_logo_noir.png" download>PNG</a> · <a href="/booking/media/TheClive_logo_noir.svg" download>SVG</a></span></li>
+    </ul>
+    <p class="label muted sub">Short bio</p>
+    <div class="bio"><div class="head"><span class="label muted">Français</span><button class="copy" type="button" data-target="bio-0" data-done="Copied">Copy</button></div><p class="bio-text" id="bio-0">The Clive est un quatuor rock de Bienne. Son « intergalactic rock » direct, nourri de science-fiction, se vit d'abord sur scène, avec son propre light show. Le troisième album sort en juin 2027 chez Zwicky Records, enregistré à Liverpool au Kempston Street Studios avec James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets). Groupe 100 % indépendant, The Clive a réalisé lui-même le clip de Z19. Derniers singles : A02 // LOST IN TIME et Z19 // DON'T PANIC.</p></div>
+    <div class="bio"><div class="head"><span class="label muted">Deutsch</span><button class="copy" type="button" data-target="bio-1" data-done="Copied">Copy</button></div><p class="bio-text" id="bio-1">The Clive ist eine Rockband aus Biel. Ihr direkter «Intergalactic Rock» voller Science-Fiction lebt vor allem auf der Bühne, mit eigener Light Show. Das dritte Album erscheint im Juni 2027 bei Zwicky Records, aufgenommen in Liverpool in den Kempston Street Studios mit James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets). Die Band ist zu 100 % unabhängig und hat das Video zu Z19 selbst gemacht. Aktuelle Singles: A02 // LOST IN TIME und Z19 // DON'T PANIC.</p></div>
+    <div class="bio"><div class="head"><span class="label muted">English</span><button class="copy" type="button" data-target="bio-2" data-done="Copied">Copy</button></div><p class="bio-text" id="bio-2">The Clive are a rock four-piece from Biel/Bienne, Switzerland. Their straight-ahead “intergalactic rock”, steeped in science fiction, comes alive on stage with their own light show. The third album is out in June 2027 on Zwicky Records, recorded in Liverpool at Kempston Street Studios with James Mottershead (The Kooks, Dinosaur Pile-Up, Marmozets). 100% independent, the band made the Z19 video themselves. Latest singles: A02 // LOST IN TIME and Z19 // DON'T PANIC.</p></div>
+    <p class="caption muted">Line-up: Malik Nashash · Bastien Jeandrevin · Julien Dornbierer · Jason Zihlmann</p>
+  </section>
+
+  <section aria-labelledby="h-contact">
+    <h2 class="label" id="h-contact">Contact</h2>
+    <p class="label muted" style="margin:0 0 var(--s3)">Booking · Zwicky Records</p>
+    <div class="mail"><code>booking@zwickyrecords.com</code><button class="copy" type="button" data-copy="booking@zwickyrecords.com" data-done="Copied">Copy</button></div>
+    <div class="actions"><a class="btn solid" href="mailto:booking@zwickyrecords.com">booking@zwickyrecords.com</a></div>
+  </section>
+</main>
+<footer>
+  <div class="links label">
+    <a href="https://open.spotify.com/artist/47yrP8BFVfdiWrKkcgoHmh" target="_blank" rel="noopener">Spotify</a>
+    <a href="https://music.apple.com/us/artist/the-clive/514469053" target="_blank" rel="noopener">Apple Music</a>
+    <a href="https://theclivemusic.bandcamp.com/" target="_blank" rel="noopener">Bandcamp</a>
+    <a href="https://www.youtube.com/@TheCliveMusic" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://www.instagram.com/theclivemusic/" target="_blank" rel="noopener">Instagram</a>
+  </div>
+  <p class="muted" style="margin:0">© 2026 The Clive · <a href="/privacy/">Privacy</a> · Zwicky Records</p>
+</footer>
+</div>
+<script>
+document.querySelectorAll('.copy').forEach(function(b){var lab=b.textContent;b.addEventListener('click',function(){var t=b.getAttribute('data-copy')||document.getElementById(b.getAttribute('data-target')).innerText;function sel(){var c=b.getAttribute('data-target')?document.getElementById(b.getAttribute('data-target')):b.previousElementSibling,r=document.createRange();r.selectNodeContents(c);var g=getSelection();g.removeAllRanges();g.addRange(r)}function done(){b.textContent=b.getAttribute('data-done');setTimeout(function(){b.textContent=lab},1600)}try{navigator.clipboard.writeText(t).then(done,sel)}catch(e){sel()}})});
+</script>
+</body>
+</html>
