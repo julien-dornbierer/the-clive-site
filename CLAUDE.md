@@ -21,7 +21,7 @@ n'y mets jamais de stratégie interne, de budget, de contacts privés ni le titr
   intégré (`#video`) + Listen. Les éléments `data-out` changent de texte le 18.12.2026 à 0 h (Pre-save devient Listen) par un petit
   script daté, sans push. Depuis le 20.12.2026 : le clip officiel Z19 (YouTube Ap48Vq1q2V8) remplace la pochette en tête de l'accueil, « New single · Out now » + Listen. Puis titre + Listen, Incoming (les 10 codes pas encore sortis, sans A02), Live, booking. Pas de section
   Videos séparée ni de second bouton vers le clip ; menu réduit depuis le 20.11.2026 (demande de Julien) à Home · Press // EPK · Booking ; Booking descend au bloc `#booking` de l'accueil (le bouton vers Zwicky est dans ce bloc).
-- `site/press/index.html` : EPK public (bio, lecteur d'extrait, faits, téléchargements, discographie, contacts).
+- `site/press/index.html` : EPK public (bio, faits, téléchargements, discographie, contacts). Depuis le 20.12.2026 : chaque single montre son clip YouTube (Z19 Ap48Vq1q2V8, A02 tvCrLse6IT0), plus d'extraits de 60 s à côté des clips (demande de Julien) ; « Coverage » par single (Z19 : Groover radios/playlists et citations ; A02 : Journal du Jura, imprimé du 18.11.2026, sans lien en ligne) ; fact sheet Z19 (Google Doc public) dans les téléchargements.
 - `site/press/z19-aec50db2/` : page presse **non répertoriée** de Z19 // DON'T PANIC (noindex, hors sitemap et navigation), même principe
   que celle d'A02, en FR, DE et EN (choix de langue à la racine). Générée par `tools/press-z19/build.py` à partir de
   `tools/press-z19/content.py` (textes FR/DE/EN, liens Drive ; les liens des Google Docs du communiqué vont dans `DOCS`) : texte du mail presse, bouton vers le MP3 sur Drive, Pre-save, annonce du clip
