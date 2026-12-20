@@ -11,7 +11,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/jost-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=7">
+<link rel="stylesheet" href="/assets/style.css?v=8">
 <style>
 /* Unlisted press page: video embed, downloads, language switch, press release */
 .video{position:relative;width:100%;aspect-ratio:16/9;background:var(--surface);border:1px solid var(--line)}
@@ -39,14 +39,17 @@ ul.dl li .when{color:var(--muted);font-weight:400;letter-spacing:.04em;text-tran
     <a href="/press/">Press <span class="sl">/</span>/ EPK</a>
     <a href="/booking/">Booking</a>
   </nav>
+<!--i18n:switch-->
+  <nav class="lsw label" aria-label="Sprache">
+    <a href="../en/" hreflang="en" lang="en" data-lang="en" title="English">EN</a>
+    <a href="../fr/" hreflang="fr" lang="fr" data-lang="fr" title="Français">FR</a>
+    <a href="../de/" hreflang="de" lang="de" data-lang="de" title="Deutsch" aria-current="page">DE</a>
+  </nav>
+  <script>document.querySelectorAll('[data-lang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('tc-lang',a.getAttribute('data-lang'))}catch(e){}})});</script>
+  <!--/i18n:switch-->
 </header>
 <main>
   <section aria-labelledby="h-single" style="padding-top:var(--s5)">
-    <nav class="lang label" aria-label="Langue / Sprache / Language">
-      <a href="../fr/" hreflang="fr" lang="fr">Français</a>
-      <a href="../de/" hreflang="de" lang="de" aria-current="page">Deutsch</a>
-      <a href="../en/" hreflang="en" lang="en">English</a>
-    </nav>
     <p class="label muted" style="margin:0 0 var(--s2)">Presse · Sperrfrist bis 18.12.2026</p>
     <img class="art" src="/assets/dont-panic.webp" alt="Offizielles Cover von Z19 // DON'T PANIC: eine totale Sonnenfinsternis, eine schwarze Scheibe mit orangem Lichtring" width="1000" height="1000" style="margin-bottom:var(--s2)">
     <p class="caption muted" style="margin:0 0 var(--s5)">Offizielles Cover · <a href="https://drive.google.com/file/d/1k3yTD8ZngZfSdSWWS6w2Ck5ks4LJv9tS/view" target="_blank" rel="noopener">Download 3000 × 3000 px</a></p>

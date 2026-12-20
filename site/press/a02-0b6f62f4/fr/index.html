@@ -11,7 +11,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/jost-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=7">
+<link rel="stylesheet" href="/assets/style.css?v=8">
 <style>
 /* Unlisted press page: video embed, downloads, language switch */
 .video{position:relative;width:100%;aspect-ratio:16/9;background:var(--surface);border:1px solid var(--line)}
@@ -36,13 +36,16 @@ ul.dl li .when{color:var(--muted);font-weight:400;letter-spacing:.04em;text-tran
     <a href="/press/">Press <span class="sl">/</span>/ EPK</a>
     <a href="/booking/">Booking</a>
   </nav>
+<!--i18n:switch-->
+  <nav class="lsw label" aria-label="Langue">
+    <a href="../fr/" hreflang="fr" lang="fr" data-lang="fr" title="Français" aria-current="page">FR</a>
+    <a href="../de/" hreflang="de" lang="de" data-lang="de" title="Deutsch">DE</a>
+  </nav>
+  <script>document.querySelectorAll('[data-lang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('tc-lang',a.getAttribute('data-lang'))}catch(e){}})});</script>
+  <!--/i18n:switch-->
 </header>
 <main>
   <section aria-labelledby="h-single" style="padding-top:var(--s5)">
-    <nav class="lang label" aria-label="Langue / Sprache">
-      <a href="../fr/" hreflang="fr" lang="fr" aria-current="page">Français</a>
-      <a href="../de/" hreflang="de" lang="de">Deutsch</a>
-    </nav>
     <p class="label muted" style="margin:0 0 var(--s2)">Presse · embargo jusqu'au 13.11.2026</p>
     <h1 class="album" id="h-single" style="margin-bottom:var(--s5)">A02 // LOST IN TIME</h1>
     <div class="prose">

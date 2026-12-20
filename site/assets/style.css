@@ -27,6 +27,13 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:2;background:var
 nav{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4)}
 nav a{text-decoration:none;color:var(--ink);border-bottom:1px solid transparent;padding-bottom:2px}
 nav a:hover,nav a[aria-current="page"]{border-bottom-color:var(--accent-hi)}
+/* Language switch: same in the header of every page */
+header nav[aria-label]:not(.lsw){margin-left:auto}
+.lsw{gap:var(--s2) var(--s3);margin-left:var(--s4)}
+.lsw a{color:var(--muted)}
+.lsw a:hover{color:var(--accent-hi)}
+.lsw a[aria-current="page"]{color:var(--ink)}
+@media (max-width:560px){header .lsw{order:1;margin-left:auto}header nav:not(.lsw){order:2;flex-basis:100%;margin-left:0}}
 section[id]{scroll-margin-top:96px}
 a:focus-visible,button:focus-visible{outline:2px solid var(--accent-hi);outline-offset:2px}
 

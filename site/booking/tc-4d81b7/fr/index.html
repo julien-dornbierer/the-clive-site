@@ -11,7 +11,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/jost-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=7">
+<link rel="stylesheet" href="/assets/style.css?v=8">
 <style>
 /* Booking pages: video embeds, language switch, live facts, stage plot */
 .video{position:relative;width:100%;aspect-ratio:16/9;background:var(--surface);border:1px solid var(--line)}
@@ -72,20 +72,23 @@ h3.sub{margin:var(--s5) 0 var(--s3)}
 <body>
 <div class="wrap">
 <header>
-  <a class="wordmark" href="/" aria-label="The Clive, home"><img src="/assets/logo.svg" alt="The Clive" width="175" height="15"></a>
+  <a class="wordmark" href="/fr/" aria-label="The Clive, home"><img src="/assets/logo.svg" alt="The Clive" width="175" height="15"></a>
   <nav class="label" aria-label="Main">
     <a href="/fr/">Accueil</a>
     <a href="/fr/press/">Presse <span class="sl">/</span>/ EPK</a>
     <a href="/booking/">Booking</a>
   </nav>
+<!--i18n:switch-->
+  <nav class="lsw label" aria-label="Langue">
+    <a href="../en/" hreflang="en" lang="en" data-lang="en" title="English">EN</a>
+    <a href="../fr/" hreflang="fr" lang="fr" data-lang="fr" title="Français" aria-current="page">FR</a>
+    <a href="../de/" hreflang="de" lang="de" data-lang="de" title="Deutsch">DE</a>
+  </nav>
+  <script>document.querySelectorAll('[data-lang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('tc-lang',a.getAttribute('data-lang'))}catch(e){}})});</script>
+  <!--/i18n:switch-->
 </header>
 <main>
   <section aria-labelledby="h-top" style="padding-top:var(--s5)">
-    <nav class="lang label" aria-label="Langue / Sprache / Language">
-      <a href="../fr/" hreflang="fr" lang="fr" aria-current="page">Français</a>
-      <a href="../de/" hreflang="de" lang="de">Deutsch</a>
-      <a href="../en/" hreflang="en" lang="en">English</a>
-    </nav>
     <p class="label muted" style="margin:0 0 var(--s2)">Booking · page privée, merci de ne pas la partager</p>
     <h1 class="album" id="h-top" style="margin-bottom:var(--s5)">The Clive</h1>
     <div class="prose">

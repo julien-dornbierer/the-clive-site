@@ -4,12 +4,13 @@
 # The English pages stay the hand-edited source: site/index.html, site/press/index.html,
 # site/privacy/index.html, site/unsubscribe/index.html. This script
 #   1. adds (or refreshes) in each English page the hreflang links, the automatic language
-#      redirect (English pages only) and the language switch in the footer, between <!--i18n:...--> markers;
+#      redirect (English pages only) and the language switch in the header (tools/i18n/switch.py), between <!--i18n:...--> markers;
 #   2. writes site/fr/<page> and site/de/<page> with every string translated from strings.py,
 #      internal links rewritten to the same language, and lang/canonical/og:url adjusted.
 # It stops and lists every English string that has no translation in strings.py yet.
 import os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
+import switch
 from i18n import pieces, translatable, ATTR, META, TITLE
 from strings import KEEP, T, JS
 
@@ -42,26 +43,18 @@ def head_block(lang, page):
 
 
 def switch_block(lang, page):
-    links = []
-    for l in LANGS:
-        cur = ' aria-current="true" style="color:var(--ink)"' if l == lang else ''
-        links.append(f'<a href="{url(l, page)}" hreflang="{l}" lang="{l}" data-lang="{l}"{cur}>{NAMES[l]}</a>')
-    label = {"en": "Language", "fr": "Langue", "de": "Sprache"}[lang]
-    return (f'<!--i18n:switch-->\n  <nav class="links label" aria-label="{label}">\n    ' + "\n    ".join(links)
-            + "\n  </nav>\n  " + REMEMBER + "\n  <!--/i18n:switch-->\n  ")
+    return switch.block([(l, url(l, page)) for l in LANGS], lang)
 
 
 def strip_blocks(html):
     html = re.sub(r'<!--i18n:head-->.*?<!--/i18n:head-->\n', '', html, flags=re.S)
-    return re.sub(r'<!--i18n:switch-->.*?<!--/i18n:switch-->\n  ', '', html, flags=re.S)
+    return switch.OLD_FOOTER.sub('', html)
 
 
 def add_blocks(html, lang, page):
     assert html.count("</head>") == 1
     html = html.replace("</head>", head_block(lang, page) + "</head>")
-    anchor = '<p class="muted" style="margin:0">© '
-    assert html.count(anchor) == 1, page
-    return html.replace(anchor, switch_block(lang, page) + anchor)
+    return switch.apply(html, [(l, url(l, page)) for l in LANGS], lang)
 
 
 def tr(s, lang):

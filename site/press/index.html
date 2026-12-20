@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#0b0d10">
 <link rel="preload" href="/assets/fonts/jost-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=7">
+<link rel="stylesheet" href="/assets/style.css?v=8">
 <style>
 .video{position:relative;width:100%;aspect-ratio:16/9;background:var(--surface);border:1px solid var(--line)}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -62,6 +62,14 @@ ul.dl li .when{color:var(--muted);font-weight:400;letter-spacing:.04em;text-tran
     <a href="/press/" aria-current="page">Press <span class="sl">/</span>/ EPK</a>
     <a href="/booking/">Booking</a>
   </nav>
+<!--i18n:switch-->
+  <nav class="lsw label" aria-label="Language">
+    <a href="/press/" hreflang="en" lang="en" data-lang="en" title="English" aria-current="page">EN</a>
+    <a href="/fr/press/" hreflang="fr" lang="fr" data-lang="fr" title="Français">FR</a>
+    <a href="/de/press/" hreflang="de" lang="de" data-lang="de" title="Deutsch">DE</a>
+  </nav>
+  <script>document.querySelectorAll('[data-lang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('tc-lang',a.getAttribute('data-lang'))}catch(e){}})});</script>
+  <!--/i18n:switch-->
 </header>
 <main>
   <section aria-labelledby="h-epk" style="padding-top:var(--s5)">
@@ -219,14 +227,6 @@ ul.dl li .when{color:var(--muted);font-weight:400;letter-spacing:.04em;text-tran
     <a href="https://www.youtube.com/@TheCliveMusic" target="_blank" rel="noopener">YouTube</a>
     <a href="https://www.instagram.com/theclivemusic/" target="_blank" rel="noopener">Instagram</a>
   </div>
-  <!--i18n:switch-->
-  <nav class="links label" aria-label="Language">
-    <a href="/press/" hreflang="en" lang="en" data-lang="en" aria-current="true" style="color:var(--ink)">English</a>
-    <a href="/fr/press/" hreflang="fr" lang="fr" data-lang="fr">Français</a>
-    <a href="/de/press/" hreflang="de" lang="de" data-lang="de">Deutsch</a>
-  </nav>
-  <script>document.querySelectorAll('[data-lang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('tc-lang',a.getAttribute('data-lang'))}catch(e){}})});</script>
-  <!--/i18n:switch-->
   <p class="muted" style="margin:0">© 2026 The Clive · <a href="/privacy/">Privacy</a> · Released on <a href="https://www.zwickyrecords.com" target="_blank" rel="noopener">Zwicky Records</a></p>
 </footer>
 </div>

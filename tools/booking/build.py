@@ -5,6 +5,8 @@
 #     (same validated texts, without the A10 video, the album section and the album artwork)
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "i18n"))
+import switch
 from tech import section as tech_section
 from content import (LANGS, SLUG, Z19_VIDEO, A02_VIDEO, A10_VIDEO, TRACKS, SPOTIFY,
                      INSTAGRAM, YOUTUBE, MAIL, MEDIA, MEDIA_PRIVATE, PRESS_PHOTOS, BIOS, LINEUP,
@@ -28,7 +30,7 @@ HEAD = """<!doctype html>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/jost-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=7">
+<link rel="stylesheet" href="/assets/style.css?v=8">
 {canonical}<style>
 /* Booking pages: video embeds, language switch, live facts, stage plot */
 .video{{position:relative;width:100%;aspect-ratio:16/9;background:var(--surface);border:1px solid var(--line)}}
@@ -259,10 +261,13 @@ def chooser():
 
 
 os.makedirs(OUT, exist_ok=True)
-open(os.path.join(OUT, "index.html"), "w", encoding="utf-8", newline="\n").write(chooser())
+SW = [(l, (f"/booking/{l}/" if IS_PUBLIC else f"{l}/")) for l in ("en", "fr", "de")]
+open(os.path.join(OUT, "index.html"), "w", encoding="utf-8", newline="\n").write(switch.apply(chooser(), SW, None))
 for l in ORDER:
     os.makedirs(os.path.join(OUT, l), exist_ok=True)
-    out = page(l)
+    out = switch.apply(page(l), [(c, h if IS_PUBLIC else f"../{c}/") for c, h in SW], l)
+    if l != "en":  # the wordmark leads to the home page in the same language
+        out = out.replace('<a class="wordmark" href="/" ', f'<a class="wordmark" href="/{l}/" ', 1)
     if l == "fr":  # French typography: no line break inside « » or before : ;
         for a, b in (("« ", "« "), (" »", " »"), (" :", " :"), (" ;", " ;")):
             out = out.replace(a, b)

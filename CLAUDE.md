@@ -155,3 +155,5 @@ n'y mets jamais de stratégie interne, de budget, de contacts privés ni le titr
   intégré sur l'accueil (iframe youtube-nocookie, section Videos, styles `.video` dans le `<style>` de la page) ;
   la page Privacy le mentionne.
 - Ajouter la photo presse de face et le logo quand ils existent.
+
+- Sélecteur de langue (20.12.2026, demande de Julien) : un seul, identique sur toutes les pages, dans l'en-tête après le menu (EN · FR · DE), code unique dans `tools/i18n/switch.py` (appelé par tools/i18n/build.py, tools/booking/build.py et tools/press-z19/build.py ; inséré à la main une fois dans les pages presse a02). Plus de sélecteur dans le pied de page ni dans le contenu. CSS `.lsw` dans style.css (v=8).

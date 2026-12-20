@@ -1,6 +1,8 @@
 # Builds site/press/z19-aec50db2/{index,fr,de,en} from content.py. Usage (from the repo root): python tools/press-z19/build.py site/press/z19-aec50db2
 import sys, os, html
 sys.path.insert(0, os.path.dirname(__file__))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "i18n"))
+import switch
 from content import LANGS, DOCS, PRESAVE, YT, MP3, VIDEO_ID
 
 OUT = sys.argv[1]
@@ -20,7 +22,7 @@ HEAD = """<!doctype html>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/jost-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=7">
+<link rel="stylesheet" href="/assets/style.css?v=8">
 <style>
 /* Unlisted press page: video embed, downloads, language switch, press release */
 .video{{position:relative;width:100%;aspect-ratio:16/9;background:var(--surface);border:1px solid var(--line)}}
@@ -133,12 +135,12 @@ def chooser():
     return ''.join(o)
 
 os.makedirs(OUT, exist_ok=True)
-open(os.path.join(OUT, "index.html"), "w", encoding="utf-8", newline="\n").write(chooser())
+open(os.path.join(OUT, "index.html"), "w", encoding="utf-8", newline="\n").write(switch.apply(chooser(), [(c, f"{c}/") for c in ("en", "fr", "de")], None))
 for l in ORDER:
     os.makedirs(os.path.join(OUT, l), exist_ok=True)
     out = page(l)
     if l == "fr":  # French typography: no line break inside « » or before : ;
         for a, b in (("« ", "«\u00a0"), (" »", "\u00a0»"), (" :", "\u00a0:"), (" ;", "\u00a0;")):
             out = out.replace(a, b)
-    open(os.path.join(OUT, l, "index.html"), "w", encoding="utf-8", newline="\n").write(out)
+    open(os.path.join(OUT, l, "index.html"), "w", encoding="utf-8", newline="\n").write(switch.apply(out, [(c, f"../{c}/") for c in ("en", "fr", "de")], l))
 print("ok", OUT)
