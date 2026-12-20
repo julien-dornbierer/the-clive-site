@@ -14,7 +14,7 @@ PHOTOS = [
 ]
 YT = "https://www.youtube.com/@TheCliveMusic"
 # Provisional cut of the video (YouTube, unlisted), shown to the press before the release on 20.12.2026
-VIDEO_ID = "pX2OHMzeDq8"
+VIDEO_ID = "Ap48Vq1q2V8"
 # Filled in once the Google Docs exist (one per language)
 DOCS = {
     "fr": "https://docs.google.com/document/d/1Q0rSehew3nK5APkLDM_ftXEEq3f3KgE3sMFl1Fna8dk/view",
@@ -36,7 +36,7 @@ LANGS = {
     "listen_caption": "Titre complet, 3:44, s'ouvre dans Google Drive. Téléchargements WAV et MP3 ci-dessous.",
     "btn_presave": "Pre-save",
     "h_video": "Clip",
-    "video_text": "Version provisoire du clip, en exclusivité pour la presse. La version finale sera en ligne le dimanche 20 décembre 2026 à 18 h sur la chaîne YouTube de The Clive. Clip entièrement fait maison : tourné sur fond vert par le groupe et ses amis, décors et effets compris.",
+    "video_text": "Le clip est en ligne depuis le dimanche 20 décembre 2026 sur la chaîne YouTube de The Clive. Clip entièrement fait maison : tourné sur fond vert par le groupe et ses amis, décors et effets compris.",
     "btn_channel": "Chaîne YouTube",
     "h_release": "Communiqué de presse",
     "headline": "The Clive ne panique pas avec « Z19 // DON'T PANIC », deuxième single de son troisième album",
@@ -103,7 +103,7 @@ LANGS = {
     "listen_caption": "Ganzer Song, 3:44, öffnet sich in Google Drive. WAV und MP3 unten zum Download.",
     "btn_presave": "Pre-save",
     "h_video": "Musikvideo",
-    "video_text": "Provisorische Version des Videos, exklusiv für die Presse. Die finale Version erscheint am Sonntag, 20. Dezember 2026 um 18 Uhr auf dem YouTube-Kanal von The Clive. Das Video ist komplett selbstgemacht: von der Band und ihren Freunden vor dem Greenscreen gedreht, Kulissen und Effekte inklusive.",
+    "video_text": "Das Video ist seit Sonntag, 20. Dezember 2026 auf dem YouTube-Kanal von The Clive online. Das Video ist komplett selbstgemacht: von der Band und ihren Freunden vor dem Greenscreen gedreht, Kulissen und Effekte inklusive.",
     "btn_channel": "YouTube-Kanal",
     "h_release": "Medienmitteilung",
     "headline": "The Clive bleiben ruhig: «Z19 // DON'T PANIC» ist die zweite Single aus ihrem dritten Album",
@@ -170,7 +170,7 @@ LANGS = {
     "listen_caption": "Full track, 3:44, opens in Google Drive. WAV and MP3 downloads below.",
     "btn_presave": "Pre-save",
     "h_video": "Music video",
-    "video_text": "Provisional cut of the video, exclusively for the press. The final version goes live on Sunday 20 December 2026 at 6 pm (CET) on The Clive's YouTube channel. The video is entirely homemade: shot against a green screen by the band and their friends, sets and effects included.",
+    "video_text": "The video has been online on The Clive's YouTube channel since Sunday 20 December 2026. The video is entirely homemade: shot against a green screen by the band and their friends, sets and effects included.",
     "btn_channel": "YouTube channel",
     "h_release": "Press release",
     "headline": "The Clive keep calm with “Z19 // DON'T PANIC”, the second single from their third album",

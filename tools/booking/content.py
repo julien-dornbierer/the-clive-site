@@ -2,7 +2,7 @@
 # Private page for programmers: never link it from the navigation, the sitemap or another public page.
 
 SLUG = "tc-4d81b7"
-Z19_VIDEO = "pX2OHMzeDq8"      # provisional cut (unlisted); replace with the final ID after 20.12.2026
+Z19_VIDEO = "Ap48Vq1q2V8"      # final official video (YouTube, 20.12.2026)
 A02_VIDEO = "tvCrLse6IT0"      # official video, public
 A10_VIDEO = "8G1Rrra3Thw"      # provisional cut (unlisted YouTube), unreleased
 ALBUM = "https://drive.google.com/drive/folders/1RSZwZAYJ9-A8_ayADpTOGmBLB5Iwx690"     # 11 tracks, codes only
@@ -55,7 +55,7 @@ LANGS = {
     ],
     "h_videos": "Clips",
     "z19_title": "Z19 // DON'T PANIC",
-    "z19_caption": "Deuxième single, sorti le 18.12.2026. Clip fait maison, tourné sur fond vert par le groupe et ses amis. Version provisoire : la version finale est en ligne le 20.12.2026 à 18 h.",
+    "z19_caption": "Deuxième single, sorti le 18.12.2026. Clip fait maison, tourné sur fond vert par le groupe et ses amis.",
     "a10_title": "A10 // TRACED &amp; REPLACED",
     "a10_caption": "Troisième single, février 2027. Version provisoire du clip, tournée par le groupe lors d'un concert de salon avec son propre light show. Ce n'est pas exactement le matériel du live, mais c'est la même idée : un premier aperçu. Le light show est encore en développement et sera adapté pour la scène. Inédit : merci de le garder pour vous.",
     "a02_title": "A02 // LOST IN TIME",
@@ -118,7 +118,7 @@ LANGS = {
     ],
     "h_videos": "Videoclips",
     "z19_title": "Z19 // DON'T PANIC",
-    "z19_caption": "Zweite Single, erschienen am 18.12.2026. Selbstgemachter Clip, von der Band und ihren Freunden vor dem Greenscreen gedreht. Provisorische Version: die finale Version ist ab 20.12.2026, 18 Uhr online.",
+    "z19_caption": "Zweite Single, erschienen am 18.12.2026. Selbstgemachter Clip, von der Band und ihren Freunden vor dem Greenscreen gedreht.",
     "a10_title": "A10 // TRACED &amp; REPLACED",
     "a10_caption": "Dritte Single, Februar 2027. Provisorische Version des Clips, von der Band bei einem Wohnzimmerkonzert mit ihrer eigenen Light Show gedreht. Es ist nicht genau das Material vom Live-Set, aber dieselbe Idee: ein erster Eindruck. Die Light Show wird noch weiterentwickelt und für die Bühne angepasst. Unveröffentlicht: bitte für sich behalten.",
     "a02_title": "A02 // LOST IN TIME",
@@ -181,7 +181,7 @@ LANGS = {
     ],
     "h_videos": "Music videos",
     "z19_title": "Z19 // DON'T PANIC",
-    "z19_caption": "Second single, out 18.12.2026. Homemade video, shot against a green screen by the band and their friends. Provisional cut: the final version goes live on 20.12.2026 at 6 pm CET.",
+    "z19_caption": "Second single, out 18.12.2026. Homemade video, shot against a green screen by the band and their friends.",
     "a10_title": "A10 // TRACED &amp; REPLACED",
     "a10_caption": "Third single, February 2027. Provisional cut of the video, shot by the band at a living-room concert with their own light show. It is not exactly the gear of the live show, but it is the same idea: a first glimpse. The light show is still in development and will be adapted for the stage. Unreleased: please keep it to yourself.",
     "a02_title": "A02 // LOST IN TIME",
