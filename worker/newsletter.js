@@ -315,7 +315,8 @@ async function metaEvent(env, request, url, name, link, platform) {
     data: [{
       event_name: name,
       event_time: Math.floor(now / 1000),
-      event_id: crypto.randomUUID(),
+      // Same click seen twice (Instagram preloads ad links, double taps): same event_id, so Meta counts it once.
+      event_id: fbclid ? `${name}-${link}-${platform || ''}-${fbclid.slice(0, 200)}` : crypto.randomUUID(),
       action_source: 'website',
       event_source_url: page.href,
       user_data: user,
@@ -377,6 +378,9 @@ async function go(request, env, url, ctx) {
   const entry = GO_LINKS[link];
   const ua = request.headers.get('User-Agent') || '';
   const human = ua && !BOT_RE.test(ua);
+  // Instagram/Chrome may load an ad link in the background before anyone taps it: not a click.
+  const purpose = `${request.headers.get('Sec-Purpose') || ''} ${request.headers.get('Purpose') || ''} ${request.headers.get('X-Purpose') || ''} ${request.headers.get('X-FB-Prefetch') || ''}`;
+  const prefetch = /prefetch|preview|prerender/i.test(purpose) || request.headers.get('X-FB-Prefetch') === '1';
 
   if ((action === 'view' || action === 'play') && request.method === 'POST') {
     if (entry && human) {
@@ -393,10 +397,11 @@ async function go(request, env, url, ctx) {
   const target = entry && /^[a-z]{1,16}$/.test(action) && entry[action];
   if (!target) return Response.redirect(GO_FALLBACK, 302);
 
-  if (human) {
+  if (human && !prefetch) {
     const tasks = [logLinkEvent(env, request, url, link, action)];
-    // The ads optimise on this event: a real click towards a streaming platform (Spotify, Apple Music, ...).
-    if (action !== 'all') tasks.push(metaEvent(env, request, url, 'Lead', link, action));
+    // The ads optimise on this event: a real click from an ad (fbclid) towards a streaming platform.
+    // Visits without fbclid (link checkers, copies of the link) are still logged but not sent to Meta.
+    if (action !== 'all' && url.searchParams.get('fbclid')) tasks.push(metaEvent(env, request, url, 'Lead', link, action));
     ctx.waitUntil(Promise.all(tasks).catch(() => {}));
   }
   return new Response(null, {
