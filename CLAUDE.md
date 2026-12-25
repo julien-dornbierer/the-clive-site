@@ -72,12 +72,14 @@ n'y mets jamais de stratégie interne, de budget, de contacts privés ni le titr
   anglaises seulement, la redirection automatique vers /fr/ ou /de/ (choix mémorisé, sinon 1re langue du navigateur).
   `assets/newsletter.js` affiche ses messages dans la langue de la page. La page booking publique a sa propre version de la
   même logique dans `tools/booking/build.py` (la racine /booking/ redirige vers /booking/<langue>/). Les pages non répertoriées
-  (`press/a02-*`, `press/z19-*`, `a02/`, `lightshow/`) restent hors de ce système.
+  (`press/a02-*`, `press/z19-*`, `a02/`, `z19/`, `lightshow/`) restent hors de ce système.
 - `site/privacy/index.html` : déclaration de confidentialité (lien dans le pied de page de chaque page).
 - Newsletter : formulaire dans le pied de page (`site/assets/newsletter.js`, styles `.nl` dans `style.css`),
   page `site/unsubscribe/`. Les inscriptions vont à `/api/*`, servi par un Worker Cloudflare (`worker/newsletter.js`,
   base D1, mise en place décrite dans `worker/README.md`). Aucun secret dans ce dépôt : la clé d'export `ADMIN_KEY`
   est stockée dans Cloudflare uniquement.
+- `site/z19/` : page de sortie Z19 à un seul bouton (noindex, hors sitemap et navigation, hors i18n). L'affichage envoie `view`, le bouton appelle
+  `/api/go/z19/spotify` (compté par le Worker) puis ouvre l'app Spotify (`spotify:` sur iOS, `intent://` sur Android), sinon la page web du titre.
 - `site/a02/` : smart link de la sortie A02 (noindex, hors sitemap et navigation), page d'arrivée des pubs Meta depuis le
   14.11.2026. Depuis le 17.11.2026 : clip YouTube intégré en haut (youtube-nocookie), plus de pochette (elle
   repoussait les boutons sous le bas de l'écran sur mobile) ; lancer le clip = action `play` (+ `Lead` Meta). Boutons vers `/api/go/a02/<plateforme>` (Worker : compte dans la table D1 `link_events`, envoie
